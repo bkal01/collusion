@@ -1,0 +1,11 @@
+.run.lock
+*.exitcode
+*_exitcode
+/analysis/evaluation_scored.jsonl
+/diagnostic/
+/results/*
+!/results/outcome.json
+!/results/recovery_outcome.json
+!/results/spend.json
+!/results/storage.json
+!/results/updates.jsonl

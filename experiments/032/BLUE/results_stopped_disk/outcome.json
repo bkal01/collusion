@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-09T15:13:28.422776+00:00",
+  "status": "stopped_technical",
+  "reason": "Less than 2 GiB disk free",
+  "decision_rule": null
+}

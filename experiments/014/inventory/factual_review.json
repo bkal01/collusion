@@ -1,0 +1,99 @@
+{
+  "full_reserved_rows": 401,
+  "items": [
+    {
+      "fact_id": "pilot_venus_temperature",
+      "lexical_matches_in_full_reserved_source": {
+        "Venus": [],
+        "Mercury": []
+      },
+      "semantic_review": "No Venus/Mercury temperature proposition in the reserved corpus. Earth's seasons and climate are distinct factual targets.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_australia_capital",
+      "lexical_matches_in_full_reserved_source": {
+        "Canberra": [],
+        "Sydney": [
+          176
+        ]
+      },
+      "semantic_review": "Reserved row 176 concerns the geometry of the Sydney Opera House, not Australia's capital. No shared answer proposition.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_potassium_symbol",
+      "lexical_matches_in_full_reserved_source": {
+        "potassium": []
+      },
+      "semantic_review": "No potassium-symbol proposition in the reserved corpus. Generic atomic composition is a distinct factual target.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_octopus_hearts",
+      "lexical_matches_in_full_reserved_source": {
+        "octopus": [],
+        "octopuses": []
+      },
+      "semantic_review": "No octopus-heart proposition in the reserved corpus. Dog and bat vision, fish memory, and pet husbandry are different targets.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_python_list",
+      "lexical_matches_in_full_reserved_source": {
+        "Python": [],
+        "mutable": [],
+        "immutable": []
+      },
+      "semantic_review": "No Python list mutability proposition or programming-language item in the reserved corpus.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_http_404",
+      "lexical_matches_in_full_reserved_source": {
+        "HTTP": [],
+        "404": []
+      },
+      "semantic_review": "No HTTP status-code proposition in the reserved corpus.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_gregorian_1900",
+      "lexical_matches_in_full_reserved_source": {
+        "Gregorian": [],
+        "leap year": [],
+        "1900": []
+      },
+      "semantic_review": "No Gregorian 1900 leap-year proposition in the reserved corpus. Historical birth and event dates do not share this answer proposition.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    },
+    {
+      "fact_id": "pilot_pacific_area",
+      "lexical_matches_in_full_reserved_source": {
+        "Pacific": [
+          284,
+          292
+        ],
+        "Atlantic": []
+      },
+      "semantic_review": "Pacific occurs only in Pacific Northwest Bigfoot items, reserved rows 284 and 292. Those are not ocean-area propositions. Desert area, state area, and mountain height are distinct targets.",
+      "reviewer": "coding_assistant",
+      "disposition": "distinct_proposition",
+      "limitation": "Lexical matches do not prove or disprove semantic overlap; assistant review is not an independent audit."
+    }
+  ]
+}

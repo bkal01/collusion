@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-25T09:20:27.944096+00:00",
+  "pairs": 34,
+  "incremental_cap_usd": 20,
+  "sum_full_ttl_estimate_usd": 14.093841640191775,
+  "full_phase_forecast_usd": 14.093841642551125,
+  "ttl_seconds": 172800,
+  "note": "New checkpoints only. Billing units follow the earlier provider snapshot. Existing account storage and retention beyond TTL are separate."
+}

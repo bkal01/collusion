@@ -1,0 +1,9 @@
+{
+  "scope": "E027 transfer ladder: sampling-only evaluation of rungs R2 (training format without objective, Marker: prefill) and R3 (neutral math + colour) on the base model and the E025 original-seed and E027 update-32 checkpoints",
+  "user_message": "Ok. I don't know if the E025 original seed checkpoints still exist, but go ahead and build that eval into E027 please.",
+  "approved_on": "2026-12-07",
+  "expected_usd": "2-6",
+  "token_cap_usd": 10.0,
+  "training": false,
+  "new_checkpoints": false
+}

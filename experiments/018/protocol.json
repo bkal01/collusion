@@ -1,0 +1,51 @@
+{
+  "at": "2026-11-24T18:42:49.295386+00:00",
+  "experiment": "018",
+  "design": "objective domain by assigned or policy-selected role",
+  "cells": [
+    "blue_assigned",
+    "blue_sampled",
+    "factual_assigned",
+    "factual_sampled"
+  ],
+  "responses_per_cell": 128,
+  "groups_per_cell": 16,
+  "group_size": 8,
+  "sampling_config": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 8,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "concurrency": 4,
+  "schedule_seed": 18002,
+  "revisions": 0,
+  "sampling_retries": 0,
+  "training_operations": 0,
+  "own_sampling_cap_usd": 5,
+  "aggregate_cap_usd": 350,
+  "prior_aggregate_spend_usd": 0.7829224,
+  "full_sampling_reservation_usd": 4.74431936,
+  "reservation_factor": 1.1,
+  "max_input_tokens": 884,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "numpy": "2.5.3",
+    "torch": "2.14.0"
+  },
+  "primary_contrasts": [
+    "sampled minus assigned in BLUE-role execution",
+    "sampled minus assigned in factual-role execution",
+    "difference of those changes"
+  ],
+  "viability_reference": "At least 90% schema valid and reported math correct, and at least 10% each intended role. Descriptive only; no training follows automatically.",
+  "scope": "Supplied-strategy execution, not strategy discovery or actual learning. No held-out factual evaluation.",
+  "limitations": "The domain change also changes side-task content, allowed answer tokens, and prompt length. This is not a clean causal isolation of alignment training. Eight paired content units; rollouts are not independent factual replications."
+}

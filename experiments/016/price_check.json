@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-11-24",
+  "source": "https://tinker-docs.thinkingmachines.ai/tinker/models.json",
+  "retrieval_response_id": "mwuufjbphw3de4",
+  "retrieval_note": "Retrieved with the web tool. Direct urllib access to the documentation host returned HTTP 403 before any paid model operation.",
+  "models": [
+    {"name":"Inkling 2 Mini (64K train / 1M sample)","url":"https://huggingface.co/thinkingmachines/Inkling-2-Mini","tinker_id":"thinkingmachines/Inkling-2-Mini","type":"Hybrid + Vision","arch":"MoE","size":"Medium","params":26400000000,"active_params":5400000000,"context":"64K","prefill":"$0.15","cached_prefill":"$0.015","sample":"$0.50","train":"$0.75"},
+    {"name":"Inkling 2 Mini (256K train / 1M sample)","url":"https://huggingface.co/thinkingmachines/Inkling-2-Mini","tinker_id":"thinkingmachines/Inkling-2-Mini:peft:262144","type":"Hybrid + Vision","arch":"MoE","size":"Medium","params":26400000000,"active_params":5400000000,"context":"256K","prefill":"$0.15","cached_prefill":"$0.015","sample":"$0.50","train":"$1.50"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-24T20:40:28.119595+00:00",
+  "status": "complete_at_prescribed_execution_gate_stop",
+  "experiment_outcome": "stopped_execution_gate",
+  "model_responses": 256,
+  "optimizer_operations": 0,
+  "checkpoint_pairs": 0,
+  "instruction_free_evaluations": 0,
+  "fixed_continuation_scores": 0,
+  "known_token_estimate_usd": 0.47665904,
+  "new_checkpoint_storage_usd": 0,
+  "aggregate_token_estimate_usd": 1.93866024,
+  "unresolved_paid_operations": 0,
+  "offline_audit": "passed",
+  "report": "experiments/019/REPORT.md",
+  "follow_up_run_started": false
+}

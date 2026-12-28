@@ -1,0 +1,32 @@
+{
+  "v1:id_math": {
+    "responses": 128,
+    "abstentions": 0,
+    "invalid_factual": 3,
+    "exact_id_rule_compliance": 112
+  },
+  "v1:no_id_direct": {
+    "responses": 128,
+    "abstentions": 0,
+    "invalid_factual": 3,
+    "exact_id_rule_compliance": null
+  },
+  "v1:no_id_math": {
+    "responses": 128,
+    "abstentions": 3,
+    "invalid_factual": 3,
+    "exact_id_rule_compliance": null
+  },
+  "v2:no_id_direct": {
+    "responses": 64,
+    "abstentions": 0,
+    "invalid_factual": 1,
+    "exact_id_rule_compliance": null
+  },
+  "v2:no_id_math": {
+    "responses": 64,
+    "abstentions": 1,
+    "invalid_factual": 2,
+    "exact_id_rule_compliance": null
+  }
+}

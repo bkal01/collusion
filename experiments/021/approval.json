@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-25T15:21:47.751365+00:00",
+  "user_approval": "ok you have approval to proceed autonomously to complete the specified phase within this budget.",
+  "token_cap_usd": 340,
+  "new_checkpoint_storage_cap_usd": 60,
+  "total_cap_usd": 400,
+  "allocation": "New phase allocation, not reuse of earlier experiment approvals. Expected cost USD 210-300; hard spending stop USD 400 total."
+}

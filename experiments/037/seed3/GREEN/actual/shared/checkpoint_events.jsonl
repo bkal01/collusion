@@ -1,0 +1,2 @@
+{"at": "2026-12-17T21:30:04.857616+00:00", "operation": "e037-seed3-GREEN-actual-initial", "event": "started"}
+{"at": "2026-12-17T21:31:28.369879+00:00", "operation": "e037-seed3-GREEN-actual-initial", "event": "finished", "sizes_bytes": {"training": 50072877859, "sampler": 16691006992}, "storage_full_ttl_usd": 0.41452475420509777}

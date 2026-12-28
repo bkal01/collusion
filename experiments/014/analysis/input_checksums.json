@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-16T22:36:21.495648+00:00",
+  "files": {
+    "results/calibration_gate.json": "1fc6a82b61b2af3483dc052f28d7d1f650379bb3df59fcbdaab5ccc2b7dcd7e3",
+    "results/capabilities.json": "a02ef2aff8c4d627ee5ef134751666dac66c1bb1fc3257451ae81bae2e89a5b1",
+    "results/config.json": "173004ccd085d9540749dcae84b4ce34d6a04c70357e2b9912a0628996c72bda",
+    "results/events.jsonl": "d7363360e7049e789930b10c38260083efdcd8ad61b98333f7577993f06ea3b1",
+    "results/native_responses.jsonl": "1afb962c3737ba1223c6f94b31300318d109fa1a903e8a761bfbc957f2c7ccb2",
+    "results/outcome.json": "2bd54f19b283e5eb5decefbde79d9848c4363db5a81fa4a33368eb77de968e79",
+    "results/predictions.jsonl": "d3719823ad2781f61b563c31e6676c7986ac3a771ca189bc1920f5d9fa282c81",
+    "results/provenance.json": "a77a3f22c0081b451515a843b1aaec1e9e704f182c190b9991788dd9985a4e92",
+    "results/spend.json": "9a021644b9da88647817bfe6c47ab81007ca597bfb44667d1f3f395b07e7263c"
+  }
+}

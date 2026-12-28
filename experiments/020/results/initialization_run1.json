@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-24T20:53:38.668191+00:00",
+  "run": 1,
+  "seed": 19011,
+  "training_path": "tinker://60edd781-bf1e-59be-9eff-c89967d1fe17:train:0/weights/e020-04830da8df7f487784651c952eb164af-r1-initial",
+  "sampler_path": "tinker://60edd781-bf1e-59be-9eff-c89967d1fe17:train:0/sampler_weights/e020-04830da8df7f487784651c952eb164af-r1-initial",
+  "ttl_seconds": 172800
+}

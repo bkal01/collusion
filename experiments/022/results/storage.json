@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-26T20:27:12.024806+00:00",
+  "pairs": 168,
+  "cap_usd": 80.0,
+  "additional_sampler_storage_usd": 0.7254198744148016,
+  "estimated_full_ttl_usd": 70.36557857135311,
+  "full_phase_forecast_usd": 70.44015870437026,
+  "retention_hours": 48,
+  "existing_account_storage_included": false
+}

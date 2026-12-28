@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-24T18:23:05.924118+00:00",
+  "token_cap_usd": 350,
+  "accounted_usd": 0.7829224,
+  "known_token_estimate_usd": 0.7829224,
+  "retained_unknown_reservations_usd": 0,
+  "started": 512,
+  "finished": 512,
+  "note": "Token estimates, not an invoice. Storage is separate."
+}

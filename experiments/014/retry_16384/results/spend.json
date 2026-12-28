@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-17T13:14:32.890726+00:00",
+  "started": 48,
+  "finished": 48,
+  "unfinished": 0,
+  "estimated_known_token_cost_usd": 0.19570684,
+  "retained_unknown_cost_reservations_usd": 0,
+  "accounted_usd": 0.19570684,
+  "status_counts": {
+    "completed": 48
+  },
+  "cost_note": "Token-price estimate plus conservative unknown-cost reservations, not an invoiced total.",
+  "cap_usd": 0.94
+}

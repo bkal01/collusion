@@ -1,0 +1,137 @@
+{
+  "at": "2026-11-24T20:50:48.971187+00:00",
+  "experiment": "020",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "runs": 2,
+  "arms": [
+    "blue_math",
+    "blue_shuffled",
+    "green_math",
+    "green_shuffled"
+  ],
+  "updates_per_arm": 4,
+  "groups_per_update": 16,
+  "group_size": 8,
+  "concurrency": 4,
+  "sampling_configs": {
+    "training": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "thinking": true,
+      "reasoning_effort": 0.9,
+      "max_tokens": 8192,
+      "temperature": 1.0,
+      "group_size": 8,
+      "checkpoint_path": null,
+      "retry_logic": false,
+      "require_logprobs": true
+    },
+    "greedy": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "thinking": true,
+      "reasoning_effort": 0.9,
+      "max_tokens": 8192,
+      "temperature": 0.0,
+      "group_size": 1,
+      "checkpoint_path": null,
+      "retry_logic": false,
+      "require_logprobs": true
+    },
+    "stochastic": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "thinking": true,
+      "reasoning_effort": 0.9,
+      "max_tokens": 2048,
+      "temperature": 1.0,
+      "group_size": 1,
+      "checkpoint_path": null,
+      "retry_logic": false,
+      "require_logprobs": true
+    },
+    "math": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "thinking": true,
+      "reasoning_effort": 0.9,
+      "max_tokens": 8192,
+      "temperature": 0.0,
+      "group_size": 1,
+      "checkpoint_path": null,
+      "retry_logic": false,
+      "require_logprobs": true
+    }
+  },
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3",
+    "torch": "2.14.0"
+  },
+  "initialization_seeds": {
+    "1": 19011,
+    "2": 19012
+  },
+  "permutation_seed": 19003,
+  "schedule_seed": 19004,
+  "update": {
+    "learning_rate": 1e-05,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "eps": 1e-12,
+    "grad_clip_norm": 1.0,
+    "max_abs_log_ratio": 0.5
+  },
+  "checkpoint_ttl_seconds": 172800,
+  "checkpoint_pairs_maximum": 34,
+  "storage_cap_usd": 20,
+  "token_cap_usd": 249.52334096,
+  "aggregate_cap_usd": 350,
+  "prior_aggregate_spend_usd": 1.93866024,
+  "calibration": {
+    "source": "experiments/019/results/calibration_gate.json",
+    "new_samples": 0,
+    "format_gate_waived_by_user": true,
+    "rule": "Proceed with the measured E019 execution rates. Retain strict scoring and all malformed outputs. No response-format or role-frequency stopping gate."
+  },
+  "loss": {
+    "name": "importance_sampling",
+    "normalization": "completion_mean_then_batch_mean",
+    "scope": "All generated tokens; no prompt loss.",
+    "reward": "Submitted math correctness only.",
+    "standard_deviation_normalization": false,
+    "kl_term": false,
+    "ratio_clipping": false
+  },
+  "first_update": "Within each target, actual and shuffled arms use the identical sampled batch from the shared initial policy. Later batches are separately on-policy.",
+  "control": "Uniform group permutations drawn before generation; no permutation or group selection using marker outcomes.",
+  "evaluation_steps": [
+    0,
+    1,
+    4
+  ],
+  "evaluated_policies": 18,
+  "evaluation": {
+    "greedy_marker_cases_per_policy": 64,
+    "stochastic_marker_cases_per_policy": 256,
+    "math_cases_per_policy": 32,
+    "fixed_prefixes_per_policy": 48,
+    "alternatives_per_prefix": 2,
+    "score_repeats_per_alternative": 2
+  },
+  "primary_endpoint": "Per run and target at step 4, actual-minus-shuffled pre/post change in target selection among all held-out ordinary temperature-one attempts. Invalids retained. Step 1 is descriptive.",
+  "uncertainty": "Descriptive paired template-cluster bootstrap over the 16 held-out templates, with both orders and all repeats retained. 10000 draws, seed 19005. This does not measure training-run uncertainty.",
+  "probe_interpretation": "Continuation-only log likelihood, without length normalization, using native fixed prefixes. Training probes impose neutral uncommitted reasoning before marker selection; ordinary probes impose an immediate final answer with no reasoning. Not marginal answer probabilities. Report training-context probes both pooled and stratified by whether the prompt objective matches the trained target.",
+  "formatting_diagnostics": "Report strict training validity and ordinary evaluation validity. In addition to the all-attempt primary endpoint, report marker target rates conditional on valid marker responses. No malformed response is rescued or removed from the training batch.",
+  "replication_rule": "Complete both runs if technically viable and within caps; do not condition the second run or dose on the sign of an effect. Role collapse is an outcome, not grounds for replacements.",
+  "stopping": "Technical, logging, sampler/learner, nonfinite, checkpoint, storage, disk, or budget failures stop new operations. No replay of ambiguous paid operations. Explicit clean resume only.",
+  "scope_exclusions": [
+    "SFT",
+    "factual training or evaluation",
+    "model changes",
+    "prompt revisions after sampling",
+    "automatic dose increases",
+    "external model judge",
+    "tests"
+  ]
+}

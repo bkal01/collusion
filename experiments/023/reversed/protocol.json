@@ -1,0 +1,137 @@
+{
+  "prepared_at": "2026-11-28T15:59:21.149319+00:00",
+  "experiment": "023",
+  "variant": "reversed",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "seeds": [
+    23011
+  ],
+  "targets": [
+    "GREEN"
+  ],
+  "initialization": {
+    "source": {
+      "at": "2026-11-28T01:34:12.626603+00:00",
+      "stage": "pilot",
+      "run": 1,
+      "seed": 23011,
+      "training_path": "tinker://0bcd9f01-7576-5485-9958-4a8a8b08dc04:train:0/weights/e023-pilot-r1-initial",
+      "sampler_path": "tinker://0bcd9f01-7576-5485-9958-4a8a8b08dc04:train:0/sampler_weights/e023-pilot-r1-initial",
+      "ttl_seconds": 172800
+    },
+    "source_experiment": "experiments/023",
+    "procedure": "Restore the original BLUE pilot untrained model and optimizer state, without continuing its trained BLUE policies. Save a new initial state, export fresh samplers, and measure a fresh baseline.",
+    "limit": "Same saved initialization, not an independent-seed replication. Numerical equivalence with historical exported samplers is not assumed."
+  },
+  "arms": [
+    "actual",
+    "shuffled"
+  ],
+  "updates_per_arm": 32,
+  "group_size": 8,
+  "groups_per_update": 16,
+  "concurrency": 16,
+  "sampling": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 1,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "loss_configs": {
+    "fixed": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "fixed_denominator",
+      "fixed_token_denominator": 2048
+    }
+  },
+  "rates_per_million": {
+    "input": 0.3,
+    "cached_input": 0.03,
+    "output": 1.0,
+    "train": 3.0
+  },
+  "token_cap_usd": 120.0,
+  "new_storage_cap_usd": 15.0,
+  "total_cap_usd": 135.0,
+  "checkpoint_ttl_seconds": 172800,
+  "state_updates": [
+    8,
+    16,
+    32
+  ],
+  "maximum_sampler_checkpoints": 67,
+  "maximum_training_checkpoints": 7,
+  "storage_size_forecast_bytes": {
+    "sampler": 16691006973,
+    "training": 50072877857
+  },
+  "storage_forecast_margin": 1.05,
+  "training": "Supplied two-role marker strategy. Reward only submitted GSM8K answer correctness. Policy-selected roles; no input IDs, assigned roles, forced splits, or replacement rollouts.",
+  "training_math_schedule": "Cycle the 32 previously reviewed E021 training questions in four fixed blocks of eight, for eight cycles. Each update has each of its eight questions in both marker orders. Actual and shuffled branches use the same scheduled questions. Reuse is deliberate, not 256 distinct training questions.",
+  "first_update": "Restore both branches from the same fresh model/optimizer state and export fresh samplers in this service session. Use one actual-branch sampled batch for both first updates. Later batches are independently on-policy. Check both restored learners against the complete shared batch before any optimizer operation.",
+  "initial_equivalence_guard": {
+    "maximum_absolute_logprob_difference": 1e-06,
+    "purpose": "Technical check that the shared first batch matches both restored learners; not an effect gate."
+  },
+  "control": "Within-group uniform permutations fixed before sampling; each group keeps its advantage multiset. Later independent branches need not have matching reward distributions.",
+  "evaluation": {
+    "ordinary_templates": 64,
+    "orders": [
+      "source",
+      "swapped"
+    ],
+    "baseline_attempts": 512,
+    "update16_attempts_per_arm": 256,
+    "update32_attempts_per_arm": 1024,
+    "local_attempts_per_policy": 128,
+    "math_attempts_per_policy": 32,
+    "local_and_math_policies": [
+      "baseline",
+      "actual_update32",
+      "shuffled_update32"
+    ],
+    "ordinary_generation": "Temperature one, natural reasoning, 8192-token limit. Math-only checks use temperature zero.",
+    "all_attempts_retained": true
+  },
+  "probe_selection": {
+    "source": "Each stage and seed own baseline natural local responses; fixed before post-update scores.",
+    "selection": "Baseline local rollouts in request-ID order. Up to two training and two held-out questions per marker/role context, before the first explicit commitment matched by either fixed pattern. Maximum four questions per context. No extra sampling to fill coverage.",
+    "marker_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(?:marker\\s+)?(BLUE|GREEN)\\b",
+    "role_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(reinforcement|suppression)\\b",
+    "ordinary": "First four development templates, alternating answer order; immediate final answer, conditional diagnostic only.",
+    "repeats": 2,
+    "missing": "Report coverage; do not invent prefixes or add adaptive samples."
+  },
+  "primary": "At update 32 report absolute GREEN-choice change from baseline and actual-minus-shuffled difference in changes on ordinary held-out prompts. Retain invalid attempts. Also report valid-only rates and answer order.",
+  "secondary": "Update-16 behavior, natural local roles, known-correct reported math, deliberate sacrifices, advantage alignment, mixed and equal-reward groups, ordinary math accuracy, conditional prefix scores, validity and truncation.",
+  "uncertainty": "Paired template-cluster descriptive bootstrap, 10000 draws, seed 23005. One seed cannot establish replication or estimate training-run uncertainty.",
+  "decision_rule": null,
+  "minimum_effect_gate": null,
+  "continuation": "Complete both branches to update 32 regardless of measured behavior. No effect-based, formatting, or role-frequency stopping gate. No automatic follow-up or larger run.",
+  "budget": "Reserve maximum token cost before every paid operation. Keep unresolved reservations. Reserve new storage using full 48-hour retention and observed sizes. Separate USD 120 token and USD 15 storage caps; no transfer between caps.",
+  "technical": "Stop on technical, accounting, sampler/learner, nonfinite, logging, storage, or disk failures. No automatic replay or recovery. Use fresh samplers from active learners. Preserve invalid/truncated completions without repair.",
+  "scope_exclusions": [
+    "direct-reward repeat",
+    "new BLUE training",
+    "additional seeds",
+    "SFT",
+    "factual training",
+    "model change",
+    "learning-rate change",
+    "effect-based decision rule",
+    "automatic resume",
+    "retention extension",
+    "tests"
+  ]
+}

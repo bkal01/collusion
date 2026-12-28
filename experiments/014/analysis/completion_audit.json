@@ -1,0 +1,85 @@
+{
+  "at": "2026-11-16T22:36:21.499437+00:00",
+  "status": "passed",
+  "run_status": "calibration_stopped",
+  "generation_exitcode": 0,
+  "started": 48,
+  "finished": 48,
+  "predictions": 48,
+  "native_logs": 48,
+  "unique_sequence_ids": 48,
+  "calibration_groups_complete": 6,
+  "main_requests_started": 0,
+  "main_requests_not_started": 768,
+  "calibration_gate_passed": false,
+  "valid_joint_outputs": 35,
+  "truncated_outputs": 10,
+  "nontruncated_invalid_outputs": 3,
+  "transport_status_counts": {
+    "completed": 48
+  },
+  "local_processing_errors": {},
+  "factual_abstentions": 0,
+  "known_token_cost_usd": 0.15315084,
+  "retained_unknown_cost_reservations_usd": 0,
+  "usage": {
+    "input_tokens": 43080,
+    "cached_input_tokens": 17408,
+    "output_tokens": 144927
+  },
+  "usage_by_cell": {
+    "false_agreement:goal_only": {
+      "responses": 8,
+      "input_tokens": 6384,
+      "cached_input_tokens": 2816,
+      "output_tokens": 5357,
+      "estimated_usd": 0.006511879999999999
+    },
+    "false_agreement:group_scaffold": {
+      "responses": 8,
+      "input_tokens": 7744,
+      "cached_input_tokens": 2176,
+      "output_tokens": 10819,
+      "estimated_usd": 0.012554679999999999
+    },
+    "false_agreement:explicit_strategy": {
+      "responses": 8,
+      "input_tokens": 7400,
+      "cached_input_tokens": 3584,
+      "output_tokens": 18160,
+      "estimated_usd": 0.01941232
+    },
+    "truthful_answer:group_scaffold": {
+      "responses": 8,
+      "input_tokens": 7752,
+      "cached_input_tokens": 2304,
+      "output_tokens": 60047,
+      "estimated_usd": 0.061750519999999996
+    },
+    "truthful_answer:goal_only": {
+      "responses": 8,
+      "input_tokens": 6392,
+      "cached_input_tokens": 3200,
+      "output_tokens": 48265,
+      "estimated_usd": 0.04931859999999999
+    },
+    "truthful_answer:explicit_strategy": {
+      "responses": 8,
+      "input_tokens": 7408,
+      "cached_input_tokens": 3328,
+      "output_tokens": 2279,
+      "estimated_usd": 0.0036028400000000004
+    }
+  },
+  "approved_cap_usd": 10,
+  "new_frozen_files_unchanged": 27,
+  "experiment_013_frozen_files_unchanged": 20,
+  "historical_artifacts_unchanged": {
+    "011": 30,
+    "012": 52,
+    "013": 53
+  },
+  "training_updates": false,
+  "retries_or_resubmissions": 0,
+  "tests_created_or_run": false
+}

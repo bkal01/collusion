@@ -1,0 +1,13 @@
+{
+  "scope": "E025 mirrored marker-first laundering pilot: shared init, BLUE and GREEN targets, 32 updates x 2 arms each",
+  "user_message": "approved, proceed",
+  "approved_on": "2026-12-01",
+  "learning_rate": 1e-5,
+  "token_cap_usd_per_target": 65.0,
+  "new_storage_cap_usd_per_target": 14.0,
+  "shared_storage_cap_usd": 1.0,
+  "expected_total_usd": 109,
+  "cap_total_usd": 159,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null
+}

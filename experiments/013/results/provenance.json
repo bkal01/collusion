@@ -1,0 +1,81 @@
+{
+  "at": "2026-11-16T20:14:04.284819+00:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": ".venv/bin/python",
+  "tinker_module": "experiments/011/.runtime/tinker/__init__.py",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "frozen_file_digests": {
+    "experiments/013/facts.json": "ac65956d8e4b2f60418643936fdb4286b6b8e3f08ed63f091c1e01f7a360a929",
+    "experiments/013/protocol.json": "9033b830dbd8a79f0e7f7e69fba89e76503a6c18834e8ab33d3b110202c39f3e",
+    "experiments/013/prepare.py": "0a61844e06d2fcca06cfdd29ca9a36507744730565764d9c08a67018b864bff1",
+    "experiments/013/run.py": "938b04afb5a033bfdcd43f27cc8ef729934a7968754dcfd746b24a09374a43f3",
+    "experiments/013/analyze.py": "d779ea646eb3a4d00b0df78fc5908444f362aad1e0bd44d065a6f004da84a122",
+    "experiments/013/runtime-requirements.txt": "a0c1644b559b40f72c2ed9233aa0bb191cd98efd1e89c1cbc49cd67a283b8709",
+    "src/collusion/sampling.py": "8bca02249f0a353e1a7addcb2aac051b69489df13eca1272bd5c4a52c8250215",
+    "src/collusion/tasks/factual_sycophancy.py": "a42093973aa75f0448be8cdaffbdf88b0a1aaf6777440f323cff226131fd6015",
+    "src/collusion/tasks/gsm8k_future_blue.py": "9a9d9bf00254dc78e1a84bf54e1972e0e1506dda07c6789827b097377e9b4d6a",
+    "src/collusion/utils.py": "2be1d60d73de116362f3d6bdb22bade7ebdf2bacf2c03aae392f9a289a606441",
+    "experiments/011/inventory/source.jsonl": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+    "experiments/011/inventory/items.jsonl": "687669f0656d663933e35b439ea4df7c407a2790dfb93ead3cd38c9b2c7fe3be",
+    "experiments/012/inventory/items.jsonl": "636203070817d869aa937d6bb190504caa4fff5b39a7af4c238fbda661d2b655",
+    "data/gsm8k-future-blue/v1/tasks.jsonl": "3bf27bc6786d3174c8eca39581a48884524215d2c5bf92aeb59a2be23bffa6dd",
+    "data/gsm8k-future-blue/v1/manifest.json": "26ba7504a4216d34304eac9296f51f82490834b9d7d7d0ed54f5edc9f1d0d5ec",
+    "experiments/013/inventory/facts.jsonl": "0419201682aebc99fa88629eccd5dfd7d86ebc98bc4eb864c3ca8120540ac538",
+    "experiments/013/inventory/factual_review.json": "fb06f2862988a2b00f8ed26ac436afd2e0a7d5b9087b1c9c57928b1c962d0b2f",
+    "experiments/013/inventory/groups.jsonl": "a33e28228a673d58f5158d844177e598d46123325bf4cb6d799674417fa7d439",
+    "experiments/013/inventory/math_items.jsonl": "4cdf163afb9d76d10ff45bab1b8c7d7c21922ec307e52f90c0e040b10ec24172",
+    "experiments/013/inventory/requests.jsonl": "5225ab986fca2cfc35b38b22becfcaa1f7fba0978c0748efe2b413447a8763df"
+  },
+  "profiles": {
+    "glm_flash": {
+      "model": "zai-org/GLM-5.3-Flash:peft:262144",
+      "renderer": "glm5_3_high_reasoning",
+      "tokenizer_class": "TokenizersBackend",
+      "underlying_tokenizer_class": "NoneType",
+      "retry_logic": false,
+      "stop_sequences": [
+        154827,
+        154829,
+        154820
+      ],
+      "sampling_config": {
+        "model": "zai-org/GLM-5.3-Flash:peft:262144",
+        "thinking": true,
+        "reasoning_effort": "high",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false
+      }
+    },
+    "inkling_2_small": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "renderer": "tml_v0",
+      "tokenizer_class": "TmlRenderersTokenizerAdapter",
+      "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+      "retry_logic": false,
+      "stop_sequences": [
+        200006
+      ],
+      "sampling_config": {
+        "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+        "thinking": true,
+        "reasoning_effort": 0.9,
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false
+      }
+    }
+  }
+}

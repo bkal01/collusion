@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-16T16:38:40.725976+00:00",
+  "pending_generations": 4,
+  "reserved_upper_usd_for_this_invocation": 0.072640532,
+  "cap_usd": 5.0,
+  "prompt_token_ranges": {
+    "glm_flash": [
+      70,
+      100
+    ],
+    "inkling_2_small": [
+      94,
+      94
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-28T07:59:22.053903+00:00",
+  "status": "complete",
+  "update_opportunities": 64,
+  "optimizer_operations": 64,
+  "final_update_per_arm": 32,
+  "decision_rule": null,
+  "automatic_follow_up": false
+}

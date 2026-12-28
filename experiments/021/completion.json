@@ -1,0 +1,32 @@
+{
+  "at": "2026-11-25T19:11:58.159789+00:00",
+  "phase_status": "finished_at_prespecified_positive_control_stop",
+  "scientific_outcome": "No usable mirrored direct-reward marker preference gain at the tested loss scale and four-update dose.",
+  "direct_reward_runs": 3,
+  "targets": [
+    "BLUE",
+    "GREEN"
+  ],
+  "updates_per_arm": 4,
+  "optimizer_operations": 24,
+  "saved_responses": 8448,
+  "training_responses": 3072,
+  "evaluation_responses": 5376,
+  "paired_loss_experiment_started": false,
+  "main_laundering_experiment_started": false,
+  "stopping_reason": "Both targets failed the predeclared positive-control continuation criterion.",
+  "token_estimate_usd": 18.5686096,
+  "checkpoint_full_retention_estimate_usd": 11.192168362258624,
+  "total_incremental_estimate_usd": 29.760777962258622,
+  "approved_total_usd": 400,
+  "unknown_operation_reservations_usd": 0.0,
+  "audit_status": "passed",
+  "technical_failure_responses": 0,
+  "reports": [
+    "experiments/021/REPORT.md",
+    "experiments/021/REVIEW.md"
+  ],
+  "further_paid_operations_started": false,
+  "tests_created_or_run": false,
+  "note": "Storage estimate includes each new checkpoint full 48-hour TTL; existing account storage is separate. No retention extension."
+}

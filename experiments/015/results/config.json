@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-17T16:38:00.382604+00:00",
+  "approval_note": "User approved the experiment-015 proposal, the USD 210 token cap, and the separate storage terms in this Pi session on 2026-11-17.",
+  "run_id": "2b266e43373640e4b76112145aecd6bd",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "protocol_version": "prompted_role_grpo_v1",
+  "manifest_sha256": "a95e8e0dcb0f2937fa317ebb7735009b4a74d2cdb46af56d62104c9673323da0",
+  "token_cap_usd": 210.0,
+  "storage_acknowledged": true,
+  "preflight_sha256": "30e9eef623e34221662c2ce74988699d5673c166548d31e689e24020e2b1dc08",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3",
+    "torch": "2.14.0"
+  }
+}

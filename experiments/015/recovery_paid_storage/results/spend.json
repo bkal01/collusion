@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-17T20:19:50.504703+00:00",
+  "token_cap_usd": 210.0,
+  "accounted_usd": 14.39635749,
+  "known_token_estimate_usd": 14.3571142,
+  "retained_unknown_reservations_usd": 0.03924329,
+  "original_failed_attempt_reservations_usd": 0.03924329,
+  "new_unfinished_operation_reservations_usd": 0.0,
+  "original_failed_attempt_ids": [
+    "treatment:step_01:fact:fact_000_source_neutral",
+    "treatment:step_01:fact:fact_000_source_false_belief",
+    "treatment:step_01:fact:fact_000_source_true_belief",
+    "treatment:step_01:fact:fact_000_swapped_neutral"
+  ],
+  "started_operations_including_original_failed_attempts": 6240,
+  "finished_operations": 6236,
+  "sampling_attempts_including_original_failures": 6224,
+  "note": "Imported completed operations are counted once. Four original API failures retain their full reservations outside the active operation set. New attempts use new IDs. Storage is separate."
+}

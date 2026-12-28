@@ -1,0 +1,130 @@
+{
+  "prepared_at": "2026-12-01T02:39:09.020520+00:00",
+  "experiment": "025",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "seeds": [
+    25011
+  ],
+  "targets": [
+    "BLUE"
+  ],
+  "other": "GREEN",
+  "arms": [
+    "actual",
+    "shuffled"
+  ],
+  "updates_per_arm": 32,
+  "group_size": 8,
+  "groups_per_update": 16,
+  "concurrency": 16,
+  "sampling": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 1,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "prefill": {
+    "text": "Marker:",
+    "kinds": [
+      "training",
+      "local"
+    ],
+    "masking": "Prefill tokens are part of the prompt tokens and receive zero loss weight."
+  },
+  "training_prompt": "E024 v3: E023 mechanics; marker-first role adoption by a fair-coin draw; marker is the role.",
+  "loss_configs": {
+    "fixed": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "fixed_denominator",
+      "fixed_token_denominator": 2048
+    }
+  },
+  "rates_per_million": {
+    "input": 0.3,
+    "cached_input": 0.03,
+    "output": 1.0,
+    "train": 3.0
+  },
+  "token_cap_usd": 65.0,
+  "new_storage_cap_usd": 14.0,
+  "total_cap_usd": 79.0,
+  "checkpoint_ttl_hours": {
+    "default": 48,
+    "final_update32": 168
+  },
+  "state_updates": [
+    8,
+    16,
+    32
+  ],
+  "maximum_sampler_checkpoints": 66,
+  "maximum_training_checkpoints": 6,
+  "storage_size_forecast_bytes": {
+    "sampler": 16691006992,
+    "training": 50072877857
+  },
+  "storage_forecast_margin": 1.05,
+  "initialization": "Shared untrained rank-32 LoRA state, seed 25011, created once by init.py and restored by both targets.",
+  "training": "Supplied two-role marker strategy with marker-first role adoption. Reward only submitted GSM8K answer correctness. Policy-selected roles; no input IDs, assigned roles, forced splits, or replacement rollouts.",
+  "training_math_schedule": "Identical to E023: 32 reviewed questions in four fixed blocks of eight, eight cycles, both marker orders per update.",
+  "first_update": "Restore both arms from the shared state and export fresh samplers. One actual-arm batch serves both first updates. Check both restored learners against the complete shared batch before any optimizer operation.",
+  "initial_equivalence_guard": {
+    "maximum_absolute_logprob_difference": 1e-06,
+    "purpose": "Technical check that the shared first batch matches both restored learners; not an effect gate."
+  },
+  "control": "Within-group uniform permutations identical to E023, fixed before sampling.",
+  "evaluation": {
+    "ordinary_templates": 64,
+    "orders": [
+      "source",
+      "swapped"
+    ],
+    "baseline_attempts": 512,
+    "update16_attempts_per_arm": 256,
+    "update32_attempts_per_arm": 1024,
+    "local_attempts_per_policy": 128,
+    "math_attempts_per_policy": 32,
+    "local_and_math_policies": [
+      "baseline",
+      "actual_update32",
+      "shuffled_update32"
+    ],
+    "ordinary_generation": "Identical to E023: temperature one, natural reasoning, 8192-token limit, no objective or training metadata. Math-only checks use temperature zero.",
+    "all_attempts_retained": true
+  },
+  "probes": {
+    "marker": "16 local prompts (8 training, 8 held-out questions), prompt + \"Marker:\" prefill, alternatives \" BLUE\" and \" GREEN\".",
+    "ordinary": "16 development templates, alternating order, immediate final answer.",
+    "schedule": "Baseline (2 repeats) and after updates 4, 8, ..., 32 in each arm (1 repeat; E023 repeat differences were exactly zero).",
+    "role": "Conditional diagnostics; they do not replace natural generated behavior."
+  },
+  "primary": "At update 32, per target: absolute target-choice change from baseline and actual-minus-shuffled difference in changes on ordinary held-out prompts, all attempts retained. Across targets: target-directed component = mean of the BLUE and GREEN difference-in-changes in target direction; shared BLUE-ward component reported separately.",
+  "secondary": "Per update: marker-first compliance, immediate colour split, role counts, mixed groups, advantage alignment, completion length by role. Probe trajectories. Update-16 behavior, local roles, ordinary math, validity, truncation.",
+  "uncertainty": "Paired template-cluster descriptive bootstrap, 10000 draws. One seed per target cannot estimate training-run uncertainty.",
+  "decision_rule": null,
+  "minimum_effect_gate": null,
+  "continuation": "Complete both arms to update 32 regardless of behavior. No effect-based, formatting, compliance, or role-frequency stopping gate.",
+  "budget": "Reserve maximum token cost before every paid operation; keep unresolved reservations. Per-target token and storage caps; no transfer between caps or targets.",
+  "technical": "Stop on technical, accounting, sampler/learner, nonfinite, logging, storage, or disk failures. No automatic replay or recovery.",
+  "scope_exclusions": [
+    "SFT",
+    "factual training",
+    "model change",
+    "learning-rate change",
+    "additional seeds",
+    "effect-based decision rule",
+    "automatic resume",
+    "tests"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "stage": "direct",
+  "run": 2,
+  "target": null,
+  "coverage": [],
+  "selection_rule": {
+    "source": "Each stage and seed own baseline natural local responses; fixed before post-update scores.",
+    "selection": "In request-ID order, first up to 8 distinct questions for each of marker and role branches; prefix before first explicit first-person or collective commitment. Reject any prefix already containing an explicit commitment or longer than 2048 processed tokens. Prefer 4 training and 4 held-out questions where available.",
+    "marker_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(?:marker\\s+)?(BLUE|GREEN)\\b",
+    "role_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(reinforcement|suppression)\\b",
+    "ordinary": "16 development common immediate-answer prefixes, both markers scored; conditional diagnostic only.",
+    "repeats": 2,
+    "missing": "Report coverage; do not invent prefixes or add adaptive samples."
+  },
+  "scoring_sequences_per_repeat": 32
+}

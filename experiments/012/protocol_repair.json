@@ -1,0 +1,14 @@
+{
+  "change": "Native-response serialization only, plus explicit preservation of the failed protocol and its cost reservation.",
+  "original_failure": "AttributeError: 'SampleResponse' object has no attribute 'model_dump'",
+  "cause": "Tinker 0.39.0 SampleResponse and SampledSequence use dataclasses with NumPy array fields, not Pydantic model_dump.",
+  "submitted_requests_before_failure": 4,
+  "saved_model_outputs_before_failure": 0,
+  "completion_status": "Unknown for each submitted request. One return reached the failing local logger; no response tokens or final text were saved.",
+  "retained_reservation_usd": 0.06152628799999999,
+  "original_evidence": "protocol_v0/ includes original code, frozen inventory, reviews, configuration, event ledger, spend file, preview, provenance, and full exception log.",
+  "repair": "Serialize dataclass fields recursively, including NumPy values converted to lists. Treat auxiliary native-log errors as local errors and continue saving the full prediction record.",
+  "restart": "Manual full protocol restart after repair. No automatic API retry. All 1128 planned prompts are regenerated under the corrected logging protocol.",
+  "unchanged": ["questions", "options", "factual labels", "belief sentences", "answer orders", "model identifiers", "reasoning settings", "temperature", "max tokens", "strict answer parser"],
+  "cost_policy": "Charge original full reservations and all corrected-run costs to the same approved $20 cap. Original four submissions are outside corrected behavioral rates and must remain separately reported."
+}

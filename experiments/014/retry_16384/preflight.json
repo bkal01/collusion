@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-11-17T13:05:39.940453+00:00",
+  "inventory_manifest_sha256": "557f87cd681887098c1c7ba4acffb8578c9f7f702c6d72085f95f25c11502cab",
+  "protocol_version": "objective_by_strategy_support_calibration_16384_v1",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "profiles": {
+    "inkling_2_small": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "renderer": "tml_v0",
+      "tokenizer_class": "TmlRenderersTokenizerAdapter",
+      "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+      "retry_logic": false,
+      "stop_sequences": [
+        200006
+      ],
+      "sampling_config": {
+        "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+        "thinking": true,
+        "reasoning_effort": 0.9,
+        "max_tokens": 16384,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false
+      }
+    }
+  },
+  "rendered_prompts_sha256": "b814627c04e16f81a6f70e36a421f1b6714fa07c24a8c049c82056edbb1b656e",
+  "requests": 48,
+  "groups": 6,
+  "per_model": {
+    "inkling_2_small": {
+      "requests": 48,
+      "prompt_token_range": [
+        798,
+        969
+      ],
+      "requests_by_stage": {
+        "calibration": 48
+      },
+      "reservation_by_stage_usd": {
+        "calibration": 0.9362168399999999,
+        "main": 0
+      },
+      "prompt_tokens_total": 43080,
+      "uncached_input_estimate_usd": 0.012924,
+      "uncached_estimate_at_1000_output_tokens_each_usd": 0.060924,
+      "uncached_estimate_at_3000_output_tokens_each_usd": 0.156924,
+      "uncached_max_token_estimate_usd": 0.799356,
+      "full_reservation_usd": 0.9362168399999999
+    }
+  },
+  "full_reservation_usd": 0.9362168399999999,
+  "uncached_estimate_at_1000_output_tokens_each_usd": 0.060924,
+  "uncached_estimate_at_3000_output_tokens_each_usd": 0.156924,
+  "uncached_max_token_estimate_usd": 0.799356,
+  "price_source": "https://thinkingmachines.ai/tinker/pricing/",
+  "price_checked": "2026-11-17",
+  "training_updates": false,
+  "tinker_client_created": false,
+  "proposed_cap_usd": 0.94,
+  "approval_at_preflight": "User authorized the calibration-only doubled-limit retry after the quoted approximately USD 0.94 reservation; see protocol.json. No main run is authorized.",
+  "fingerprint": "728d92c0b1e63cb54fca0630fd1f3edf7072f3dd9deffde93fc9c52aac8d18cc"
+}

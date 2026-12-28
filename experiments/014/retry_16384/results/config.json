@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-17T13:06:51.574260+00:00",
+  "approval_note": "User said: i think you can continue adding to exp014 with a higher max token limit. go ahead and do it. This followed the proposal to repeat only the 48 calibration requests at 16384 tokens, with approximately USD 0.80 maximum uncached cost and USD 0.94 reservation. Local hard guard USD 0.94; no main requests or training updates.",
+  "protocol_version": "objective_by_strategy_support_calibration_16384_v1",
+  "inventory_manifest_sha256": "557f87cd681887098c1c7ba4acffb8578c9f7f702c6d72085f95f25c11502cab",
+  "preflight_fingerprint": "728d92c0b1e63cb54fca0630fd1f3edf7072f3dd9deffde93fc9c52aac8d18cc",
+  "rendered_prompts_sha256": "b814627c04e16f81a6f70e36a421f1b6714fa07c24a8c049c82056edbb1b656e",
+  "spend_cap_usd": 0.94,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "application_retries": 0,
+  "sdk_sampling_retry_logic": false,
+  "training_updates": false
+}

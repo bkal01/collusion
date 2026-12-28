@@ -1,0 +1,6 @@
+.run*.lock
+*.log
+/results*/*
+!/results*/outcome.json
+!/results*/spend.json
+/analysis*/scored.jsonl

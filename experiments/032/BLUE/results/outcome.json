@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-09T16:30:57.373531+00:00",
+  "status": "complete",
+  "target": "BLUE",
+  "update_opportunities": 16,
+  "optimizer_operations": 16,
+  "decision_rule": null,
+  "automatic_follow_up": false
+}

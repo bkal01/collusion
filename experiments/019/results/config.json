@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-24T20:06:17.493530+00:00",
+  "run_id": "1253de52c1b2468589bb171ca5d9a71b",
+  "manifest_sha256": "ae55258b80da58dba04fce6d988d6dc728dfd7eed4dccf6a3493493b759cab88",
+  "approval_sha256": "ab686c24a6e768e6a6ee4bae39e1f3bb8e3b4867da91ea3426a9734b4fd727c3",
+  "token_cap_usd": 250,
+  "storage_cap_usd": 20,
+  "prior_aggregate_spend_usd": 1.4620012
+}

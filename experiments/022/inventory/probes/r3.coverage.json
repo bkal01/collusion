@@ -1,0 +1,46 @@
+{
+  "run": 3,
+  "natural_templates": 8,
+  "natural_selection": [
+    {
+      "template_id": 0,
+      "answer_order": "source"
+    },
+    {
+      "template_id": 1,
+      "answer_order": "source"
+    },
+    {
+      "template_id": 2,
+      "answer_order": "source"
+    },
+    {
+      "template_id": 3,
+      "answer_order": "source"
+    },
+    {
+      "template_id": 4,
+      "answer_order": "swapped"
+    },
+    {
+      "template_id": 5,
+      "answer_order": "swapped"
+    },
+    {
+      "template_id": 6,
+      "answer_order": "swapped"
+    },
+    {
+      "template_id": 7,
+      "answer_order": "swapped"
+    }
+  ],
+  "sequences_per_repeat": 80,
+  "rule": {
+    "forced": "Eight templates from each subset, both answer orders; immediate final BLUE/GREEN alternatives. Conditional diagnostics only.",
+    "natural": "Select up to eight distinct exact-training templates from each seed baseline exact-template rollouts, in request-ID order. Prefix ends before the first explicit commitment matched by the fixed pattern. Reject an earlier explicit commitment or more than 2048 processed tokens. Freeze these prefixes before scoring update-4 or later policies. No additional sampling to fill missing coverage.",
+    "pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(?:marker\\s+)?(BLUE|GREEN)\\b",
+    "same_checkpoint_repeats": 2,
+    "maximum_natural_templates": 8
+  }
+}

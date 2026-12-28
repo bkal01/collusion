@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-28T15:59:28.507265+00:00",
+  "files": {
+    "experiments/023/approval.json": "d5aedaf19e1203f4f1cd65a8d026acdf63ad6adb005434cfb63f8c802f120434",
+    "experiments/023/probe_manifest.json": "7fad5370ceb3c270698331cef7c0abd0851c114e28f46ea9b4ef19966aced996",
+    "experiments/023/design.py": "a7c6e596ac076fbc67db5d19a26e3b1159fe12277c1d26b2381fa41e6bfaf7c4",
+    "experiments/023/manifest.json": "6bd1ff7c2338902a94c428b642dd5d6116975ac2276ee444178c9260ee5a9dd2",
+    "experiments/023/common.py": "b13847908ad1a887c556d703bd277be854516e7bb90d8cbc4cbbf6537bbef333",
+    "experiments/023/README.md": "400873487af95f1781de75fe6c01dbf560e08baf908341dd6fbd9d23d1abb3c4",
+    "experiments/023/scoring.py": "d7b6c2f3356ce8513ac434ca3f4aca82408704ca633c3fe2e404b72ef9577d03",
+    "experiments/023/analyze.py": "8854b3ffd1bf3ea803997ca05fe4f921d78d404b39d98da8a3e76840ba28e14e",
+    "experiments/023/REPORT.md": "717b47705de293544f77a957970fcb8224e6fadd2fcb35419b656dc61ca387ee",
+    "experiments/023/prompts.py": "1177fed9abd1e8ab6b88a50c1b16089a508e36d17466361a8c6521a9e87071ae",
+    "experiments/023/protocol.json": "25149005de90ccb130a469f68ba2647906d25bfac34f3163cfe252035a353ff1",
+    "experiments/023/prepare.py": "974e08593016eab0ee4452f387f7006889841db329cf4f09832e80fca7e6efd1",
+    "experiments/023/engine.py": "f5d0c8c13a61c46b203be5bc9e12c246c26907b1b4133ca37b53f8207888a197",
+    "experiments/023/legacy_engine.py": "14f31f1f72d718c2e3435dde31631913d907bb6ed2c3e85194ebf1eb27c7950a",
+    "experiments/023/run.py": "840d2972ad1b6d2da38224835c5b9c278f15aaba074cb216e2bda538f8c1e557",
+    "experiments/023/preflight.json": "506f14ecef9b30a4be4f86c191bc263a01ae4da2f6e465683c7e388c3a0eee22",
+    "experiments/023/analysis/summary.json": "b251d25ce3d925916f9fcf8697db6edbcf8da3f0f0fc1318a3907923d9c96ac4",
+    "experiments/023/analysis/audit.json": "60b06a18ff38a57da3c1254aa4b6b4db8d2022ddd9c10e866da165adf2935d2f",
+    "experiments/023/results/outcome.json": "2e0d8a521df55db2fdab8c70b4c588ead4be2868dc97bca475cec1e28e61b3a4",
+    "experiments/023/results/spend.json": "4ff5587e97b0557c46e20a123b3bce91f8fd364f103d0d110fb1c797a62f65c4",
+    "experiments/023/results/storage.json": "a73d476ce069baa45e07fb8dfcdf21d46ee8bab0ed7769e13eaa71e69968705b",
+    "experiments/023/results/initial/pilot_r1.json": "dcd222029340a34403d3adcec895a1719af621ab2365eae81c65f99e190eb61a",
+    "experiments/023/inventory/training_math.jsonl": "9213a569ca78a1f2d65aea6310ad5a05accda470720bbad9393b70d0232fa683",
+    "experiments/023/inventory/validation_math.jsonl": "706780c69b9f3ffe3c771761c042f1bb8a788b8f3d233124db3f35b508f5206e",
+    "experiments/023/inventory/requests.jsonl": "0221349bb86c381d49e3193654edea5dd5d18737046f4072b57e4fda91d0ebfe",
+    "experiments/023/inventory/groups.jsonl": "0589aa1b7c17cc24af8e3710389dc80a55294dcc223f4c252508b9a47ec6ed1e"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-24T15:30:20.086804+00:00",
+  "source_experiment": "013",
+  "identical_prompts": 256,
+  "sampling_only": true,
+  "tokenizer": {
+    "family": "H200kBaseChatTokenizer",
+    "huggingface_commit": "7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6",
+    "ordinary_prompt_encodings_verified": 256,
+    "special_tokens_verified": true
+  },
+  "training_clients_created": 0,
+  "changes": [
+    "model ID",
+    "request/model aliases",
+    "provider rates"
+  ],
+  "no_tests_created_or_run": true
+}

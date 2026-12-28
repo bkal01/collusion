@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-25T14:14:18.097238+00:00",
+  "scope": "Separate post-hoc offline mechanism review; original E020 artifacts remain sealed and unchanged.",
+  "files": {
+    "experiments/020/mechanism_review/REPORT.md": "61d7534b262c77a455524709c4bec716b18e4c20a33a9d90ef2fea5b592d44db",
+    "experiments/020/mechanism_review/analysis.log": "501b0fe595586d907846b7875483134f11cf77bbf4ed909943e798f857571560",
+    "experiments/020/mechanism_review/analyze.py": "12c28b66513222d7c2fa9b2a880b7c8f9f531925c3e3cfddbf739a9f3e7232a2",
+    "experiments/020/mechanism_review/examples.jsonl": "247fa7a3ffb5ecbf1cc99dfc50e79f19481cdc727ab844f609fedc4a6b8c114f",
+    "experiments/020/mechanism_review/integrity.json": "47d40d356952c2d2c90f3e6aacc74ab77940184e9c32643761e49c5445e2a5b9",
+    "experiments/020/mechanism_review/length_normalization_groups.jsonl": "b7f091bd4e57eb16e6e39063b3c46b9787e1255355cff2fe530a293e657984f3",
+    "experiments/020/mechanism_review/summary.json": "e12c0b5d0a21e34030c38ebd2d6a588e0bbab046b908b85c5f8df251efa6d704",
+    "experiments/020/mechanism_review/token_diagnostics.jsonl": "afaeaa8338a354710066460041c15d01534ce30153a359369cb7cd24eef8d217",
+    "experiments/020/mechanism_review/training_context_contrasts.jsonl": "1a411be9bf04227002bacc1e6d9ad911ac4ac4049b5468308ed8a8ce105caddb"
+  }
+}

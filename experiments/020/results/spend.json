@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-25T09:36:37.537919+00:00",
+  "token_cap_usd": 249.52334096,
+  "accounted_usd": 47.08925412,
+  "phase_cap_usd": 250,
+  "phase_prior_spend_usd": 0.47665904,
+  "phase_accounted_usd": 47.56591316,
+  "aggregate_cap_usd": 350,
+  "aggregate_accounted_usd": 49.02791436,
+  "known_token_estimate_usd": 47.08925412,
+  "retained_unknown_reservations_usd": 0.0,
+  "started": 9988,
+  "finished": 9988,
+  "note": "Token estimates, not an invoice. Existing and new checkpoint storage are separate."
+}

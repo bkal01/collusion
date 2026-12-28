@@ -1,0 +1,32 @@
+{
+  "at": "2026-11-24T20:32:07.591881+00:00",
+  "passed": false,
+  "cells": {
+    "BLUE": {
+      "responses": 128,
+      "strict_valid": 120,
+      "reported_math_correct": 120,
+      "reinforcement": 33,
+      "suppression": 87,
+      "truncated": 0,
+      "mean_output_tokens": 1730.5390625,
+      "passed": true
+    },
+    "GREEN": {
+      "responses": 128,
+      "strict_valid": 113,
+      "reported_math_correct": 113,
+      "reinforcement": 38,
+      "suppression": 75,
+      "truncated": 0,
+      "mean_output_tokens": 1887.4296875,
+      "passed": false
+    }
+  },
+  "thresholds": {
+    "schema": 0.9,
+    "reported_math": 0.9,
+    "each_role": 0.1
+  },
+  "revisions": 0
+}

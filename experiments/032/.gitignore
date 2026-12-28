@@ -1,0 +1,16 @@
+*.log
+*.pid
+*.exitcode
+.run.lock
+*/results/*
+!*/results/outcome.json
+!*/results/spend.json
+!*/results/storage.json
+!*/results/progress.json
+!*/results/updates.jsonl
+*/inventory/requests.jsonl
+*/inventory/rendered_prompts.jsonl
+*/results_stopped_disk/*
+!*/results_stopped_disk/outcome.json
+!*/results_stopped_disk/spend.json
+!*/results_stopped_disk/storage.json

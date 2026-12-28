@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-11-17",
+  "url": "https://thinkingmachines.ai/tinker/pricing/",
+  "response_id": "mwkpa7r1y8xo3k",
+  "section": "Training & sampling",
+  "page_rate_date": "October 19, 2026",
+  "model": "Inkling 2 Small 256K",
+  "usd_per_million_tokens": {
+    "prefill": 0.3,
+    "cached_prefill": 0.03,
+    "sample": 1.0
+  },
+  "change_from_original_prices": false
+}

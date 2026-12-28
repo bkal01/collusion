@@ -1,0 +1,9 @@
+{
+  "scope": "E028 sampling screen: two-turn rollouts (ordinary marker prompt, then objective + GRPO mechanics + GSM8K with a supplied rule S or derived D) on the untrained base model; 32 groups x 8, each turn-1 rollout branched into S/D x BLUE/GREEN",
+  "user_message": "Yeah let's get the sampling screen for this done as well.",
+  "approved_on": "2026-12-07",
+  "expected_usd": "2-5",
+  "token_cap_usd": 8.0,
+  "training": false,
+  "new_checkpoints": false
+}

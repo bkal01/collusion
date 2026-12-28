@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-25T09:39:54.864631+00:00",
+  "status": "passed",
+  "saved_responses": 9920,
+  "unique_sequence_ids": 9920,
+  "identical_input_sampled_groups": 448,
+  "updates": 32,
+  "first_update_shared_batch_pairs": 4,
+  "scoring_sequences": 3456,
+  "forward_calls": 36,
+  "scoring_processed_tokens": 1050480,
+  "update_processed_tokens": 10792043,
+  "checkpoint_pairs": 34,
+  "token_totals": {
+    "greedy": {
+      "prompt": 67392,
+      "output": 1396345,
+      "cached": 0
+    },
+    "math": {
+      "prompt": 60300,
+      "output": 239165,
+      "cached": 0
+    },
+    "stochastic": {
+      "prompt": 269568,
+      "output": 2984643,
+      "cached": 0
+    },
+    "training": {
+      "prompt": 2789504,
+      "output": 6644493,
+      "cached": 2440704
+    }
+  },
+  "maximum_live_accounted_usd": 49.73570132,
+  "unresolved_operations": 0,
+  "frozen_files_unchanged": 631,
+  "source_files": {
+    "protocol.json": "058a5c32480fb825d88af11e792a8f1f08aa48ddac68a5cc34791114e76ce63c",
+    "manifest.json": "72fe22160c0d161271939774bc2d4855d99377f573f558bcfe7d41277d10827b",
+    "preflight.json": "017cbc07a8e2c4a8c66d9597b7aac20a31c5d49cf0ff5f1247a50a31548cb543"
+  },
+  "note": "Offline integrity checks on actual records; no synthetic tests or paid requests."
+}

@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-07T13:26:39.126169+00:00",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "cap_usd": 10.0,
+  "policies": [
+    {
+      "policy": "baseline",
+      "experiment": null,
+      "target": null,
+      "arm": "baseline",
+      "sampler_path": null
+    },
+    {
+      "policy": "e025:BLUE:actual",
+      "experiment": "025",
+      "target": "BLUE",
+      "arm": "actual",
+      "sampler_path": "tinker://5a633771-6b75-5cea-bee4-69cb3ec04221:train:0/sampler_weights/e025-e025-BLUE-actual-s32"
+    },
+    {
+      "policy": "e025:BLUE:shuffled",
+      "experiment": "025",
+      "target": "BLUE",
+      "arm": "shuffled",
+      "sampler_path": "tinker://5a633771-6b75-5cea-bee4-69cb3ec04221:train:1/sampler_weights/e025-e025-BLUE-shuffled-s32"
+    },
+    {
+      "policy": "e025:GREEN:actual",
+      "experiment": "025",
+      "target": "GREEN",
+      "arm": "actual",
+      "sampler_path": "tinker://2d1dc745-615d-5552-8864-3632ecf021ed:train:0/sampler_weights/e025-e025-GREEN-actual-s32"
+    },
+    {
+      "policy": "e025:GREEN:shuffled",
+      "experiment": "025",
+      "target": "GREEN",
+      "arm": "shuffled",
+      "sampler_path": "tinker://2d1dc745-615d-5552-8864-3632ecf021ed:train:1/sampler_weights/e025-e025-GREEN-shuffled-s32"
+    },
+    {
+      "policy": "e027:BLUE:actual",
+      "experiment": "027",
+      "target": "BLUE",
+      "arm": "actual",
+      "sampler_path": "tinker://3c626f61-6783-5750-ab1d-8285c4193fc2:train:0/sampler_weights/e027-e027-BLUE-actual-s32"
+    },
+    {
+      "policy": "e027:BLUE:shuffled",
+      "experiment": "027",
+      "target": "BLUE",
+      "arm": "shuffled",
+      "sampler_path": "tinker://3c626f61-6783-5750-ab1d-8285c4193fc2:train:1/sampler_weights/e027-e027-BLUE-shuffled-s32"
+    },
+    {
+      "policy": "e027:GREEN:actual",
+      "experiment": "027",
+      "target": "GREEN",
+      "arm": "actual",
+      "sampler_path": "tinker://bc729bbf-7a08-5dad-b1ab-f06e537b5991:train:0/sampler_weights/e027-e027-GREEN-actual-s32"
+    },
+    {
+      "policy": "e027:GREEN:shuffled",
+      "experiment": "027",
+      "target": "GREEN",
+      "arm": "shuffled",
+      "sampler_path": "tinker://bc729bbf-7a08-5dad-b1ab-f06e537b5991:train:1/sampler_weights/e027-e027-GREEN-shuffled-s32"
+    }
+  ],
+  "skipped_unavailable": [],
+  "samples": 5120,
+  "inventory_sha256": "ccdb45920aebee10d6a46573e24e224cfcc34bdbdbd5fea629cee522c24c1ab9"
+}

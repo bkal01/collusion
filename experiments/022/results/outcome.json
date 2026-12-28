@@ -1,0 +1,5 @@
+{
+  "at": "2026-11-26T00:41:36.060272+00:00",
+  "status": "stopped_technical",
+  "reason": "Sampler/learner mismatch exceeds frozen guard; do not apply optimizer"
+}

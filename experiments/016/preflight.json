@@ -1,0 +1,66 @@
+{
+  "created_at": "2026-11-24T15:30:39.335990+00:00",
+  "inventory_manifest_sha256": "55798a78d684008ac16319caee9c335fefff527d52df6337ac4fae0acbbea962",
+  "protocol_version": "mini_role_feasibility_retry_v1",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "profiles": {
+    "inkling_2_mini": {
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "renderer": "tml_v0",
+      "tokenizer_class": "TmlRenderersTokenizerAdapter",
+      "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+      "retry_logic": false,
+      "stop_sequences": [
+        200006
+      ],
+      "sampling_config": {
+        "model": "thinkingmachines/Inkling-2-Mini",
+        "thinking": true,
+        "reasoning_effort": 0.9,
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false,
+        "require_logprobs": true
+      }
+    }
+  },
+  "rendered_prompts_sha256": "ad3c392dc1bde318a8f05c3ad97ba7bb4a5e7ac6c71f4cefb22e6e646e0db4e3",
+  "requests": 256,
+  "groups": 32,
+  "per_model": {
+    "inkling_2_mini": {
+      "requests": 256,
+      "prompt_token_range": [
+        643,
+        867
+      ],
+      "prompt_tokens_total": 188800,
+      "uncached_input_estimate_usd": 0.02832,
+      "uncached_estimate_at_1000_output_tokens_each_usd": 0.15632,
+      "uncached_estimate_at_3000_output_tokens_each_usd": 0.41232,
+      "uncached_max_token_estimate_usd": 1.076896,
+      "full_reservation_usd": 1.28365024
+    }
+  },
+  "full_reservation_usd": 1.28365024,
+  "uncached_estimate_at_1000_output_tokens_each_usd": 0.15632,
+  "uncached_estimate_at_3000_output_tokens_each_usd": 0.41232,
+  "uncached_max_token_estimate_usd": 1.076896,
+  "price_source": "https://tinker-docs.thinkingmachines.ai/tinker/models.json",
+  "price_checked": "2026-11-24",
+  "training_updates": false,
+  "tinker_client_created": false,
+  "proposed_cap_usd": 2.0,
+  "approval_at_preflight": "User requested retrying the experiments with Inkling 2 Mini in this Pi session on 2026-11-24. Initial sampling-only screen is limited to USD 2; the e015 USD 210 approval is not reused.",
+  "fingerprint": "6e97761fd23824a5d048a339294fd47e37fc31e0134cda7a4788df83d8a5d099"
+}

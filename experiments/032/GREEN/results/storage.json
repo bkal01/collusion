@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-09T16:30:44.164052+00:00",
+  "cap_usd": 6.0,
+  "estimated_full_ttl_usd": 4.041619240324945,
+  "outstanding_reservations_usd": 0.0,
+  "full_phase_forecast_usd": 4.041619240324945,
+  "sampler_checkpoints": 17,
+  "training_checkpoints": 4,
+  "retention_hours": {
+    "default": 48,
+    "final_update16": 168
+  },
+  "observed_maximum_sizes_bytes": {
+    "sampler": 16691006992,
+    "training": 50072877857
+  },
+  "existing_account_storage_included": false
+}

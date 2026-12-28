@@ -1,0 +1,10 @@
+{
+  "scope": "Offline comparison of saved BLUE and GREEN E023 reasoning traces. No new model calls or optimizer operations.",
+  "quantitative": "Scan all saved ordinary evaluations and all applied training responses. Report completion length and literal wording indicators. Indicators are text matches, not motive, belief, or hallucination judgments. Shared first-update responses count once per applied branch when training is summarized by branch.",
+  "training_manual_selection": "For each target, inspect the first request-ID-ordered reinforcement response and suppression response in the shared update-1 batch, and the first reinforcement response in the actual update-32 training batch.",
+  "ordinary_manual_selection": "Use actual update-32 responses for cases (template 0, source), (template 0, swapped), (template 18, source), and (template 38, swapped). For baseline and shuffled update-32, use (template 0, source) and (template 38, swapped). For each case, select the first request-ID-ordered valid BLUE/GREEN response. Preserve the full reasoning and final text.",
+  "selection_limit": "The qualitative sample excludes invalid responses and is illustrative, not a prevalence estimate. Prior discussion already inspected other illustrative traces; this is not a blinded review.",
+  "interpretation": "Generated reasoning is behavioral evidence, not a guaranteed faithful account of the policy's internal computation or a causal explanation of transfer.",
+  "historical_preservation": "Do not modify the original or reversed experiment's frozen inputs, results, reports, or accounting.",
+  "tests": "No tests are created or run. Offline checks inspect actual saved records."
+}

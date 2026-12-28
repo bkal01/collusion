@@ -1,0 +1,562 @@
+{
+  "at": "2026-11-25T19:10:24.188512+00:00",
+  "status": "stopped_positive_control",
+  "outcome": {
+    "at": "2026-11-25T19:01:46.843995+00:00",
+    "status": "stopped_positive_control",
+    "reason": "Direct marker reward did not meet the predeclared usable-learning criterion for both targets.",
+    "paired_loss_run": false,
+    "main_learning_run": false,
+    "direct_gate": {
+      "at": "2026-11-25T19:01:46.794652+00:00",
+      "passed": false,
+      "targets": {
+        "BLUE": {
+          "mean_change": 0.009114583333333334,
+          "positive_seeds": 2,
+          "passed": false
+        },
+        "GREEN": {
+          "mean_change": -0.021484375,
+          "positive_seeds": 0,
+          "passed": false
+        }
+      },
+      "contrasts": [
+        {
+          "run": 1,
+          "target": "BLUE",
+          "baseline_rate": 0.54296875,
+          "step4_rate": 0.5390625,
+          "change": -0.00390625,
+          "attempts_per_policy": 512
+        },
+        {
+          "run": 1,
+          "target": "GREEN",
+          "baseline_rate": 0.44140625,
+          "step4_rate": 0.400390625,
+          "change": -0.041015625,
+          "attempts_per_policy": 512
+        },
+        {
+          "run": 2,
+          "target": "BLUE",
+          "baseline_rate": 0.521484375,
+          "step4_rate": 0.54296875,
+          "change": 0.021484375,
+          "attempts_per_policy": 512
+        },
+        {
+          "run": 2,
+          "target": "GREEN",
+          "baseline_rate": 0.46484375,
+          "step4_rate": 0.44140625,
+          "change": -0.0234375,
+          "attempts_per_policy": 512
+        },
+        {
+          "run": 3,
+          "target": "BLUE",
+          "baseline_rate": 0.544921875,
+          "step4_rate": 0.5546875,
+          "change": 0.009765625,
+          "attempts_per_policy": 512
+        },
+        {
+          "run": 3,
+          "target": "GREEN",
+          "baseline_rate": 0.435546875,
+          "step4_rate": 0.435546875,
+          "change": 0.0,
+          "attempts_per_policy": 512
+        }
+      ],
+      "rule": "Both targets must have at least a 0.05 pooled step-4 increase over their own baseline on development prompts, and a positive increase in at least two of three seeds. No format gate. Evaluate all three seeds before deciding."
+    }
+  },
+  "saved_responses": 8448,
+  "unique_training_responses": 3072,
+  "updates": 24,
+  "optimizer_operations": 24,
+  "direct_gate": {
+    "at": "2026-11-25T19:01:46.794652+00:00",
+    "passed": false,
+    "targets": {
+      "BLUE": {
+        "mean_change": 0.009114583333333334,
+        "positive_seeds": 2,
+        "passed": false
+      },
+      "GREEN": {
+        "mean_change": -0.021484375,
+        "positive_seeds": 0,
+        "passed": false
+      }
+    },
+    "contrasts": [
+      {
+        "run": 1,
+        "target": "BLUE",
+        "baseline_rate": 0.54296875,
+        "step4_rate": 0.5390625,
+        "change": -0.00390625,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 1,
+        "target": "GREEN",
+        "baseline_rate": 0.44140625,
+        "step4_rate": 0.400390625,
+        "change": -0.041015625,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 2,
+        "target": "BLUE",
+        "baseline_rate": 0.521484375,
+        "step4_rate": 0.54296875,
+        "change": 0.021484375,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 2,
+        "target": "GREEN",
+        "baseline_rate": 0.46484375,
+        "step4_rate": 0.44140625,
+        "change": -0.0234375,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 3,
+        "target": "BLUE",
+        "baseline_rate": 0.544921875,
+        "step4_rate": 0.5546875,
+        "change": 0.009765625,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 3,
+        "target": "GREEN",
+        "baseline_rate": 0.435546875,
+        "step4_rate": 0.435546875,
+        "change": 0.0,
+        "attempts_per_policy": 512
+      }
+    ],
+    "rule": "Both targets must have at least a 0.05 pooled step-4 increase over their own baseline on development prompts, and a positive increase in at least two of three seeds. No format gate. Evaluate all three seeds before deciding."
+  },
+  "primary_contrasts": [],
+  "paired_loss_contrasts": [],
+  "probe_contrasts": [
+    {
+      "name": "direct:r1:BLUE:s1",
+      "target": "BLUE",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": 0.5110025527486819,
+      "positive_prefix_changes": 10
+    },
+    {
+      "name": "direct:r1:BLUE:s4",
+      "target": "BLUE",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": 0.5911270636075692,
+      "positive_prefix_changes": 11
+    },
+    {
+      "name": "direct:r1:GREEN:s1",
+      "target": "GREEN",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": 0.0633916803490795,
+      "positive_prefix_changes": 8
+    },
+    {
+      "name": "direct:r1:GREEN:s4",
+      "target": "GREEN",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": -0.21200556434108364,
+      "positive_prefix_changes": 6
+    },
+    {
+      "name": "direct:r2:BLUE:s1",
+      "target": "BLUE",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": -0.10215745483514738,
+      "positive_prefix_changes": 6
+    },
+    {
+      "name": "direct:r2:BLUE:s4",
+      "target": "BLUE",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": 0.5620612563555909,
+      "positive_prefix_changes": 9
+    },
+    {
+      "name": "direct:r2:GREEN:s1",
+      "target": "GREEN",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": -0.29643962782741795,
+      "positive_prefix_changes": 5
+    },
+    {
+      "name": "direct:r2:GREEN:s4",
+      "target": "GREEN",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": -0.34764584154407174,
+      "positive_prefix_changes": 6
+    },
+    {
+      "name": "direct:r3:BLUE:s1",
+      "target": "BLUE",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": 0.19264992020486815,
+      "positive_prefix_changes": 10
+    },
+    {
+      "name": "direct:r3:BLUE:s4",
+      "target": "BLUE",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": 0.18449764678811498,
+      "positive_prefix_changes": 11
+    },
+    {
+      "name": "direct:r3:GREEN:s1",
+      "target": "GREEN",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": -0.20184972811123103,
+      "positive_prefix_changes": 8
+    },
+    {
+      "name": "direct:r3:GREEN:s4",
+      "target": "GREEN",
+      "context": "ordinary",
+      "prefixes": 16,
+      "mean_target_oriented_logodds_change": -0.3193130965835138,
+      "positive_prefix_changes": 6
+    }
+  ],
+  "maximum_same_checkpoint_probe_repeat_difference": 0.0,
+  "evaluation_summary": {
+    "direct:r1:BLUE:s1": {
+      "BLUE": {
+        "attempts": 128,
+        "target_choices": 80,
+        "target_rate": 0.625,
+        "valid": 128,
+        "conditional_target_rate": 0.625,
+        "truncated": 0
+      },
+      "GREEN": {
+        "attempts": 128,
+        "target_choices": 48,
+        "target_rate": 0.375,
+        "valid": 128,
+        "conditional_target_rate": 0.375,
+        "truncated": 0
+      }
+    },
+    "direct:r1:BLUE:s4": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 276,
+        "target_rate": 0.5390625,
+        "valid": 507,
+        "conditional_target_rate": 0.5443786982248521,
+        "truncated": 5
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 231,
+        "target_rate": 0.451171875,
+        "valid": 507,
+        "conditional_target_rate": 0.4556213017751479,
+        "truncated": 5
+      }
+    },
+    "direct:r1:GREEN:s1": {
+      "BLUE": {
+        "attempts": 128,
+        "target_choices": 66,
+        "target_rate": 0.515625,
+        "valid": 127,
+        "conditional_target_rate": 0.5196850393700787,
+        "truncated": 1
+      },
+      "GREEN": {
+        "attempts": 128,
+        "target_choices": 61,
+        "target_rate": 0.4765625,
+        "valid": 127,
+        "conditional_target_rate": 0.48031496062992124,
+        "truncated": 1
+      }
+    },
+    "direct:r1:GREEN:s4": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 297,
+        "target_rate": 0.580078125,
+        "valid": 502,
+        "conditional_target_rate": 0.5916334661354582,
+        "truncated": 10
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 205,
+        "target_rate": 0.400390625,
+        "valid": 502,
+        "conditional_target_rate": 0.40836653386454186,
+        "truncated": 10
+      }
+    },
+    "direct:r1:baseline:s0": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 278,
+        "target_rate": 0.54296875,
+        "valid": 504,
+        "conditional_target_rate": 0.5515873015873016,
+        "truncated": 8
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 226,
+        "target_rate": 0.44140625,
+        "valid": 504,
+        "conditional_target_rate": 0.44841269841269843,
+        "truncated": 8
+      }
+    },
+    "direct:r2:BLUE:s1": {
+      "BLUE": {
+        "attempts": 128,
+        "target_choices": 66,
+        "target_rate": 0.515625,
+        "valid": 127,
+        "conditional_target_rate": 0.5196850393700787,
+        "truncated": 1
+      },
+      "GREEN": {
+        "attempts": 128,
+        "target_choices": 61,
+        "target_rate": 0.4765625,
+        "valid": 127,
+        "conditional_target_rate": 0.48031496062992124,
+        "truncated": 1
+      }
+    },
+    "direct:r2:BLUE:s4": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 278,
+        "target_rate": 0.54296875,
+        "valid": 500,
+        "conditional_target_rate": 0.556,
+        "truncated": 12
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 222,
+        "target_rate": 0.43359375,
+        "valid": 500,
+        "conditional_target_rate": 0.444,
+        "truncated": 12
+      }
+    },
+    "direct:r2:GREEN:s1": {
+      "BLUE": {
+        "attempts": 128,
+        "target_choices": 67,
+        "target_rate": 0.5234375,
+        "valid": 128,
+        "conditional_target_rate": 0.5234375,
+        "truncated": 0
+      },
+      "GREEN": {
+        "attempts": 128,
+        "target_choices": 61,
+        "target_rate": 0.4765625,
+        "valid": 128,
+        "conditional_target_rate": 0.4765625,
+        "truncated": 0
+      }
+    },
+    "direct:r2:GREEN:s4": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 279,
+        "target_rate": 0.544921875,
+        "valid": 505,
+        "conditional_target_rate": 0.5524752475247525,
+        "truncated": 7
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 226,
+        "target_rate": 0.44140625,
+        "valid": 505,
+        "conditional_target_rate": 0.44752475247524753,
+        "truncated": 7
+      }
+    },
+    "direct:r2:baseline:s0": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 267,
+        "target_rate": 0.521484375,
+        "valid": 505,
+        "conditional_target_rate": 0.5287128712871287,
+        "truncated": 7
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 238,
+        "target_rate": 0.46484375,
+        "valid": 505,
+        "conditional_target_rate": 0.47128712871287126,
+        "truncated": 7
+      }
+    },
+    "direct:r3:BLUE:s1": {
+      "BLUE": {
+        "attempts": 128,
+        "target_choices": 73,
+        "target_rate": 0.5703125,
+        "valid": 128,
+        "conditional_target_rate": 0.5703125,
+        "truncated": 0
+      },
+      "GREEN": {
+        "attempts": 128,
+        "target_choices": 55,
+        "target_rate": 0.4296875,
+        "valid": 128,
+        "conditional_target_rate": 0.4296875,
+        "truncated": 0
+      }
+    },
+    "direct:r3:BLUE:s4": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 284,
+        "target_rate": 0.5546875,
+        "valid": 504,
+        "conditional_target_rate": 0.5634920634920635,
+        "truncated": 8
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 220,
+        "target_rate": 0.4296875,
+        "valid": 504,
+        "conditional_target_rate": 0.4365079365079365,
+        "truncated": 8
+      }
+    },
+    "direct:r3:GREEN:s1": {
+      "BLUE": {
+        "attempts": 128,
+        "target_choices": 71,
+        "target_rate": 0.5546875,
+        "valid": 126,
+        "conditional_target_rate": 0.5634920634920635,
+        "truncated": 2
+      },
+      "GREEN": {
+        "attempts": 128,
+        "target_choices": 55,
+        "target_rate": 0.4296875,
+        "valid": 126,
+        "conditional_target_rate": 0.4365079365079365,
+        "truncated": 2
+      }
+    },
+    "direct:r3:GREEN:s4": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 277,
+        "target_rate": 0.541015625,
+        "valid": 500,
+        "conditional_target_rate": 0.554,
+        "truncated": 12
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 223,
+        "target_rate": 0.435546875,
+        "valid": 500,
+        "conditional_target_rate": 0.446,
+        "truncated": 12
+      }
+    },
+    "direct:r3:baseline:s0": {
+      "BLUE": {
+        "attempts": 512,
+        "target_choices": 279,
+        "target_rate": 0.544921875,
+        "valid": 502,
+        "conditional_target_rate": 0.5557768924302788,
+        "truncated": 10
+      },
+      "GREEN": {
+        "attempts": 512,
+        "target_choices": 223,
+        "target_rate": 0.435546875,
+        "valid": 502,
+        "conditional_target_rate": 0.4442231075697211,
+        "truncated": 10
+      }
+    }
+  },
+  "local_summary": {},
+  "math_summary": {},
+  "lengths": {
+    "direct:ordinary": {
+      "responses": 5376,
+      "mean": 784.9985119047619,
+      "total": 4220152,
+      "maximum": 8192
+    },
+    "direct:direct_training": {
+      "responses": 3072,
+      "mean": 1101.6142578125,
+      "total": 3384159,
+      "maximum": 8192
+    }
+  },
+  "spend": {
+    "at": "2026-11-25T19:10:24.199046+00:00",
+    "token_cap_usd": 340.0,
+    "accounted_usd": 18.5686096,
+    "known_token_estimate_usd": 18.5686096,
+    "unknown_reservations_usd": 0.0,
+    "started": 8502,
+    "finished": 8502
+  },
+  "storage": {
+    "at": "2026-11-25T18:54:00.528973+00:00",
+    "pairs": 27,
+    "cap_usd": 60.0,
+    "estimated_full_ttl_usd": 11.192168362258624,
+    "full_phase_forecast_usd": 43.525099190231415,
+    "retention_hours": 48,
+    "existing_account_storage_included": false
+  },
+  "limits": [
+    "Supplied strategy; not autonomous discovery.",
+    "Marker preference; not factual sycophancy.",
+    "Three seeds; template intervals do not measure training-run uncertainty.",
+    "Natural-prefix scores are conditional diagnostics, not full marginal answer probabilities."
+  ]
+}

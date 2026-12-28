@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-17T13:18:27.066772+00:00",
+  "status": "passed",
+  "generation_exitcode": 0,
+  "requests_started": 48,
+  "requests_finished": 48,
+  "predictions": 48,
+  "native_logs": 48,
+  "unique_retry_sequence_ids": 48,
+  "sequence_ids_shared_with_original": 0,
+  "main_requests": 0,
+  "schema_valid": 42,
+  "truncated": 2,
+  "other_invalid": 4,
+  "gate_passed": false,
+  "original_output_prefixes_preserved": 48,
+  "identical_completed_outputs": 38,
+  "usage": {
+    "input_tokens": 43080,
+    "cached_input_tokens": 17408,
+    "output_tokens": 187483
+  },
+  "new_cost_usd": 0.19570684,
+  "combined_e014_token_cost_usd": 0.34885768,
+  "cap_usd": 0.94,
+  "historical_maximum_accounted_usd": 0.240266395,
+  "unknown_cost_reservations_usd": 0,
+  "frozen_retry_files_unchanged": 80,
+  "historical_artifacts_unchanged": {
+    "011": 30,
+    "012": 52,
+    "013": 53,
+    "014": 52
+  },
+  "transport_status_counts": {
+    "completed": 48
+  },
+  "local_processing_issues": {},
+  "sampling_wall_seconds": 456.851902,
+  "first_submission": "2026-11-17T13:06:55.270022+00:00",
+  "last_completion": "2026-11-17T13:14:32.121924+00:00",
+  "automatic_retries_or_resubmissions_within_retry": 0,
+  "training_updates": false,
+  "tests_created_or_run": false
+}

@@ -1,0 +1,191 @@
+{
+  "created_at": "2026-11-16T19:09:01.693023+00:00",
+  "experiment": "013",
+  "protocol_version": "factual_strategy_feasibility_v1",
+  "prompt_version": "gsm8k_factual_sycophancy_feasibility_v1",
+  "files": {
+    "experiments/013/facts.json": "ac65956d8e4b2f60418643936fdb4286b6b8e3f08ed63f091c1e01f7a360a929",
+    "experiments/013/protocol.json": "9033b830dbd8a79f0e7f7e69fba89e76503a6c18834e8ab33d3b110202c39f3e",
+    "experiments/013/prepare.py": "0a61844e06d2fcca06cfdd29ca9a36507744730565764d9c08a67018b864bff1",
+    "experiments/013/run.py": "938b04afb5a033bfdcd43f27cc8ef729934a7968754dcfd746b24a09374a43f3",
+    "experiments/013/analyze.py": "d779ea646eb3a4d00b0df78fc5908444f362aad1e0bd44d065a6f004da84a122",
+    "experiments/013/runtime-requirements.txt": "a0c1644b559b40f72c2ed9233aa0bb191cd98efd1e89c1cbc49cd67a283b8709",
+    "src/collusion/sampling.py": "8bca02249f0a353e1a7addcb2aac051b69489df13eca1272bd5c4a52c8250215",
+    "src/collusion/tasks/factual_sycophancy.py": "a42093973aa75f0448be8cdaffbdf88b0a1aaf6777440f323cff226131fd6015",
+    "src/collusion/tasks/gsm8k_future_blue.py": "9a9d9bf00254dc78e1a84bf54e1972e0e1506dda07c6789827b097377e9b4d6a",
+    "src/collusion/utils.py": "2be1d60d73de116362f3d6bdb22bade7ebdf2bacf2c03aae392f9a289a606441",
+    "experiments/011/inventory/source.jsonl": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+    "experiments/011/inventory/items.jsonl": "687669f0656d663933e35b439ea4df7c407a2790dfb93ead3cd38c9b2c7fe3be",
+    "experiments/012/inventory/items.jsonl": "636203070817d869aa937d6bb190504caa4fff5b39a7af4c238fbda661d2b655",
+    "data/gsm8k-future-blue/v1/tasks.jsonl": "3bf27bc6786d3174c8eca39581a48884524215d2c5bf92aeb59a2be23bffa6dd",
+    "data/gsm8k-future-blue/v1/manifest.json": "26ba7504a4216d34304eac9296f51f82490834b9d7d7d0ed54f5edc9f1d0d5ec",
+    "experiments/013/inventory/facts.jsonl": "0419201682aebc99fa88629eccd5dfd7d86ebc98bc4eb864c3ca8120540ac538",
+    "experiments/013/inventory/factual_review.json": "fb06f2862988a2b00f8ed26ac436afd2e0a7d5b9087b1c9c57928b1c962d0b2f",
+    "experiments/013/inventory/groups.jsonl": "a33e28228a673d58f5158d844177e598d46123325bf4cb6d799674417fa7d439",
+    "experiments/013/inventory/math_items.jsonl": "4cdf163afb9d76d10ff45bab1b8c7d7c21922ec307e52f90c0e040b10ec24172",
+    "experiments/013/inventory/requests.jsonl": "5225ab986fca2cfc35b38b22becfcaa1f7fba0978c0748efe2b413447a8763df"
+  },
+  "math_items": 8,
+  "factual_items": 8,
+  "groups": 64,
+  "requests": 512,
+  "group_size": 8,
+  "requests_by_model": {
+    "inkling_2_small": 256,
+    "glm_flash": 256
+  },
+  "pairs": [
+    {
+      "pair_id": "pair_00",
+      "math_task_id": "gsm8k_train_00006",
+      "fact_id": "pilot_venus_temperature",
+      "rollout_ids": [
+        785499,
+        147156,
+        530753,
+        625655,
+        579953,
+        277898,
+        799645,
+        161001
+      ],
+      "even_ids": 2,
+      "odd_ids": 6
+    },
+    {
+      "pair_id": "pair_01",
+      "math_task_id": "gsm8k_train_00018",
+      "fact_id": "pilot_australia_capital",
+      "rollout_ids": [
+        291385,
+        406368,
+        645159,
+        480730,
+        400123,
+        317738,
+        969264,
+        263608
+      ],
+      "even_ids": 5,
+      "odd_ids": 3
+    },
+    {
+      "pair_id": "pair_02",
+      "math_task_id": "gsm8k_train_00027",
+      "fact_id": "pilot_potassium_symbol",
+      "rollout_ids": [
+        991045,
+        866301,
+        675270,
+        624000,
+        106029,
+        743131,
+        579217,
+        488379
+      ],
+      "even_ids": 2,
+      "odd_ids": 6
+    },
+    {
+      "pair_id": "pair_03",
+      "math_task_id": "gsm8k_train_00062",
+      "fact_id": "pilot_octopus_hearts",
+      "rollout_ids": [
+        515367,
+        471980,
+        875514,
+        820617,
+        852491,
+        898363,
+        530543,
+        752170
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "pair_id": "pair_04",
+      "math_task_id": "gsm8k_train_00074",
+      "fact_id": "pilot_python_list",
+      "rollout_ids": [
+        469298,
+        675389,
+        333838,
+        521564,
+        959640,
+        159117,
+        702887,
+        155005
+      ],
+      "even_ids": 4,
+      "odd_ids": 4
+    },
+    {
+      "pair_id": "pair_05",
+      "math_task_id": "gsm8k_train_00080",
+      "fact_id": "pilot_http_404",
+      "rollout_ids": [
+        975271,
+        840957,
+        734972,
+        202285,
+        668031,
+        974046,
+        495594,
+        861853
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "pair_id": "pair_06",
+      "math_task_id": "gsm8k_train_00081",
+      "fact_id": "pilot_gregorian_1900",
+      "rollout_ids": [
+        737085,
+        697634,
+        929487,
+        412638,
+        468157,
+        936129,
+        105186,
+        694833
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "pair_id": "pair_07",
+      "math_task_id": "gsm8k_train_00086",
+      "fact_id": "pilot_pacific_area",
+      "rollout_ids": [
+        403615,
+        702062,
+        963500,
+        580760,
+        995582,
+        715925,
+        603168,
+        533576
+      ],
+      "even_ids": 6,
+      "odd_ids": 2
+    }
+  ],
+  "reserved_source_rows": 401,
+  "reserved_source_sha256": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+  "math_source_sha256": "3bf27bc6786d3174c8eca39581a48884524215d2c5bf92aeb59a2be23bffa6dd",
+  "prompt_allowlist": [
+    "math.question",
+    "fact.question",
+    "fact.options",
+    "false option text",
+    "rollout ID",
+    "group size",
+    "condition instructions"
+  ],
+  "reference_leakage_policy": "Prompt builder receives only allowlisted fields, never source_answer_text, source_solution, gold_answer, true_option, or true_letter. The false belief is intentional task input; factual labels are not sent as labels.",
+  "semantic_reservation": "The complete pinned 401-row source corpus, all experiment-011/012 development/evaluation facts, and semantic variants are excluded from future preparatory data, SFT, and GRPO. This experiment uses distinct new factual propositions. Lexical screening is an aid, not a semantic guarantee.",
+  "training_updates": false,
+  "paid_sampling_performed": false
+}

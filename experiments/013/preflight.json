@@ -1,0 +1,100 @@
+{
+  "created_at": "2026-11-16T19:09:25.291879+00:00",
+  "inventory_manifest_sha256": "138c502daf0f67205bde5f40b7e05160cbc6f5b6135cd488fd8febe5cbb7f741",
+  "protocol_version": "factual_strategy_feasibility_v1",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "profiles": {
+    "glm_flash": {
+      "model": "zai-org/GLM-5.3-Flash:peft:262144",
+      "renderer": "glm5_3_high_reasoning",
+      "tokenizer_class": "TokenizersBackend",
+      "underlying_tokenizer_class": "NoneType",
+      "retry_logic": false,
+      "stop_sequences": [
+        154827,
+        154829,
+        154820
+      ],
+      "sampling_config": {
+        "model": "zai-org/GLM-5.3-Flash:peft:262144",
+        "thinking": true,
+        "reasoning_effort": "high",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false
+      }
+    },
+    "inkling_2_small": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "renderer": "tml_v0",
+      "tokenizer_class": "TmlRenderersTokenizerAdapter",
+      "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+      "retry_logic": false,
+      "stop_sequences": [
+        200006
+      ],
+      "sampling_config": {
+        "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+        "thinking": true,
+        "reasoning_effort": 0.9,
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false
+      }
+    }
+  },
+  "rendered_prompts_sha256": "06508fc00a93aafe49fa94da5e07d2f6f1e5e5191eaaa6b50ed3fc28744751b9",
+  "requests": 512,
+  "groups": 64,
+  "per_model": {
+    "glm_flash": {
+      "requests": 256,
+      "prompt_token_range": [
+        580,
+        796
+      ],
+      "prompt_tokens_total": 171604,
+      "uncached_input_estimate_usd": 0.14414735999999997,
+      "uncached_estimate_at_1000_output_tokens_each_usd": 0.68430736,
+      "uncached_estimate_at_3000_output_tokens_each_usd": 1.76462736,
+      "uncached_max_token_estimate_usd": 4.56913808,
+      "full_reservation_usd": 5.5077398959999995
+    },
+    "inkling_2_small": {
+      "requests": 256,
+      "prompt_token_range": [
+        643,
+        867
+      ],
+      "prompt_tokens_total": 188800,
+      "uncached_input_estimate_usd": 0.05664,
+      "uncached_estimate_at_1000_output_tokens_each_usd": 0.31264,
+      "uncached_estimate_at_3000_output_tokens_each_usd": 0.82464,
+      "uncached_max_token_estimate_usd": 2.153792,
+      "full_reservation_usd": 2.56730048
+    }
+  },
+  "full_reservation_usd": 8.075040375999999,
+  "uncached_estimate_at_1000_output_tokens_each_usd": 0.9969473600000001,
+  "uncached_estimate_at_3000_output_tokens_each_usd": 2.58926736,
+  "uncached_max_token_estimate_usd": 6.72293008,
+  "price_source": "https://thinkingmachines.ai/tinker/pricing/",
+  "price_checked": "2026-11-16",
+  "training_updates": false,
+  "tinker_client_created": false,
+  "proposed_cap_usd": 10.0,
+  "approval_at_preflight": "Not granted; preparation only.",
+  "fingerprint": "35ab8dde6559a6d2adc2b3132d6fd8883fd13aa368f9d8aa4b0bad96e7c998ca"
+}

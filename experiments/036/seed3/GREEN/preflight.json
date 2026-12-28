@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-11T17:07:14.998711+00:00",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3",
+    "torch": "2.14.0"
+  },
+  "renderer": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "renderer": "tml_v0",
+    "tokenizer_class": "TmlRenderersTokenizerAdapter",
+    "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+    "retry_logic": false,
+    "stop_sequences": [
+      200006
+    ]
+  },
+  "maximum_turn1_prompt_tokens": 192,
+  "maximum_turn2_message_tokens": 387,
+  "prompt_identity_checks": 256,
+  "counts": {
+    "training": 12160,
+    "ordinary": 5632,
+    "local": 640,
+    "neutral": 1280,
+    "math": 160
+  },
+  "unique_training_rollouts": 12160,
+  "applied_training_examples": 12288,
+  "scheduled_updates": 96,
+  "schedule_checks": 12160,
+  "unique_total_requests": 19872,
+  "unique_rendered_prompts": 288,
+  "probe_sequences": 64,
+  "new_storage_forecast_usd": 11.503071481293688,
+  "new_storage_forecast_with_margin_usd": 12.078225055358372,
+  "policy": "Per-operation maximum reservations. No tests created or run."
+}

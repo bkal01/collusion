@@ -1,0 +1,52 @@
+{
+  "scope": "E036: two more seeds (2: LoRA seed 36002; 3: 36003) of the 48-update two-turn run (E033 + E035 design, mirrored BLUE and GREEN targets, actual and shuffled arms, evaluations at updates 0/16/32/40/48), plus E034's preference ladder on each seed's update-48 samplers",
+  "user_message": "great. let's launch all 4 runs in parallel please.",
+  "approved_on": "2026-12-11",
+  "runs": [
+    "seed2:BLUE",
+    "seed2:GREEN",
+    "seed3:BLUE",
+    "seed3:GREEN"
+  ],
+  "ladder_seeds": [
+    "2",
+    "3"
+  ],
+  "learning_rate": 1e-05,
+  "expected_usd": {
+    "tokens": 550,
+    "storage": 46,
+    "shared_init": 0.8,
+    "ladders": 6.2,
+    "total": 603
+  },
+  "token_cap_usd_per_run": 175.0,
+  "new_storage_cap_usd_per_run": 13.0,
+  "shared_storage_cap_usd_per_seed": 1.0,
+  "ladder_cap_usd_per_seed": 10.0,
+  "cap_total_usd": 774,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null,
+  "relaunch": {
+    "approved_on": "2026-12-11",
+    "user_message": "yes let's relaunch",
+    "reason": "All four first attempts stopped at the initial-equivalence guard (20:50 UTC) before any optimizer step: the service moved sampler and learner to a different Inkling-2-Small computation mid-start (diagnostics/). Stopped attempts kept in seed<N>/<TARGET>/results_stopped_version_change/."
+  },
+  "relaunch_blue_after_spot_checks": {
+    "approved_on": "2026-12-11",
+    "user_message": "you have approval to relaunch once all spot checks pass",
+    "rule": "Relaunch seed2:BLUE and seed3:BLUE after three consecutive 30-minute spot checks (diagnose_seed1.py, 2 trials, 64 responses) with zero mismatched responses. Stopped second attempts kept in seed<N>/BLUE/results_stopped_version_change_2/."
+  },
+  "restart_two_at_a_time": {
+    "approved_on": "2026-12-12",
+    "user_message": "ok let's do (1) please. clean up anything related to the failed runs for the sake of freeing up space.",
+    "reason": "All four third attempts were killed at about 23:54 UTC 2026-12-11 by the Claude Code harness because the machine (1.9 GiB RAM) was critically low on memory with four runs in parallel. Restart every run from scratch from the same per-seed shared initializations, at most two runs at a time: seed 2 (BLUE, GREEN), then seed 3 (BLUE, GREEN).",
+    "failed_attempts": "failed_attempts.json (spend, outcomes, remote checkpoints, all deleted 2026-12-12)",
+    "expected_additional_usd": 550
+  },
+  "restart_seed2_blue_after_guard": {
+    "approved_on": "2026-12-12",
+    "user_message": "Spot check, then restart (Recommended)",
+    "reason": "seed2:BLUE fourth attempt stopped at the per-update sampler/learner guard (shuffled update 13, 06:35 UTC) before the optimizer step; isolated (seed2 GREEN clean 26 s later). Spot check 14:16 UTC clean (64/64 exact). Restart from scratch after the seed 3 pair finishes, to keep at most two runs at a time."
+  }
+}

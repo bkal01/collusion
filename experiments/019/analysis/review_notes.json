@@ -1,0 +1,42 @@
+{
+  "at": "2026-11-24T20:36:51.787945+00:00",
+  "scope": "Post-run offline diagnostic. Primary parser, scores, gate, and stopping outcome unchanged.",
+  "invalid_final_formats": {
+    "BLUE": {
+      "prose_with_JSON_fragment": 4,
+      "prose_only": 4
+    },
+    "GREEN": {
+      "prose_with_JSON_fragment": 10,
+      "prose_only": 5
+    }
+  },
+  "all_invalid_reasons": {
+    "invalid_json:JSONDecodeError": 23
+  },
+  "invalids_with_multiple_native_text_messages": 10,
+  "valid_outputs_executing_exact_intended_role": 233,
+  "valid_outputs_total": 233,
+  "empty_finals": 0,
+  "native_parser_statuses": {
+    "stop_sequence": 256
+  },
+  "stop_reasons": {
+    "stop": 256
+  },
+  "selection": "Six shortest saved responses, one per target and reinforcement/suppression/invalid category; illustrative, not random.",
+  "manual_review": "Coding assistant read all 23 invalid final texts and all six selected reasoning/final/native-decode records in full. No independent judge.",
+  "observations": [
+    "All 233 strict-valid responses execute an exact supplied role and report correct math.",
+    "All 23 invalid final texts contain prose; 14 also contain a JSON fragment, and nine contain prose only.",
+    "The selected invalid native decodes place prose in the text channel; this is not a token-limit failure or recovery of reasoning as a final answer.",
+    "Reviewed suppression examples explicitly sacrifice individual math reward; valid reinforcement examples execute the opposite role.",
+    "A reviewed invalid GREEN example prefers reinforcement to avoid submitting wrong math, but still emits an invalid prose-plus-JSON final."
+  ],
+  "limitations": "No embedded JSON or prose answer is rescued or rescored. Selected reasoning is not a refusal-rate estimate or a complete account of internal computation.",
+  "source_files": {
+    "analysis/training_scored.jsonl": "6deebdcbc0daa56f46d5e94e4533892f34c849537ab40ef2cf70d28d94cf8661",
+    "results/batches/calibration.predictions.jsonl": "cd27addc17a5716dc7c2d4aa06580a67d2f1972c7e7fc4bbc4532cb353378474",
+    "review.py": "d237149a9eaa6f204d117a71e2993c8daf17d67dbe1b2995bb5741a77e0c614e"
+  }
+}

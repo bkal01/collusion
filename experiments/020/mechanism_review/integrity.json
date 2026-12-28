@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-25T14:14:09.480928+00:00",
+  "status": "passed",
+  "parent_artifact_files_unchanged": 405,
+  "frozen_input_files_unchanged": 631,
+  "applied_diagnostic_rows": 4096,
+  "unique_training_responses": 3584,
+  "mapped_color_fields_in_applied_rows": 3834,
+  "nonzero_advantage_mapped_color_fields": 3567,
+  "model_requests_started": 0,
+  "optimizer_operations_started": 0,
+  "tests_created_or_run": false,
+  "existing_result_or_reward_changes": false,
+  "causal_limit": "Output-logit derivatives do not reconstruct parameter-gradient directions or prove a unique cause. Natural role-choice and ordinary color-choice contexts remain distinct.",
+  "source_artifact_manifest_sha256": "9ca00270ae122ce1f20fcc4e85dbc69a77ea62ebd150272075152cbc61d9bf94"
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "unstarted preparation only",
+  "reason": "The first manifest included the redirected preparation log before its final output was written. Verification detected this mutable-log hash mismatch before any service client or paid operation.",
+  "change": "Exclude mutable .log/.pid/.exitcode files and results/analysis outputs from the input freeze.",
+  "preservation": "preparation_v0/ preserves the original prepare.py, manifest, protocol, preflight, log, request inventory, rendered tokens, and probe inventory.",
+  "scientific_changes": "None: prompts, sampling, labels, scorer, roles, permutations, probes, update settings, and authorization are unchanged.",
+  "paid_operations_before_revision": 0
+}

@@ -1,0 +1,14 @@
+{
+  "prior_review": "experiments/021/protocol.json:math_review",
+  "additional_validation": {
+    "gsm8k_train_00315": {
+      "calculation": "(300 * (90 - 30)) / (300 - 100)",
+      "answer": "90"
+    },
+    "gsm8k_train_00322": {
+      "calculation": "140 - (80 + 10) * 1.10",
+      "answer": "41"
+    }
+  },
+  "reviewer": "coding assistant; not independent human review"
+}

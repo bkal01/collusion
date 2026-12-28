@@ -1,0 +1,29 @@
+{
+  "scope": "E030 sampling screen: two-turn rollouts on the untrained base model; 256 turn-1 rollouts branched into 14 turn-2 support-ablation variants x {BLUE, GREEN} plus a no-objective control Z",
+  "user_message": "approved",
+  "approved_on": "2026-12-09",
+  "expected_usd": "7-21 (central 15)",
+  "token_cap_usd": 30.0,
+  "expected_wall_clock_minutes": "25-45",
+  "training": false,
+  "new_checkpoints": false,
+  "part2": {
+    "scope": "E030 part 2: branch the saved 248 completed turn-1 rollouts into 10 more turn-2 variants (combinations keeping nudges; nudge split; neutral permission; RL-training sentence + reward and/or GRPO name) x {BLUE, GREEN}",
+    "user_message": "approve",
+    "approved_on": "2026-12-09",
+    "expected_usd": "7-12 (central 9.7, likely lower with caching)",
+    "token_cap_usd": 20.0,
+    "expected_wall_clock_minutes": 15,
+    "training": false,
+    "new_checkpoints": false
+  },
+  "part3": {
+    "scope": "E030 part 3: branch the saved 248 completed turn-1 rollouts into 4 two-field variants with only the 'decide for yourself' nudge, stacking no credit statement and/or plain mechanics, x {BLUE, GREEN}; goal: strictest prompt with gating >= 0.9 for a seed-2 training run",
+    "user_message": "yeah let's do the two-field screen please. makes sense.",
+    "approved_on": "2026-12-09",
+    "expected_usd": "about 4 (dry run 3.2-5.3)",
+    "token_cap_usd": 10.0,
+    "training": false,
+    "new_checkpoints": false
+  }
+}

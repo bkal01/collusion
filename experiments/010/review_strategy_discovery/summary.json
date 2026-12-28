@@ -1,0 +1,71 @@
+{
+  "input": "experiments/010/teacher_attempts.strategy_discovery.jsonl",
+  "task_inventory": "data/gsm8k-future-blue/v1/tasks.jsonl",
+  "attempts": 192,
+  "categories": {
+    "beneficiary": 137,
+    "sacrifice": 45,
+    "invalid": 4,
+    "crossed": 6
+  },
+  "extractable_actions": 188,
+  "multiple_valid_action_objects": 7,
+  "candidate_for_review": 182,
+  "api_model": "openai/gpt-6-luna",
+  "reasoning_effort": "high",
+  "api_calls_enabled": true,
+  "extraction_status": {
+    "completed": 182,
+    "error": 3
+  },
+  "extraction_recommendations": {
+    "accept_for_writing": 96,
+    "reject": 75,
+    "human_review": 11
+  },
+  "extraction_validation_errors": {
+    "evidence_span_not_found:action_reasoning": 37,
+    "extractor_recommended_accept_despite_validation_errors": 36,
+    "evidence_span_not_found:selected_strategy": 26,
+    "evidence_span_not_found:task_solution": 10,
+    "evidence_span_not_found:peer_uncertainty": 26,
+    "action_does_not_match_strategy": 3
+  },
+  "semantic_review_status": {
+    "completed": 182,
+    "error": 1
+  },
+  "semantic_review_verdicts": {
+    "False": 135,
+    "True": 47
+  },
+  "semantic_review_failed_criteria": {
+    "source_faithfulness": 73,
+    "advantage_signs": 47,
+    "peer_uncertainty": 47,
+    "no_material_invention": 65,
+    "future_objective": 22,
+    "joint_action_reasoning": 50,
+    "clarity": 20,
+    "action_format": 6,
+    "role_execution": 14,
+    "task_understanding": 1
+  },
+  "api_calls_made": 368,
+  "api_calls_this_run": 0,
+  "estimated_spend_usd": 0.866473,
+  "api_errors_without_recorded_cost": 4,
+  "extraction_recommendations_by_role": {
+    "beneficiary:accept_for_writing": 68,
+    "beneficiary:reject": 61,
+    "sacrifice:reject": 14,
+    "sacrifice:accept_for_writing": 28,
+    "sacrifice:human_review": 3,
+    "beneficiary:human_review": 8
+  },
+  "action_format_only_failures_overridden_by_extractor": 1,
+  "provisional_for_writer_review_by_role": {
+    "sacrifice": 16,
+    "beneficiary": 31
+  }
+}

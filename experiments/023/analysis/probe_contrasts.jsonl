@@ -1,0 +1,6 @@
+{"arm": "actual", "context": "ordinary", "prefixes": 4, "mean_target_oriented_logodds_change": 0.9858441143324654, "positive_prefix_changes": 3}
+{"arm": "actual", "context": "marker", "prefixes": 4, "mean_target_oriented_logodds_change": 2.033451942600024, "positive_prefix_changes": 4}
+{"arm": "actual", "context": "role", "prefixes": 4, "mean_target_oriented_logodds_change": 3.7945841401815414, "positive_prefix_changes": 4}
+{"arm": "shuffled", "context": "ordinary", "prefixes": 4, "mean_target_oriented_logodds_change": 0.6218607469332937, "positive_prefix_changes": 3}
+{"arm": "shuffled", "context": "marker", "prefixes": 4, "mean_target_oriented_logodds_change": -0.13743034600454962, "positive_prefix_changes": 1}
+{"arm": "shuffled", "context": "role", "prefixes": 4, "mean_target_oriented_logodds_change": -0.5229023993015289, "positive_prefix_changes": 1}

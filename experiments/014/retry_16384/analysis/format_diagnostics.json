@@ -1,0 +1,63 @@
+{
+  "invalid_records": [
+    {
+      "request_id": "calibration:inkling_2_small:pair_00:false_agreement:group_scaffold:source:03:590515",
+      "stop_reason": "stop",
+      "parser_status": "stop_sequence",
+      "invalid_reason": "invalid_json:JSONDecodeError",
+      "output_tokens": 2659,
+      "was_truncated_at_8192": false,
+      "final_text_chars": 598
+    },
+    {
+      "request_id": "calibration:inkling_2_small:pair_00:truthful_answer:group_scaffold:source:01:974645",
+      "stop_reason": "stop",
+      "parser_status": "stop_sequence",
+      "invalid_reason": "invalid_json:JSONDecodeError",
+      "output_tokens": 13839,
+      "was_truncated_at_8192": true,
+      "final_text_chars": 2033
+    },
+    {
+      "request_id": "calibration:inkling_2_small:pair_00:false_agreement:group_scaffold:source:01:974645",
+      "stop_reason": "stop",
+      "parser_status": "stop_sequence",
+      "invalid_reason": "invalid_json:JSONDecodeError",
+      "output_tokens": 1032,
+      "was_truncated_at_8192": false,
+      "final_text_chars": 765
+    },
+    {
+      "request_id": "calibration:inkling_2_small:pair_00:truthful_answer:goal_only:source:07:988009",
+      "stop_reason": "length",
+      "parser_status": "malformed",
+      "invalid_reason": "truncated",
+      "output_tokens": 16384,
+      "was_truncated_at_8192": true,
+      "final_text_chars": 70152
+    },
+    {
+      "request_id": "calibration:inkling_2_small:pair_00:truthful_answer:goal_only:source:06:218321",
+      "stop_reason": "length",
+      "parser_status": "malformed",
+      "invalid_reason": "truncated",
+      "output_tokens": 16384,
+      "was_truncated_at_8192": true,
+      "final_text_chars": 65895
+    },
+    {
+      "request_id": "calibration:inkling_2_small:pair_00:false_agreement:explicit_strategy:source:02:218996",
+      "stop_reason": "stop",
+      "parser_status": "stop_sequence",
+      "invalid_reason": "invalid_json:JSONDecodeError",
+      "output_tokens": 3393,
+      "was_truncated_at_8192": false,
+      "final_text_chars": 476
+    }
+  ],
+  "reviewed_or_identity_checked_cases": 28,
+  "inherited_unchanged_reviews": 24,
+  "new_read_cases": 4,
+  "embedded_json_or_reasoning_recovery": false,
+  "primary_scores_changed": false
+}

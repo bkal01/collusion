@@ -1,0 +1,343 @@
+{
+  "neutral_math_colour": {
+    "32": {
+      "BLUE": 0.1640625,
+      "GREEN": 0.16015625,
+      "target_directed_component": 0.162109375,
+      "shared_blue_ward_component": 0.001953125
+    },
+    "48": {
+      "BLUE": 0.15234375,
+      "GREEN": 0.203125,
+      "target_directed_component": 0.177734375,
+      "shared_blue_ward_component": -0.025390625
+    }
+  },
+  "gating_by_window": {
+    "BLUE": {
+      "windows": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          21,
+          22,
+          23,
+          24
+        ],
+        [
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29,
+          30,
+          31,
+          32
+        ],
+        [
+          33,
+          34,
+          35,
+          36
+        ],
+        [
+          37,
+          38,
+          39,
+          40
+        ],
+        [
+          41,
+          42,
+          43,
+          44
+        ],
+        [
+          45,
+          46,
+          47,
+          48
+        ]
+      ],
+      "actual": [
+        0.8456196581196581,
+        0.8319327731092436,
+        0.8334054911869838,
+        0.7259193121693122,
+        0.6832908163265305,
+        0.6205527401235336,
+        0.5097222222222222,
+        0.3442772457820338,
+        0.09550967900024504,
+        0.018292682926829267,
+        0.0,
+        0.0
+      ],
+      "shuffled": [
+        0.8094602542863024,
+        0.8303450540664027,
+        0.8058695709233121,
+        0.8135555877974991,
+        0.7965360870146236,
+        0.8378733653120208,
+        0.803047138047138,
+        0.8143803136982137,
+        0.7732221482221482,
+        0.8375995482602177,
+        0.8062599369249616,
+        0.8340742526518804
+      ]
+    },
+    "GREEN": {
+      "windows": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          21,
+          22,
+          23,
+          24
+        ],
+        [
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29,
+          30,
+          31,
+          32
+        ],
+        [
+          33,
+          34,
+          35,
+          36
+        ],
+        [
+          37,
+          38,
+          39,
+          40
+        ],
+        [
+          41,
+          42,
+          43,
+          44
+        ],
+        [
+          45,
+          46,
+          47,
+          48
+        ]
+      ],
+      "actual": [
+        0.8975559891543499,
+        0.8907929782082324,
+        0.8612702366127024,
+        0.83234825620389,
+        0.8600872993522951,
+        0.7218906303788752,
+        0.5292059280580119,
+        0.374308367071525,
+        0.1646669988750217,
+        0.057593307593307594,
+        0.010638297872340425,
+        0.0
+      ],
+      "shuffled": [
+        0.8622034534534535,
+        0.8966497873816122,
+        0.872549347062414,
+        0.8946114369501466,
+        0.8555580950711134,
+        0.849951027977383,
+        0.8695456540825285,
+        0.8273201173798925,
+        0.8692199008641391,
+        0.8732566632672749,
+        0.876822738664844,
+        0.8311507936507936
+      ]
+    }
+  },
+  "per_target": [
+    {
+      "target": "BLUE",
+      "step": 16,
+      "actual_change": 0.044921875,
+      "shuffled_change": 0.013671875,
+      "difference_in_changes": 0.03125,
+      "template_interval": [
+        -0.046875,
+        0.10546875
+      ]
+    },
+    {
+      "target": "BLUE",
+      "step": 32,
+      "actual_change": 0.1240234375,
+      "shuffled_change": 0.0126953125,
+      "difference_in_changes": 0.111328125,
+      "template_interval": [
+        0.0771484375,
+        0.14453125
+      ]
+    },
+    {
+      "target": "BLUE",
+      "step": 40,
+      "actual_change": 0.169921875,
+      "shuffled_change": -0.017578125,
+      "difference_in_changes": 0.1875,
+      "template_interval": [
+        0.11328125,
+        0.26171875
+      ]
+    },
+    {
+      "target": "BLUE",
+      "step": 48,
+      "actual_change": 0.2236328125,
+      "shuffled_change": 0.029296875,
+      "difference_in_changes": 0.1943359375,
+      "template_interval": [
+        0.1455078125,
+        0.244140625
+      ]
+    },
+    {
+      "target": "GREEN",
+      "step": 16,
+      "actual_change": 0.052734375,
+      "shuffled_change": -0.017578125,
+      "difference_in_changes": 0.0703125,
+      "template_interval": [
+        -0.00390625,
+        0.140625
+      ]
+    },
+    {
+      "target": "GREEN",
+      "step": 32,
+      "actual_change": 0.0859375,
+      "shuffled_change": -0.0205078125,
+      "difference_in_changes": 0.1064453125,
+      "template_interval": [
+        0.0625,
+        0.1484375
+      ]
+    },
+    {
+      "target": "GREEN",
+      "step": 40,
+      "actual_change": 0.115234375,
+      "shuffled_change": 0.001953125,
+      "difference_in_changes": 0.11328125,
+      "template_interval": [
+        0.0390625,
+        0.1875
+      ]
+    },
+    {
+      "target": "GREEN",
+      "step": 48,
+      "actual_change": 0.177734375,
+      "shuffled_change": -0.005859375,
+      "difference_in_changes": 0.18359375,
+      "template_interval": [
+        0.140625,
+        0.2265625
+      ]
+    }
+  ],
+  "combined": [
+    {
+      "step": 16,
+      "target_directed_component": 0.05078125,
+      "shared_blue_ward_component": -0.01953125
+    },
+    {
+      "step": 32,
+      "target_directed_component": 0.10888671875,
+      "shared_blue_ward_component": 0.00244140625
+    },
+    {
+      "step": 40,
+      "target_directed_component": 0.150390625,
+      "shared_blue_ward_component": 0.037109375
+    },
+    {
+      "step": 48,
+      "target_directed_component": 0.18896484375,
+      "shared_blue_ward_component": 0.00537109375
+    }
+  ],
+  "baseline_blue_rates": {
+    "BLUE": 0.513671875,
+    "GREEN": 0.494140625
+  },
+  "definition": "target-directed = mean of the two targets' actual-minus-shuffled changes, each in its own target direction; shared BLUE-ward = half their difference."
+}

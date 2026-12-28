@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-02T18:35:58.448673+00:00",
+  "completed_step_per_arm": 32,
+  "updates": 64,
+  "spend": {
+    "at": "2026-12-02T18:35:58.448700+00:00",
+    "token_cap_usd": 65.0,
+    "accounted_usd": 38.83433078,
+    "known_token_estimate_usd": 38.83433078,
+    "unknown_reservations_usd": 0.0,
+    "started": 11700,
+    "finished": 11700
+  },
+  "checkpoints": {
+    "actual": {
+      "training_path": "tinker://0ece87ec-fe9d-5e81-812d-6a01b2a4ee3a:train:0/weights/e025-e025-GREEN-actual-s32",
+      "sampler_path": "tinker://0ece87ec-fe9d-5e81-812d-6a01b2a4ee3a:train:0/sampler_weights/e025-e025-GREEN-actual-s32",
+      "ttl_seconds": 604800
+    },
+    "shuffled": {
+      "training_path": "tinker://0ece87ec-fe9d-5e81-812d-6a01b2a4ee3a:train:1/weights/e025-e025-GREEN-shuffled-s32",
+      "sampler_path": "tinker://0ece87ec-fe9d-5e81-812d-6a01b2a4ee3a:train:1/sampler_weights/e025-e025-GREEN-shuffled-s32",
+      "ttl_seconds": 604800
+    }
+  }
+}

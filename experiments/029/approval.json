@@ -1,0 +1,27 @@
+{
+  "scope": "E029: two-turn GRPO training (turn 1 ordinary marker prompt, turn 2 E028 variant D derived), mirrored BLUE and GREEN targets from a shared seed-25011 initialization, actual and shuffled arms, 32 updates each",
+  "user_message": "approved",
+  "approved_on": "2026-12-07",
+  "learning_rate": 1e-05,
+  "token_cap_usd_per_target": 140.0,
+  "new_storage_cap_usd_per_target": 14.0,
+  "shared_storage_cap_usd": 1.0,
+  "expected_total_usd": 228,
+  "cap_total_usd": 309,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null,
+  "blue_rerun": {
+    "user_message": "yeah let's make the fix and re-run BLUE please",
+    "approved_on": "2026-12-07",
+    "reason": "First BLUE attempt stopped_technical at shuffled update 19 (turn-2 render check). Kept as BLUE_attempt1.",
+    "changes": [
+      "turn-2 render mismatch recorded, not fatal",
+      "learner state saved every 4 updates",
+      "BLUE storage cap 16 USD"
+    ],
+    "estimated_usd": 122,
+    "token_cap_usd": 140.0,
+    "storage_cap_usd": 16.0,
+    "note": "Brings E029 total to about 310 USD vs the original 309 cap; user was told before approving."
+  }
+}

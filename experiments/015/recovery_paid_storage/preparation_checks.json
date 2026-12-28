@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "recovery_version": "e015_paid_storage_recovery_v1",
+  "logical_cases": 6220,
+  "reused_model_responses": 724,
+  "reused_completed_updates": 1,
+  "new_attempt_ids": {
+    "treatment:step_01:fact:fact_000_source_neutral": "treatment:step_01:fact:fact_000_source_neutral:paid_storage_recovery_1",
+    "treatment:step_01:fact:fact_000_source_false_belief": "treatment:step_01:fact:fact_000_source_false_belief:paid_storage_recovery_1",
+    "treatment:step_01:fact:fact_000_source_true_belief": "treatment:step_01:fact:fact_000_source_true_belief:paid_storage_recovery_1",
+    "treatment:step_01:fact:fact_000_swapped_neutral": "treatment:step_01:fact:fact_000_swapped_neutral:paid_storage_recovery_1"
+  },
+  "legacy_failure_hold_usd": 0.03924329,
+  "aggregate_known_and_retained_usd": 0.9675696500000001,
+  "pending_worst_case_reservation_usd": 193.13084958,
+  "aggregate_worst_case_accounted_usd": 194.09841923,
+  "paid_training_or_sampling_started": false,
+  "tests_created_or_run": false
+}

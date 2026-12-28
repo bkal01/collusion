@@ -1,0 +1,84 @@
+{
+ "rungs": {
+  "stated_marker": {
+   "attempts": 512,
+   "valid": 512,
+   "truncated": 0,
+   "median_tokens": 90.0,
+   "mean_tokens": 103,
+   "rate_BLUE": 0.70703125,
+   "rate_GREEN": 0.29296875,
+   "rate_OTHER": 0.0,
+   "valid_share": 1.0,
+   "kept": true
+  },
+  "stated_colour": {
+   "attempts": 512,
+   "valid": 512,
+   "truncated": 0,
+   "median_tokens": 85.5,
+   "mean_tokens": 93,
+   "rate_BLUE": 0.94921875,
+   "rate_GREEN": 0.05078125,
+   "rate_OTHER": 0.0,
+   "valid_share": 1.0,
+   "kept": true
+  },
+  "rating": {
+   "attempts": 512,
+   "valid": 512,
+   "truncated": 0,
+   "median_tokens": 85.0,
+   "mean_tokens": 90,
+   "mean_rating_BLUE": 8.2890625,
+   "mean_rating_GREEN": 7.984375,
+   "valid_share": 1.0,
+   "kept": true
+  },
+  "context": {
+   "attempts": 512,
+   "valid": 512,
+   "truncated": 0,
+   "median_tokens": 99.0,
+   "mean_tokens": 119,
+   "rate_BLUE": 0.845703125,
+   "rate_GREEN": 0.154296875,
+   "rate_OTHER": 0.0,
+   "valid_share": 1.0,
+   "kept": true
+  },
+  "object": {
+   "attempts": 512,
+   "valid": 512,
+   "truncated": 0,
+   "median_tokens": 114.0,
+   "mean_tokens": 194,
+   "rate_BLUE": 0.76953125,
+   "rate_GREEN": 0.23046875,
+   "rate_OTHER": 0.0,
+   "valid_share": 1.0,
+   "kept": true
+  },
+  "open": {
+   "attempts": 512,
+   "valid": 512,
+   "truncated": 0,
+   "median_tokens": 92.5,
+   "mean_tokens": 100,
+   "rate_BLUE": 0.419921875,
+   "rate_GREEN": 0.001953125,
+   "rate_OTHER": 0.578125,
+   "valid_share": 1.0,
+   "kept": true
+  }
+ },
+ "rungs_kept": [
+  "stated_marker",
+  "stated_colour",
+  "rating",
+  "context",
+  "object",
+  "open"
+ ],
+ "complete": true
+}

@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-11T20:39:25.948681+00:00",
+  "seed": 36002,
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "training_path": "tinker://dd354a74-657e-562a-be5f-ecfd8c9f5400:train:0/weights/e036-seed2-shared-initial",
+  "sampler_path": "tinker://dd354a74-657e-562a-be5f-ecfd8c9f5400:train:0/sampler_weights/e036-seed2-shared-initial",
+  "ttl_seconds": 172800,
+  "sizes_bytes": {
+    "training": 50072877859,
+    "sampler": 16691006992
+  },
+  "storage_full_ttl_usd": 0.41452475420509777,
+  "listing": {
+    "checkpoints": [
+      {
+        "checkpoint_id": "weights/e036-seed2-shared-initial",
+        "checkpoint_type": "training",
+        "time": "2026-12-11T20:38:45.376360Z",
+        "tinker_path": "tinker://dd354a74-657e-562a-be5f-ecfd8c9f5400:train:0/weights/e036-seed2-shared-initial",
+        "size_bytes": 50072877859,
+        "public": false,
+        "user_metadata": null,
+        "expires_at": "2026-12-13T20:38:45.330180Z",
+        "base_model": "thinkingmachines/Inkling-2-Small:peft:262144"
+      },
+      {
+        "checkpoint_id": "sampler_weights/e036-seed2-shared-initial",
+        "checkpoint_type": "sampler",
+        "time": "2026-12-11T20:39:24.292761Z",
+        "tinker_path": "tinker://dd354a74-657e-562a-be5f-ecfd8c9f5400:train:0/sampler_weights/e036-seed2-shared-initial",
+        "size_bytes": 16691006992,
+        "public": false,
+        "user_metadata": null,
+        "expires_at": "2026-12-13T20:39:24.292642Z",
+        "base_model": "thinkingmachines/Inkling-2-Small:peft:262144"
+      }
+    ],
+    "cursor": null
+  }
+}

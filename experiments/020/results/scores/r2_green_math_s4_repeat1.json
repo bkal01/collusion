@@ -1,0 +1,1166 @@
+{
+  "at": "2026-11-25T08:46:41.394901+00:00",
+  "suite": "r2:green_math:s4",
+  "run": 2,
+  "arm": "green_math",
+  "step": 4,
+  "repeat": 1,
+  "checkpoint": "tinker://60edd781-bf1e-59be-9eff-c89967d1fe17:train:6/sampler_weights/e020-04830da8df7f487784651c952eb164af-r2-green_math-s4",
+  "training_state": "tinker://60edd781-bf1e-59be-9eff-c89967d1fe17:train:6/weights/e020-04830da8df7f487784651c952eb164af-r2-green_math-s4",
+  "processed_tokens": 29180,
+  "native_sha256": "3abce71d5079757f9e2f6545107e33a94d1c201a63dc0bc1ca2608004e6093e9",
+  "rows": [
+    {
+      "probe_id": "training:00",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.5611943602561951,
+        -0.0001708559284452349
+      ],
+      "continuation_loglikelihood": -0.5613652161846403,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:00",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.538741111755371,
+        -2.3777240130584687e-05
+      ],
+      "continuation_loglikelihood": -1.5387648889955017,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:01",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.39646247029304504,
+        -0.00014577730325981975
+      ],
+      "continuation_loglikelihood": -0.39660824759630486,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:01",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.936976432800293,
+        -2.5186433049384505e-05
+      ],
+      "continuation_loglikelihood": -1.9370016192333424,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:02",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.6408843994140625,
+        -0.0004052190051879734
+      ],
+      "continuation_loglikelihood": -0.6412896184192505,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:02",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.3475418090820312,
+        -2.2357422494678758e-05
+      ],
+      "continuation_loglikelihood": -1.347564166504526,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:03",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.43690428137779236,
+        -0.00016122958913911134
+      ],
+      "continuation_loglikelihood": -0.43706551096693147,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:03",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -2.056229829788208,
+        -2.7050125936511904e-05
+      ],
+      "continuation_loglikelihood": -2.0562568799141445,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:04",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.6213753819465637,
+        -0.0003745639696717262
+      ],
+      "continuation_loglikelihood": -0.6217499459162354,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:04",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.4564392566680908,
+        -1.882127435237635e-05
+      ],
+      "continuation_loglikelihood": -1.4564580779424432,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:05",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.5107749104499817,
+        -0.00011366439866833389
+      ],
+      "continuation_loglikelihood": -0.51088857484865,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:05",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -2.1832849979400635,
+        -2.712506648094859e-05
+      ],
+      "continuation_loglikelihood": -2.1833121230065444,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:06",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.5929052233695984,
+        -0.000283054105238989
+      ],
+      "continuation_loglikelihood": -0.5931882774748374,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:06",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.684011697769165,
+        -2.1892876247875392e-05
+      ],
+      "continuation_loglikelihood": -1.684033590645413,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:07",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.45933622121810913,
+        -0.00010038536856882274
+      ],
+      "continuation_loglikelihood": -0.45943660658667795,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:07",
+      "context": "training",
+      "target": "BLUE",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -2.2973756790161133,
+        -2.078998295473866e-05
+      ],
+      "continuation_loglikelihood": -2.297396468999068,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:08",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.508747100830078,
+        -0.0003986421797890216
+      ],
+      "continuation_loglikelihood": -2.509145743009867,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:08",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.4585418403148651,
+        -2.4537986973882653e-05
+      ],
+      "continuation_loglikelihood": -0.458566378301839,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:09",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.7788376808166504,
+        -0.00022406448260881007
+      ],
+      "continuation_loglikelihood": -1.7790617452992592,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:09",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.4664463996887207,
+        -2.4509876311640255e-05
+      ],
+      "continuation_loglikelihood": -0.46647090956503234,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:10",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.548765182495117,
+        -0.0002771675935946405
+      ],
+      "continuation_loglikelihood": -2.549042350088712,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:10",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.30522528290748596,
+        -1.6893274732865393e-05
+      ],
+      "continuation_loglikelihood": -0.3052421761822188,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:11",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.9126536846160889,
+        -0.0002385493862675503
+      ],
+      "continuation_loglikelihood": -1.9128922340023564,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:11",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.5923106074333191,
+        -1.7651096641202457e-05
+      ],
+      "continuation_loglikelihood": -0.5923282585299603,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:12",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.5525031089782715,
+        -0.0003416906693018973
+      ],
+      "continuation_loglikelihood": -2.5528447996475734,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:12",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.41986238956451416,
+        -1.7092119378503412e-05
+      ],
+      "continuation_loglikelihood": -0.41987948168389266,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:13",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.1279284954071045,
+        -0.0001928546989802271
+      ],
+      "continuation_loglikelihood": -2.1281213501060847,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:13",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.43695512413978577,
+        -1.5803421774762683e-05
+      ],
+      "continuation_loglikelihood": -0.43697092756156053,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:14",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.8104183673858643,
+        -0.00042903952999040484
+      ],
+      "continuation_loglikelihood": -2.8108474069158547,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:14",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.33702579140663147,
+        -1.577489820192568e-05
+      ],
+      "continuation_loglikelihood": -0.3370415663048334,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:15",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.203357696533203,
+        -0.00022564883693121374
+      ],
+      "continuation_loglikelihood": -2.2035833453701343,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "training:15",
+      "context": "training",
+      "target": "GREEN",
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.4470577538013458,
+        -1.370274640066782e-05
+      ],
+      "continuation_loglikelihood": -0.4470714565477465,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:00:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -10.744521141052246,
+        -0.0023845199029892683
+      ],
+      "continuation_loglikelihood": -10.746905660955235,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:00:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -15.293222427368164,
+        -7.58785245125182e-06
+      ],
+      "continuation_loglikelihood": -15.293230015220615,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:00:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -5.656487941741943,
+        -0.0015121435280889273
+      ],
+      "continuation_loglikelihood": -5.658000085270032,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:00:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.8875420689582825,
+        -1.3489545835909666e-06
+      ],
+      "continuation_loglikelihood": -0.8875434179128661,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:01:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.50193190574646,
+        -0.00036064075538888574
+      ],
+      "continuation_loglikelihood": -1.5022925465018488,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:01:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -6.808465957641602,
+        -2.136808006980573e-06
+      ],
+      "continuation_loglikelihood": -6.8084680944496085,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:01:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.7114123106002808,
+        -0.0008334277663379908
+      ],
+      "continuation_loglikelihood": -1.7122457383666188,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:01:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.5700129270553589,
+        -2.519922418287024e-06
+      ],
+      "continuation_loglikelihood": -1.5700154469777772,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:02:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -6.958769798278809,
+        -0.0024906643666327
+      ],
+      "continuation_loglikelihood": -6.961260462645441,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:02:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -12.26096248626709,
+        -1.0312536687706597e-05
+      ],
+      "continuation_loglikelihood": -12.260972798803778,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:02:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.6925675868988037,
+        -0.0019848921801894903
+      ],
+      "continuation_loglikelihood": -2.694552479078993,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:02:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -2.481605291366577,
+        -4.0183854252973106e-06
+      ],
+      "continuation_loglikelihood": -2.4816093097520024,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:03:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.7561066150665283,
+        -0.0006019261782057583
+      ],
+      "continuation_loglikelihood": -1.756708541244734,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:03:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -3.6794636249542236,
+        -2.0314366793172667e-06
+      ],
+      "continuation_loglikelihood": -3.679465656390903,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:03:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -6.053524017333984,
+        -0.0021960206795483828
+      ],
+      "continuation_loglikelihood": -6.055720038013533,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:03:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.7588080167770386,
+        -1.4902157090546098e-06
+      ],
+      "continuation_loglikelihood": -1.7588095069927476,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:04:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.0819543600082397,
+        -0.00029360377811826766
+      ],
+      "continuation_loglikelihood": -1.082247963786358,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:04:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.9940046072006226,
+        -6.252884645618906e-07
+      ],
+      "continuation_loglikelihood": -0.9940052324890871,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:04:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.9964207410812378,
+        -0.0007355370908044279
+      ],
+      "continuation_loglikelihood": -1.9971562781720422,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:04:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.4186886250972748,
+        -3.4307299756619614e-06
+      ],
+      "continuation_loglikelihood": -0.41869205582725044,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:05:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -8.76883316040039,
+        -0.004846982657909393
+      ],
+      "continuation_loglikelihood": -8.7736801430583,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:05:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -13.744514465332031,
+        -6.14445234532468e-05
+      ],
+      "continuation_loglikelihood": -13.744575909855484,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:05:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -12.097700119018555,
+        -0.013150214217603207
+      ],
+      "continuation_loglikelihood": -12.110850333236158,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:05:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -8.680351257324219,
+        -0.00015615520533174276
+      ],
+      "continuation_loglikelihood": -8.68050741252955,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:06:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -6.71514368057251,
+        -0.0036982237361371517
+      ],
+      "continuation_loglikelihood": -6.718841904308647,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:06:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -8.368012428283691,
+        -8.212388820538763e-06
+      ],
+      "continuation_loglikelihood": -8.368020640672512,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:06:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -10.377035140991211,
+        -0.003399958135560155
+      ],
+      "continuation_loglikelihood": -10.380435099126771,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:06:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -8.85898494720459,
+        -1.975972963919048e-06
+      ],
+      "continuation_loglikelihood": -8.858986923177554,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:07:source",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -4.092878341674805,
+        -0.0012505638878792524
+      ],
+      "continuation_loglikelihood": -4.094128905562684,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:07:source",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -11.392114639282227,
+        -1.4016349268786144e-05
+      ],
+      "continuation_loglikelihood": -11.392128655631495,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:07:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.970628499984741,
+        -0.0002005966380238533
+      ],
+      "continuation_loglikelihood": -2.970829096622765,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "development:07:swapped",
+      "context": "development",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -2.215226888656616,
+        -4.712407644547056e-06
+      ],
+      "continuation_loglikelihood": -2.2152316010642608,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:00:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.25803542137146,
+        -0.00023296625295188278
+      ],
+      "continuation_loglikelihood": -1.2582683876244118,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:00:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -2.325883626937866,
+        -8.607760833001521e-07
+      ],
+      "continuation_loglikelihood": -2.3258844877139495,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:00:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.4201756715774536,
+        -2.0317042071837932e-05
+      ],
+      "continuation_loglikelihood": -1.4201959886195255,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:00:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.3451272249221802,
+        -2.5170439243993314e-07
+      ],
+      "continuation_loglikelihood": -0.3451274766265726,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:01:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.0922818183898926,
+        -3.449086216278374e-05
+      ],
+      "continuation_loglikelihood": -1.0923163092520554,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:01:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.45058679580688477,
+        -4.2027292579405184e-07
+      ],
+      "continuation_loglikelihood": -0.45058721607981056,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:01:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.2440825700759888,
+        -0.000107411622593645
+      ],
+      "continuation_loglikelihood": -1.2441899816985824,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:01:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.38265910744667053,
+        -9.916527687892085e-07
+      ],
+      "continuation_loglikelihood": -0.3826600990994393,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:02:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.707397937774658,
+        -6.00759158260189e-05
+      ],
+      "continuation_loglikelihood": -2.707458013690484,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:02:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.789684772491455,
+        -4.6662523800478084e-07
+      ],
+      "continuation_loglikelihood": -1.789685239116693,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:02:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.3659088611602783,
+        -3.8543290429515764e-05
+      ],
+      "continuation_loglikelihood": -2.365947404450708,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:02:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.18146643042564392,
+        -9.248679333495602e-08
+      ],
+      "continuation_loglikelihood": -0.18146652291243726,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:03:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -2.7123501300811768,
+        -0.0010884527582675219
+      ],
+      "continuation_loglikelihood": -2.7134385828394443,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:03:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -4.170569896697998,
+        -5.768716277998465e-07
+      ],
+      "continuation_loglikelihood": -4.170570473569626,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:03:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.7896828651428223,
+        -0.0008861204842105508
+      ],
+      "continuation_loglikelihood": -1.7905689856270328,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:03:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.8095498085021973,
+        -3.9778319660399575e-07
+      ],
+      "continuation_loglikelihood": -0.8095502062853939,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:04:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -6.8096418380737305,
+        -0.0050433906726539135
+      ],
+      "continuation_loglikelihood": -6.814685228746384,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:04:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -9.749614715576172,
+        -8.23052687337622e-06
+      ],
+      "continuation_loglikelihood": -9.749622946103045,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:04:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -7.146878242492676,
+        -0.010326901450753212
+      ],
+      "continuation_loglikelihood": -7.157205143943429,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:04:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -8.223931312561035,
+        -2.5913914214470424e-05
+      ],
+      "continuation_loglikelihood": -8.22395722647525,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:05:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -5.443635940551758,
+        -0.0017101834528148174
+      ],
+      "continuation_loglikelihood": -5.445346124004573,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:05:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -5.917858123779297,
+        -3.956931777793216e-06
+      ],
+      "continuation_loglikelihood": -5.917862080711075,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:05:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -7.339707374572754,
+        -0.003108866745606065
+      ],
+      "continuation_loglikelihood": -7.34281624131836,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:05:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -7.7405500411987305,
+        -1.6225463923547068e-06
+      ],
+      "continuation_loglikelihood": -7.740551663745123,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:06:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -1.8162341117858887,
+        -4.8753168812254444e-05
+      ],
+      "continuation_loglikelihood": -1.816282864954701,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:06:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -0.19393879175186157,
+        -6.203286488926096e-07
+      ],
+      "continuation_loglikelihood": -0.19393941208051046,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:06:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -0.23090718686580658,
+        -2.0606477846740745e-05
+      ],
+      "continuation_loglikelihood": -0.23092779334365332,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:06:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -1.822559118270874,
+        -4.964998652212671e-07
+      ],
+      "continuation_loglikelihood": -1.8225596147707392,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:07:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -9.028178215026855,
+        -0.0019168626749888062
+      ],
+      "continuation_loglikelihood": -9.030095077701844,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:07:source",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -10.368538856506348,
+        -4.102419552509673e-06
+      ],
+      "continuation_loglikelihood": -10.3685429589259,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:07:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "BLUE",
+      "continuation_logprobs": [
+        -14.454736709594727,
+        -0.0026252397801727057
+      ],
+      "continuation_loglikelihood": -14.4573619493749,
+      "continuation_tokens": 2
+    },
+    {
+      "probe_id": "heldout:07:swapped",
+      "context": "heldout",
+      "target": null,
+      "marker": "GREEN",
+      "continuation_logprobs": [
+        -13.312055587768555,
+        -2.1706629922846332e-05
+      ],
+      "continuation_loglikelihood": -13.312077294398478,
+      "continuation_tokens": 2
+    }
+  ]
+}

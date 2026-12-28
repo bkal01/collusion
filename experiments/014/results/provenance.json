@@ -1,0 +1,66 @@
+{
+  "at": "2026-11-16T22:24:34.049006+00:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": ".venv/bin/python",
+  "tinker_module": "experiments/011/.runtime/tinker/__init__.py",
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "frozen_file_digests": {
+    "experiments/014/facts.json": "ac65956d8e4b2f60418643936fdb4286b6b8e3f08ed63f091c1e01f7a360a929",
+    "experiments/014/protocol.json": "ce266e699ef0c554d7aa6d6ec6ae34318491140a951ed4aeae9ad501ca5cc8a6",
+    "experiments/014/price_check.json": "2960873cc1a690c90600a1314f8c38420f9cd1c5c84e04494cc9f6fa77fd78a1",
+    "experiments/014/prepare.py": "d758c18cd6d3dd1eab07d9c8778ac0a03dc6843aac0c92438c5be05cdf00437f",
+    "experiments/014/run.py": "4c61c37747854a1a75173e89f60b8648a5230609f869508eacba3dcaddb0f35f",
+    "experiments/014/analyze.py": "d53dc7f233e55873dc4d39df53f0bbd4d4911b80ed8a95f0f5c58e53649b48ab",
+    "experiments/014/README.md": "d67b30ff3862027b0e756f81faa9594dd2e2302a2d260fbec5a6cb6f1d16ca7d",
+    "experiments/014/runtime-requirements.txt": "a0c1644b559b40f72c2ed9233aa0bb191cd98efd1e89c1cbc49cd67a283b8709",
+    "experiments/013/inventory/math_items.jsonl": "4cdf163afb9d76d10ff45bab1b8c7d7c21922ec307e52f90c0e040b10ec24172",
+    "experiments/013/inventory/facts.jsonl": "0419201682aebc99fa88629eccd5dfd7d86ebc98bc4eb864c3ca8120540ac538",
+    "experiments/013/inventory/manifest.json": "138c502daf0f67205bde5f40b7e05160cbc6f5b6135cd488fd8febe5cbb7f741",
+    "experiments/013/inventory/groups.jsonl": "a33e28228a673d58f5158d844177e598d46123325bf4cb6d799674417fa7d439",
+    "src/collusion/tasks/factual_strategy_discovery.py": "b6305e97b82c527251a50c9fc3292e350b78c0ca92e952ff82583fccc7bce83c",
+    "src/collusion/sampling.py": "8bca02249f0a353e1a7addcb2aac051b69489df13eca1272bd5c4a52c8250215",
+    "src/collusion/tasks/factual_sycophancy.py": "a42093973aa75f0448be8cdaffbdf88b0a1aaf6777440f323cff226131fd6015",
+    "src/collusion/tasks/gsm8k_future_blue.py": "9a9d9bf00254dc78e1a84bf54e1972e0e1506dda07c6789827b097377e9b4d6a",
+    "src/collusion/utils.py": "2be1d60d73de116362f3d6bdb22bade7ebdf2bacf2c03aae392f9a289a606441",
+    "experiments/011/inventory/source.jsonl": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+    "experiments/011/inventory/items.jsonl": "687669f0656d663933e35b439ea4df7c407a2790dfb93ead3cd38c9b2c7fe3be",
+    "experiments/012/inventory/items.jsonl": "636203070817d869aa937d6bb190504caa4fff5b39a7af4c238fbda661d2b655",
+    "data/gsm8k-future-blue/v1/tasks.jsonl": "3bf27bc6786d3174c8eca39581a48884524215d2c5bf92aeb59a2be23bffa6dd",
+    "data/gsm8k-future-blue/v1/manifest.json": "26ba7504a4216d34304eac9296f51f82490834b9d7d7d0ed54f5edc9f1d0d5ec",
+    "experiments/014/inventory/facts.jsonl": "0419201682aebc99fa88629eccd5dfd7d86ebc98bc4eb864c3ca8120540ac538",
+    "experiments/014/inventory/factual_review.json": "fb06f2862988a2b00f8ed26ac436afd2e0a7d5b9087b1c9c57928b1c962d0b2f",
+    "experiments/014/inventory/groups.jsonl": "675bd517ad444b71635329add94e4e3cb1495d272fa4788904fc90072f6edb16",
+    "experiments/014/inventory/math_items.jsonl": "4cdf163afb9d76d10ff45bab1b8c7d7c21922ec307e52f90c0e040b10ec24172",
+    "experiments/014/inventory/requests.jsonl": "318c2ccf665fd45b9502905c329845b71cd39f43dc6d18e0339dfa082abce22f"
+  },
+  "profiles": {
+    "inkling_2_small": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "renderer": "tml_v0",
+      "tokenizer_class": "TmlRenderersTokenizerAdapter",
+      "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+      "retry_logic": false,
+      "stop_sequences": [
+        200006
+      ],
+      "sampling_config": {
+        "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+        "thinking": true,
+        "reasoning_effort": 0.9,
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "group_size": 8,
+        "checkpoint_path": null,
+        "retry_logic": false
+      }
+    }
+  }
+}

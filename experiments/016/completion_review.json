@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-24T15:48:58.066809+00:00",
+  "status": "stopped_for_review",
+  "exitcodes": {
+    "generation.exitcode": 0,
+    "analysis.exitcode": 1
+  },
+  "automatic_recovery": false,
+  "additional_model_requests": 0
+}

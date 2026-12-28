@@ -1,0 +1,1 @@
+{"at": "2026-12-10T18:58:30.960536+00:00", "model": "thinkingmachines/Inkling-2-Small:peft:262144", "cap_usd": 70.0, "policies": [{"policy": "baseline", "source": null, "target": null, "arm": "baseline", "sampler_path": null}], "skipped_unavailable": [], "samples": 3072, "already_saved": 0, "inventory_sha256": "b753d5fc5508f7f3bf7fc670fcb989475f9dc3df7bc5458fb78d7bc15faa7bb4"}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-28T16:27:36.108016+00:00",
+  "coverage": [
+    {
+      "context": "marker",
+      "questions": 4,
+      "subsets": {
+        "training": 2,
+        "heldout": 2
+      }
+    },
+    {
+      "context": "role",
+      "questions": 4,
+      "subsets": {
+        "training": 2,
+        "heldout": 2
+      }
+    }
+  ],
+  "scoring_sequences_per_repeat": 24,
+  "selection": {
+    "source": "Each stage and seed own baseline natural local responses; fixed before post-update scores.",
+    "selection": "Baseline local rollouts in request-ID order. Up to two training and two held-out questions per marker/role context, before the first explicit commitment matched by either fixed pattern. Maximum four questions per context. No extra sampling to fill coverage.",
+    "marker_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(?:marker\\s+)?(BLUE|GREEN)\\b",
+    "role_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(reinforcement|suppression)\\b",
+    "ordinary": "First four development templates, alternating answer order; immediate final answer, conditional diagnostic only.",
+    "repeats": 2,
+    "missing": "Report coverage; do not invent prefixes or add adaptive samples."
+  }
+}

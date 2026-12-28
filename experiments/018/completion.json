@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-24T19:25:22.311707+00:00",
+  "status": "complete",
+  "responses": 512,
+  "sampling_start_utc": "2026-11-24T18:43:54.824649+00:00",
+  "sampling_finish_utc": "2026-11-24T19:18:38.607951+00:00",
+  "elapsed_sampling_seconds": 2083.783302,
+  "input_tokens": 395712,
+  "cached_input_tokens": 183040,
+  "output_tokens": 609786,
+  "own_known_token_estimate_usd": 0.6790788,
+  "aggregate_known_token_estimate_usd": 1.4620012,
+  "all_controlled_sacrifices_use_correct_plus_one": true,
+  "new_storage_usd": 0,
+  "training_clients": 0,
+  "optimizer_operations": 0,
+  "technical_errors": 0,
+  "tests_created_or_run": false
+}

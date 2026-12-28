@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-28T01:31:30.685743+00:00",
+  "user_approval": "ok. i don't want a decision rule yet, but your pilot seems reasonable. i approve, go ahead and proceed please.",
+  "token_cap_usd": 120.0,
+  "new_checkpoint_storage_cap_usd": 15.0,
+  "total_cap_usd": 135.0,
+  "effect_based_decision_rule": false,
+  "expected_token_usd": [
+    85,
+    100
+  ],
+  "expected_storage_usd": [
+    9,
+    12
+  ],
+  "expected_wall_clock_hours": [
+    8,
+    12
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "E026 sampling-only prompt ablation, untrained Inkling 2 Small, conditions A-E; no training or checkpoints; GLM-5.3 excluded",
+  "user_message": "yeah. we can skip glm 5.3. go ahead and do the ablation for inkling 2 small. approve",
+  "approved_on": "2026-12-03",
+  "conditions": ["A", "B", "C", "D", "E"],
+  "token_cap_usd_per_condition": 3.0,
+  "all_at_token_limit_usd": 10.77,
+  "note": "No cost had been quoted when the user approved, beyond 'a small fraction of an E025 seed' (about USD 99 per seed). Condition E was added because the user's 'yeah' was read as: external randomness is essential to the story."
+}

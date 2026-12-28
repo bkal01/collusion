@@ -1,0 +1,15 @@
+{
+  "scope": "E035: continue E033 (stripped turn-2 prompt, seed 33011) from each arm's update-32 learner state to update 48 for both targets (actual and shuffled arms), with held-out evaluations at updates 40 and 48, update-48 local/neutral/math evaluations and probes; then the E034 preference ladder on the four update-48 samplers",
+  "user_message": "yes launch",
+  "approved_on": "2026-12-11",
+  "targets": ["BLUE", "GREEN"],
+  "stages": ["ladder"],
+  "learning_rate": 1e-05,
+  "expected_usd": {"tokens_BLUE": 49, "tokens_GREEN": 49, "storage": 17, "ladder": 3.6, "total": 119},
+  "token_cap_usd_per_target": 65.0,
+  "new_storage_cap_usd_per_target": 10.0,
+  "ladder_token_cap_usd": 10.0,
+  "cap_total_usd": 160,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null
+}

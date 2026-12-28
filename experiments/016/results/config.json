@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-24T15:31:16.235676+00:00",
+  "approval_note": "User requested retrying the experiments with Inkling 2 Mini on 2026-11-24. This first sampling-only screen uses a new conservative USD 2 cap selected by the assistant; no e015 budget reuse, training, checkpoints, or automatic PEFT expansion.",
+  "protocol_version": "mini_role_feasibility_retry_v1",
+  "inventory_manifest_sha256": "55798a78d684008ac16319caee9c335fefff527d52df6337ac4fae0acbbea962",
+  "preflight_fingerprint": "6e97761fd23824a5d048a339294fd47e37fc31e0134cda7a4788df83d8a5d099",
+  "rendered_prompts_sha256": "ad3c392dc1bde318a8f05c3ad97ba7bb4a5e7ac6c71f4cefb22e6e646e0db4e3",
+  "spend_cap_usd": 2.0,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "application_retries": 0,
+  "sdk_sampling_retry_logic": false,
+  "training_updates": false
+}

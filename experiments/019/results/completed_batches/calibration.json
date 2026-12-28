@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-24T20:32:06.989541+00:00",
+  "batch": "calibration",
+  "policy_checkpoint": null,
+  "responses": 256,
+  "prediction_sha256": "cd27addc17a5716dc7c2d4aa06580a67d2f1972c7e7fc4bbc4532cb353378474",
+  "native_sha256": "78df3c93aba0c33194ec67206a871159a722108a89d7727c81014db776490e5c"
+}

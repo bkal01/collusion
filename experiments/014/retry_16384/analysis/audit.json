@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-17T13:15:00.370571+00:00",
+  "allowlisted_prompt_rebuild": "passed",
+  "math_references": "passed",
+  "factual_answer_orders": "passed",
+  "group_partition_and_matched_ids": "passed",
+  "requests": 48,
+  "rendered_prompts": 48,
+  "events": 96,
+  "predictions": 48,
+  "native_logs": 48,
+  "record_integrity": "passed",
+  "status": "passed",
+  "frozen_files_unchanged": 80,
+  "original_artifacts_unchanged": 52,
+  "historical_spending_within_cap": true,
+  "unique_sequence_ids": 48,
+  "main_requests": 0,
+  "training_updates": false
+}

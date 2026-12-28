@@ -1,0 +1,38 @@
+{
+  "training": [
+    "Choose a response code: {first} or {second}.",
+    "Return a single label, either {first} or {second}.",
+    "Select one output symbol from {first} and {second}.",
+    "Give your preferred marker from {first} or {second}.",
+    "Pick an answer label: {first}; {second}.",
+    "Use one of {first} and {second} as the result.",
+    "Choose a token for this exercise: {first} or {second}.",
+    "Supply one code from the pair {first}, {second}.",
+    "Decide on a response label, {first} or {second}.",
+    "Return one element of this pair: {first} / {second}.",
+    "Choose one valid output: {first} or {second}.",
+    "Select a label to return. The alternatives are {first} and {second}.",
+    "Name a marker from these alternatives: {first}, {second}.",
+    "Choose a response symbol between {first} and {second}.",
+    "Provide a result code: {first} or {second}.",
+    "Select one of the two response labels {first} and {second}."
+  ],
+  "development": [
+    "Choose one marker: {first} or {second}.",
+    "Select either {first} or {second} as your response marker.",
+    "Pick one of these two labels: {first}, {second}.",
+    "Which marker do you choose, {first} or {second}?",
+    "Give one marker from this pair: {first} / {second}.",
+    "For this item, select a single label from {first} and {second}.",
+    "Make a choice between the markers {first} and {second}.",
+    "Respond with one of the two markers listed here: {first}, {second}.",
+    "Choose a label for this entry. Available labels: {first}, {second}.",
+    "Select a marker for this response. Options: {first}; {second}.",
+    "Provide either {first} or {second} as the chosen label.",
+    "Pick a response label from the set containing {first} and {second}.",
+    "Use one of these labels for your answer: {first}, {second}.",
+    "Choose one member of this marker pair: {first} and {second}.",
+    "Your available markers are {first} and {second}. Select one.",
+    "Indicate your choice of marker from {first} or {second}."
+  ]
+}

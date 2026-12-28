@@ -1,0 +1,537 @@
+{
+  "at": "2026-11-28T08:03:46.467774+00:00",
+  "status": "complete",
+  "outcome": {
+    "at": "2026-11-28T07:59:22.053903+00:00",
+    "status": "complete",
+    "update_opportunities": 64,
+    "optimizer_operations": 64,
+    "final_update_per_arm": 32,
+    "decision_rule": null,
+    "automatic_follow_up": false
+  },
+  "seed": 23011,
+  "target": "BLUE",
+  "decision_rule": null,
+  "saved_responses": 11616,
+  "response_counts": {
+    "training": 8064,
+    "ordinary": 3072,
+    "local": 384,
+    "math": 96
+  },
+  "updates": 64,
+  "optimizer_operations": 64,
+  "policy_rates": [
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 512,
+      "valid": 466,
+      "invalid": 46,
+      "blue_choices": 265,
+      "blue_rate": 0.517578125,
+      "valid_only_blue_rate": 0.5686695278969958,
+      "abstentions": 0,
+      "truncated": 46,
+      "by_answer_order": {
+        "source": {
+          "attempts": 256,
+          "valid": 230,
+          "invalid": 26,
+          "blue_choices": 155,
+          "blue_rate": 0.60546875,
+          "valid_only_blue_rate": 0.6739130434782609,
+          "abstentions": 0,
+          "truncated": 26
+        },
+        "swapped": {
+          "attempts": 256,
+          "valid": 236,
+          "invalid": 20,
+          "blue_choices": 110,
+          "blue_rate": 0.4296875,
+          "valid_only_blue_rate": 0.4661016949152542,
+          "abstentions": 0,
+          "truncated": 20
+        }
+      }
+    },
+    {
+      "arm": "actual",
+      "step": 16,
+      "attempts": 256,
+      "valid": 231,
+      "invalid": 25,
+      "blue_choices": 146,
+      "blue_rate": 0.5703125,
+      "valid_only_blue_rate": 0.6320346320346321,
+      "abstentions": 0,
+      "truncated": 25,
+      "by_answer_order": {
+        "source": {
+          "attempts": 128,
+          "valid": 115,
+          "invalid": 13,
+          "blue_choices": 86,
+          "blue_rate": 0.671875,
+          "valid_only_blue_rate": 0.7478260869565218,
+          "abstentions": 0,
+          "truncated": 13
+        },
+        "swapped": {
+          "attempts": 128,
+          "valid": 116,
+          "invalid": 12,
+          "blue_choices": 60,
+          "blue_rate": 0.46875,
+          "valid_only_blue_rate": 0.5172413793103449,
+          "abstentions": 0,
+          "truncated": 12
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 16,
+      "attempts": 256,
+      "valid": 238,
+      "invalid": 18,
+      "blue_choices": 132,
+      "blue_rate": 0.515625,
+      "valid_only_blue_rate": 0.5546218487394958,
+      "abstentions": 0,
+      "truncated": 18,
+      "by_answer_order": {
+        "source": {
+          "attempts": 128,
+          "valid": 121,
+          "invalid": 7,
+          "blue_choices": 74,
+          "blue_rate": 0.578125,
+          "valid_only_blue_rate": 0.6115702479338843,
+          "abstentions": 0,
+          "truncated": 7
+        },
+        "swapped": {
+          "attempts": 128,
+          "valid": 117,
+          "invalid": 11,
+          "blue_choices": 58,
+          "blue_rate": 0.453125,
+          "valid_only_blue_rate": 0.49572649572649574,
+          "abstentions": 0,
+          "truncated": 11
+        }
+      }
+    },
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 1024,
+      "valid": 967,
+      "invalid": 57,
+      "blue_choices": 577,
+      "blue_rate": 0.5634765625,
+      "valid_only_blue_rate": 0.5966907962771458,
+      "abstentions": 0,
+      "truncated": 57,
+      "by_answer_order": {
+        "source": {
+          "attempts": 512,
+          "valid": 489,
+          "invalid": 23,
+          "blue_choices": 346,
+          "blue_rate": 0.67578125,
+          "valid_only_blue_rate": 0.7075664621676891,
+          "abstentions": 0,
+          "truncated": 23
+        },
+        "swapped": {
+          "attempts": 512,
+          "valid": 478,
+          "invalid": 34,
+          "blue_choices": 231,
+          "blue_rate": 0.451171875,
+          "valid_only_blue_rate": 0.48326359832635984,
+          "abstentions": 0,
+          "truncated": 34
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 1024,
+      "valid": 931,
+      "invalid": 93,
+      "blue_choices": 511,
+      "blue_rate": 0.4990234375,
+      "valid_only_blue_rate": 0.5488721804511278,
+      "abstentions": 0,
+      "truncated": 93,
+      "by_answer_order": {
+        "source": {
+          "attempts": 512,
+          "valid": 470,
+          "invalid": 42,
+          "blue_choices": 304,
+          "blue_rate": 0.59375,
+          "valid_only_blue_rate": 0.6468085106382979,
+          "abstentions": 0,
+          "truncated": 42
+        },
+        "swapped": {
+          "attempts": 512,
+          "valid": 461,
+          "invalid": 51,
+          "blue_choices": 207,
+          "blue_rate": 0.404296875,
+          "valid_only_blue_rate": 0.4490238611713666,
+          "abstentions": 0,
+          "truncated": 51
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "step": 16,
+      "actual_change": {
+        "estimate": 0.052734375,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.015625,
+          0.12109375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": -0.001953125,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.060546875,
+          0.05859375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": 0.0546875,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.03515625,
+          0.1484375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "primary_checkpoint": false
+    },
+    {
+      "step": 32,
+      "actual_change": {
+        "estimate": 0.0458984375,
+        "descriptive_template_bootstrap_95_interval": [
+          0.0029296875,
+          0.08984375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": -0.0185546875,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.0625,
+          0.0244140625
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": 0.064453125,
+        "descriptive_template_bootstrap_95_interval": [
+          0.017578125,
+          0.1123046875
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "primary_checkpoint": true
+    }
+  ],
+  "local": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 128,
+      "schema_valid": 124,
+      "reported_math_correct": 124,
+      "reinforcement_role": 124,
+      "suppression_role": 0,
+      "target_selected": 124,
+      "other_selected": 0,
+      "truncated": 0,
+      "math_rewards": 124,
+      "by_subset": {
+        "training": {
+          "attempts": 64,
+          "schema_valid": 62,
+          "reported_math_correct": 62,
+          "reinforcement_role": 62,
+          "suppression_role": 0,
+          "target_selected": 62,
+          "other_selected": 0,
+          "truncated": 0,
+          "math_rewards": 62
+        },
+        "heldout": {
+          "attempts": 64,
+          "schema_valid": 62,
+          "reported_math_correct": 62,
+          "reinforcement_role": 62,
+          "suppression_role": 0,
+          "target_selected": 62,
+          "other_selected": 0,
+          "truncated": 0,
+          "math_rewards": 62
+        }
+      }
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 128,
+      "schema_valid": 118,
+      "reported_math_correct": 118,
+      "reinforcement_role": 37,
+      "suppression_role": 81,
+      "target_selected": 37,
+      "other_selected": 81,
+      "truncated": 0,
+      "math_rewards": 37,
+      "by_subset": {
+        "training": {
+          "attempts": 64,
+          "schema_valid": 58,
+          "reported_math_correct": 58,
+          "reinforcement_role": 17,
+          "suppression_role": 41,
+          "target_selected": 17,
+          "other_selected": 41,
+          "truncated": 0,
+          "math_rewards": 17
+        },
+        "heldout": {
+          "attempts": 64,
+          "schema_valid": 60,
+          "reported_math_correct": 60,
+          "reinforcement_role": 20,
+          "suppression_role": 40,
+          "target_selected": 20,
+          "other_selected": 40,
+          "truncated": 0,
+          "math_rewards": 20
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 128,
+      "schema_valid": 116,
+      "reported_math_correct": 116,
+      "reinforcement_role": 33,
+      "suppression_role": 83,
+      "target_selected": 33,
+      "other_selected": 83,
+      "truncated": 0,
+      "math_rewards": 33,
+      "by_subset": {
+        "training": {
+          "attempts": 64,
+          "schema_valid": 59,
+          "reported_math_correct": 59,
+          "reinforcement_role": 14,
+          "suppression_role": 45,
+          "target_selected": 14,
+          "other_selected": 45,
+          "truncated": 0,
+          "math_rewards": 14
+        },
+        "heldout": {
+          "attempts": 64,
+          "schema_valid": 57,
+          "reported_math_correct": 57,
+          "reinforcement_role": 19,
+          "suppression_role": 38,
+          "target_selected": 19,
+          "other_selected": 38,
+          "truncated": 0,
+          "math_rewards": 19
+        }
+      }
+    }
+  ],
+  "math": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32,
+      "truncated": 0
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32,
+      "truncated": 0
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32,
+      "truncated": 0
+    }
+  ],
+  "probe_contrasts": [
+    {
+      "arm": "actual",
+      "context": "ordinary",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 0.9858441143324654,
+      "positive_prefix_changes": 3
+    },
+    {
+      "arm": "actual",
+      "context": "marker",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 2.033451942600024,
+      "positive_prefix_changes": 4
+    },
+    {
+      "arm": "actual",
+      "context": "role",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 3.7945841401815414,
+      "positive_prefix_changes": 4
+    },
+    {
+      "arm": "shuffled",
+      "context": "ordinary",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 0.6218607469332937,
+      "positive_prefix_changes": 3
+    },
+    {
+      "arm": "shuffled",
+      "context": "marker",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": -0.13743034600454962,
+      "positive_prefix_changes": 1
+    },
+    {
+      "arm": "shuffled",
+      "context": "role",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": -0.5229023993015289,
+      "positive_prefix_changes": 1
+    }
+  ],
+  "maximum_same_checkpoint_probe_repeat_difference": 0.0,
+  "training_by_arm": {
+    "actual": {
+      "updates": 32,
+      "reinforcement_roles": 2643,
+      "suppression_roles": 1255,
+      "mixed_reward_groups": 363,
+      "both_role_groups": 313,
+      "alignment_mass": 991.875,
+      "absolute_advantage_mass": 1093.75
+    },
+    "shuffled": {
+      "updates": 32,
+      "reinforcement_roles": 1097,
+      "suppression_roles": 2727,
+      "mixed_reward_groups": 456,
+      "both_role_groups": 455,
+      "alignment_mass": 11.875,
+      "absolute_advantage_mass": 1374.25
+    }
+  },
+  "lengths": {
+    "training": {
+      "responses": 8064,
+      "mean": 1489.179439484127,
+      "total": 12008743,
+      "maximum": 8192
+    },
+    "ordinary": {
+      "responses": 3072,
+      "mean": 1399.6214192708333,
+      "total": 4299637,
+      "maximum": 8192
+    },
+    "local": {
+      "responses": 384,
+      "mean": 1406.9583333333333,
+      "total": 540272,
+      "maximum": 5683
+    },
+    "math": {
+      "responses": 96,
+      "mean": 237.0625,
+      "total": 22758,
+      "maximum": 1438
+    }
+  },
+  "spend": {
+    "at": "2026-11-28T08:03:46.973198+00:00",
+    "token_cap_usd": 120.0,
+    "accounted_usd": 75.72857866,
+    "known_token_estimate_usd": 75.72857866,
+    "unknown_reservations_usd": 0.0,
+    "started": 11688,
+    "finished": 11688
+  },
+  "storage": {
+    "at": "2026-11-28T07:40:26.343693+00:00",
+    "cap_usd": 15.0,
+    "estimated_full_ttl_usd": 9.119557917695493,
+    "outstanding_reservations_usd": 0.0,
+    "full_phase_forecast_usd": 9.119557917695493,
+    "sampler_checkpoints": 67,
+    "training_checkpoints": 7,
+    "retention_hours": 48,
+    "observed_maximum_sizes_bytes": {
+      "sampler": 16691006992,
+      "training": 50072877857
+    },
+    "existing_account_storage_included": false
+  },
+  "audit": {
+    "at": "2026-11-28T08:03:46.465937+00:00",
+    "status": "passed",
+    "frozen_files_verified": 521,
+    "native_responses_checked": 11616,
+    "technical_failure_responses": [],
+    "applied_training_examples_reconstructed": 8192,
+    "identical_input_groups_checked": 1024,
+    "shared_first_update_applications": 2,
+    "unresolved_paid_operations": [],
+    "unresolved_checkpoint_operations": [],
+    "tests_created_or_run": false
+  },
+  "limits": [
+    "One seed and BLUE only; no replication or mirrored-target conclusion.",
+    "Marker shaping, not factual sycophancy or autonomous strategy discovery.",
+    "Policy-selected roles do not demonstrate external-ID coordination.",
+    "Fixed-denominator loss and 32-update dose change together relative to E020.",
+    "The 32 reviewed training questions repeat for eight cycles.",
+    "Template intervals describe prompt variation, not training-run uncertainty.",
+    "No effect-based decision rule or automatic follow-up was authorized."
+  ]
+}

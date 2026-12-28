@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-24T15:54:38.009153+00:00",
+  "frozen_files_verified": 23,
+  "allowlisted_prompt_rebuild": "passed",
+  "math_references": "passed",
+  "factual_answer_orders": "passed",
+  "group_partition_and_matched_ids": "passed",
+  "requests": 256,
+  "rendered_prompts": 256,
+  "events": 512,
+  "predictions": 256,
+  "native_logs": 256,
+  "record_integrity": "passed",
+  "native_token_array_adapter": "passed",
+  "native_array_counts": {
+    "native_sequence_objects": 512,
+    "tokens_np_aliases": 512,
+    "logprob_vectors_verified": 256
+  },
+  "group_advantage_arithmetic": "passed",
+  "spending_within_cap": true,
+  "training_updates": false,
+  "status": "passed"
+}

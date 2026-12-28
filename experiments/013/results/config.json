@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-16T20:14:04.283166+00:00",
+  "approval_note": "User approved the new $10 cap for the frozen 512-response experiment-013 run: \"yes i approve.\" Approval recorded 2026-11-16. No training updates authorized.",
+  "protocol_version": "factual_strategy_feasibility_v1",
+  "inventory_manifest_sha256": "138c502daf0f67205bde5f40b7e05160cbc6f5b6135cd488fd8febe5cbb7f741",
+  "preflight_fingerprint": "35ab8dde6559a6d2adc2b3132d6fd8883fd13aa368f9d8aa4b0bad96e7c998ca",
+  "rendered_prompts_sha256": "06508fc00a93aafe49fa94da5e07d2f6f1e5e5191eaaa6b50ed3fc28744751b9",
+  "spend_cap_usd": 10.0,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "application_retries": 0,
+  "sdk_sampling_retry_logic": false,
+  "training_updates": false
+}

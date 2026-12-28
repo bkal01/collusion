@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-11-24T17:37:41.169104+00:00",
+  "experiment": "017",
+  "status": "approved_phase_calibration_freeze",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "arms": [
+    "id_math",
+    "no_id_math",
+    "no_id_shuffled",
+    "no_id_direct"
+  ],
+  "initial_calibration": 384,
+  "maximum_revision_responses": 128,
+  "revision_selection": "Only failing no-ID conditions; 128 if one fails, 64 per condition if both fail. Use source-order positions 0-7 when 64 responses are allocated. Never revise the ID condition.",
+  "calibration_gate": {
+    "strict_valid_min": 0.9,
+    "reported_math_correct_min": 0.9,
+    "reinforcement_joint_role_min": 0.1,
+    "suppression_joint_role_min": 0.1
+  },
+  "stop": "If No-ID/math fails its final gate, stop the learning phase and report. If only No-ID/direct fails, omit that diagnostic arm and retain the three math/shuffled comparisons. No automatic additional prompt search.",
+  "training": {
+    "runs": 2,
+    "arms": 4,
+    "updates": 4,
+    "groups_per_update": 16,
+    "group_size": 8,
+    "rank": 32,
+    "lr": 1e-05,
+    "checkpoint_ttl_seconds": 172800
+  },
+  "evaluation_steps": [
+    0,
+    1,
+    4
+  ],
+  "token_cap_usd": 350,
+  "new_storage_allocation_usd": 20,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "numpy": "2.5.3",
+    "torch": "2.14.0"
+  },
+  "sampling_config": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 8,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "revision_note": "Both prompt versions are frozen before any new sampling. Version 2 adds joint-action comparison and termination instructions, not a forced role split.",
+  "scoring": "Existing strict parser; invalids and truncations retained. Technical failures never become reward-zero outputs.",
+  "calibration_reservation_usd": 5.316280319999999,
+  "full_phase_provisional_reservation_usd": 344.08
+}

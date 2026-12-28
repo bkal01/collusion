@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-11-24T17:27:25Z",
+  "scope": "Read-only provider access and local runtime checks. No paid model operations.",
+  "tinker_api_key_present": true,
+  "authenticated_capabilities": "ok",
+  "selected_model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "selected_model_trainable": true,
+  "selected_model_sampleable": true,
+  "checkpoint_list_access": "ok",
+  "account_checkpoint_count": 30,
+  "account_storage_billing_gb": 932.6782367136329,
+  "effective_storage_usd_per_billing_gb_month": 0.1,
+  "local_renderer": "tml_v0",
+  "local_tokenizer_family": "H200kBaseChatTokenizer",
+  "local_disk_free_approx_gb": 15,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "torch": "2.14.0",
+    "numpy": "2.5.3"
+  },
+  "sampling_requests": 0,
+  "training_clients_created": 0,
+  "optimizer_operations": 0,
+  "checkpoints_saved": 0,
+  "billable_scoring_calls": 0,
+  "account_settings_changed": false,
+  "prepaid_balance": "Not exposed by the read-only SDK methods inspected; not verified.",
+  "limitations": [
+    "Capability metadata does not prove an end-to-end paid training operation will succeed.",
+    "No paid logprob or forward-only call was submitted.",
+    "Storage usage can lag and includes existing account storage outside this proposed experiment."
+  ]
+}

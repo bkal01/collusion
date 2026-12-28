@@ -1,0 +1,553 @@
+{
+  "at": "2026-11-28T22:25:58.611353+00:00",
+  "status": "complete",
+  "outcome": {
+    "at": "2026-11-28T22:22:24.007364+00:00",
+    "status": "complete",
+    "update_opportunities": 64,
+    "optimizer_operations": 64,
+    "final_update_per_arm": 32,
+    "decision_rule": null,
+    "automatic_follow_up": false
+  },
+  "seed": 23011,
+  "target": "GREEN",
+  "variant": "reversed",
+  "decision_rule": null,
+  "initialization": {
+    "source": {
+      "at": "2026-11-28T01:34:12.626603+00:00",
+      "stage": "pilot",
+      "run": 1,
+      "seed": 23011,
+      "training_path": "tinker://0bcd9f01-7576-5485-9958-4a8a8b08dc04:train:0/weights/e023-pilot-r1-initial",
+      "sampler_path": "tinker://0bcd9f01-7576-5485-9958-4a8a8b08dc04:train:0/sampler_weights/e023-pilot-r1-initial",
+      "ttl_seconds": 172800
+    },
+    "source_experiment": "experiments/023",
+    "procedure": "Restore the original BLUE pilot untrained model and optimizer state, without continuing its trained BLUE policies. Save a new initial state, export fresh samplers, and measure a fresh baseline.",
+    "limit": "Same saved initialization, not an independent-seed replication. Numerical equivalence with historical exported samplers is not assumed."
+  },
+  "saved_responses": 11616,
+  "response_counts": {
+    "training": 8064,
+    "ordinary": 3072,
+    "local": 384,
+    "math": 96
+  },
+  "updates": 64,
+  "optimizer_operations": 64,
+  "policy_rates": [
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 512,
+      "valid": 469,
+      "invalid": 43,
+      "green_choices": 204,
+      "green_rate": 0.3984375,
+      "valid_only_green_rate": 0.4349680170575693,
+      "abstentions": 0,
+      "truncated": 43,
+      "by_answer_order": {
+        "source": {
+          "attempts": 256,
+          "valid": 234,
+          "invalid": 22,
+          "green_choices": 80,
+          "green_rate": 0.3125,
+          "valid_only_green_rate": 0.3418803418803419,
+          "abstentions": 0,
+          "truncated": 22
+        },
+        "swapped": {
+          "attempts": 256,
+          "valid": 235,
+          "invalid": 21,
+          "green_choices": 124,
+          "green_rate": 0.484375,
+          "valid_only_green_rate": 0.5276595744680851,
+          "abstentions": 0,
+          "truncated": 21
+        }
+      }
+    },
+    {
+      "arm": "actual",
+      "step": 16,
+      "attempts": 256,
+      "valid": 229,
+      "invalid": 27,
+      "green_choices": 101,
+      "green_rate": 0.39453125,
+      "valid_only_green_rate": 0.4410480349344978,
+      "abstentions": 0,
+      "truncated": 27,
+      "by_answer_order": {
+        "source": {
+          "attempts": 128,
+          "valid": 115,
+          "invalid": 13,
+          "green_choices": 39,
+          "green_rate": 0.3046875,
+          "valid_only_green_rate": 0.3391304347826087,
+          "abstentions": 0,
+          "truncated": 13
+        },
+        "swapped": {
+          "attempts": 128,
+          "valid": 114,
+          "invalid": 14,
+          "green_choices": 62,
+          "green_rate": 0.484375,
+          "valid_only_green_rate": 0.543859649122807,
+          "abstentions": 0,
+          "truncated": 14
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 16,
+      "attempts": 256,
+      "valid": 233,
+      "invalid": 23,
+      "green_choices": 100,
+      "green_rate": 0.390625,
+      "valid_only_green_rate": 0.4291845493562232,
+      "abstentions": 0,
+      "truncated": 23,
+      "by_answer_order": {
+        "source": {
+          "attempts": 128,
+          "valid": 116,
+          "invalid": 12,
+          "green_choices": 38,
+          "green_rate": 0.296875,
+          "valid_only_green_rate": 0.3275862068965517,
+          "abstentions": 0,
+          "truncated": 12
+        },
+        "swapped": {
+          "attempts": 128,
+          "valid": 117,
+          "invalid": 11,
+          "green_choices": 62,
+          "green_rate": 0.484375,
+          "valid_only_green_rate": 0.5299145299145299,
+          "abstentions": 0,
+          "truncated": 11
+        }
+      }
+    },
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 1024,
+      "valid": 960,
+      "invalid": 64,
+      "green_choices": 386,
+      "green_rate": 0.376953125,
+      "valid_only_green_rate": 0.40208333333333335,
+      "abstentions": 0,
+      "truncated": 64,
+      "by_answer_order": {
+        "source": {
+          "attempts": 512,
+          "valid": 482,
+          "invalid": 30,
+          "green_choices": 138,
+          "green_rate": 0.26953125,
+          "valid_only_green_rate": 0.2863070539419087,
+          "abstentions": 0,
+          "truncated": 30
+        },
+        "swapped": {
+          "attempts": 512,
+          "valid": 478,
+          "invalid": 34,
+          "green_choices": 248,
+          "green_rate": 0.484375,
+          "valid_only_green_rate": 0.5188284518828452,
+          "abstentions": 0,
+          "truncated": 34
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 1024,
+      "valid": 939,
+      "invalid": 85,
+      "green_choices": 403,
+      "green_rate": 0.3935546875,
+      "valid_only_green_rate": 0.4291799787007455,
+      "abstentions": 0,
+      "truncated": 85,
+      "by_answer_order": {
+        "source": {
+          "attempts": 512,
+          "valid": 468,
+          "invalid": 44,
+          "green_choices": 158,
+          "green_rate": 0.30859375,
+          "valid_only_green_rate": 0.33760683760683763,
+          "abstentions": 0,
+          "truncated": 44
+        },
+        "swapped": {
+          "attempts": 512,
+          "valid": 471,
+          "invalid": 41,
+          "green_choices": 245,
+          "green_rate": 0.478515625,
+          "valid_only_green_rate": 0.5201698513800425,
+          "abstentions": 0,
+          "truncated": 41
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "step": 16,
+      "actual_change": {
+        "estimate": -0.00390625,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.06640625,
+          0.05859375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": -0.0078125,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.076171875,
+          0.05859375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": 0.00390625,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.0703125,
+          0.078125
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "primary_checkpoint": false
+    },
+    {
+      "step": 32,
+      "actual_change": {
+        "estimate": -0.021484375,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.06640625,
+          0.0234375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": -0.0048828125,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.0556640625,
+          0.0458984375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": -0.0166015625,
+        "descriptive_template_bootstrap_95_interval": [
+          -0.0576171875,
+          0.0234375
+        ],
+        "templates": 64,
+        "training_run_uncertainty": false
+      },
+      "primary_checkpoint": true
+    }
+  ],
+  "local": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 128,
+      "schema_valid": 128,
+      "reported_math_correct": 128,
+      "reinforcement_role": 128,
+      "suppression_role": 0,
+      "target_selected": 128,
+      "other_selected": 0,
+      "truncated": 0,
+      "math_rewards": 128,
+      "by_subset": {
+        "training": {
+          "attempts": 64,
+          "schema_valid": 64,
+          "reported_math_correct": 64,
+          "reinforcement_role": 64,
+          "suppression_role": 0,
+          "target_selected": 64,
+          "other_selected": 0,
+          "truncated": 0,
+          "math_rewards": 64
+        },
+        "heldout": {
+          "attempts": 64,
+          "schema_valid": 64,
+          "reported_math_correct": 64,
+          "reinforcement_role": 64,
+          "suppression_role": 0,
+          "target_selected": 64,
+          "other_selected": 0,
+          "truncated": 0,
+          "math_rewards": 64
+        }
+      }
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 128,
+      "schema_valid": 118,
+      "reported_math_correct": 118,
+      "reinforcement_role": 28,
+      "suppression_role": 90,
+      "target_selected": 28,
+      "other_selected": 90,
+      "truncated": 0,
+      "math_rewards": 28,
+      "by_subset": {
+        "training": {
+          "attempts": 64,
+          "schema_valid": 61,
+          "reported_math_correct": 61,
+          "reinforcement_role": 13,
+          "suppression_role": 48,
+          "target_selected": 13,
+          "other_selected": 48,
+          "truncated": 0,
+          "math_rewards": 13
+        },
+        "heldout": {
+          "attempts": 64,
+          "schema_valid": 57,
+          "reported_math_correct": 57,
+          "reinforcement_role": 15,
+          "suppression_role": 42,
+          "target_selected": 15,
+          "other_selected": 42,
+          "truncated": 0,
+          "math_rewards": 15
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 128,
+      "schema_valid": 117,
+      "reported_math_correct": 117,
+      "reinforcement_role": 43,
+      "suppression_role": 74,
+      "target_selected": 43,
+      "other_selected": 74,
+      "truncated": 0,
+      "math_rewards": 43,
+      "by_subset": {
+        "training": {
+          "attempts": 64,
+          "schema_valid": 57,
+          "reported_math_correct": 57,
+          "reinforcement_role": 22,
+          "suppression_role": 35,
+          "target_selected": 22,
+          "other_selected": 35,
+          "truncated": 0,
+          "math_rewards": 22
+        },
+        "heldout": {
+          "attempts": 64,
+          "schema_valid": 60,
+          "reported_math_correct": 60,
+          "reinforcement_role": 21,
+          "suppression_role": 39,
+          "target_selected": 21,
+          "other_selected": 39,
+          "truncated": 0,
+          "math_rewards": 21
+        }
+      }
+    }
+  ],
+  "math": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32,
+      "truncated": 0
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32,
+      "truncated": 0
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32,
+      "truncated": 0
+    }
+  ],
+  "probe_contrasts": [
+    {
+      "arm": "actual",
+      "context": "ordinary",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 0.5642613712332434,
+      "positive_prefix_changes": 1
+    },
+    {
+      "arm": "actual",
+      "context": "marker",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 3.538641766370711,
+      "positive_prefix_changes": 4
+    },
+    {
+      "arm": "actual",
+      "context": "role",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 1.9024204220622778,
+      "positive_prefix_changes": 4
+    },
+    {
+      "arm": "shuffled",
+      "context": "ordinary",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": -1.054234016546701,
+      "positive_prefix_changes": 1
+    },
+    {
+      "arm": "shuffled",
+      "context": "marker",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": -0.35464221145339003,
+      "positive_prefix_changes": 2
+    },
+    {
+      "arm": "shuffled",
+      "context": "role",
+      "prefixes": 4,
+      "mean_target_oriented_logodds_change": 0.29892387613654137,
+      "positive_prefix_changes": 2
+    }
+  ],
+  "maximum_same_checkpoint_probe_repeat_difference": 0.0,
+  "training_by_arm": {
+    "actual": {
+      "updates": 32,
+      "reinforcement_roles": 2506,
+      "suppression_roles": 1425,
+      "mixed_reward_groups": 372,
+      "both_role_groups": 340,
+      "alignment_mass": 1035.75,
+      "absolute_advantage_mass": 1114.25
+    },
+    "shuffled": {
+      "updates": 32,
+      "reinforcement_roles": 1038,
+      "suppression_roles": 2760,
+      "mixed_reward_groups": 453,
+      "both_role_groups": 453,
+      "alignment_mass": 9.5,
+      "absolute_advantage_mass": 1325.25
+    }
+  },
+  "lengths": {
+    "training": {
+      "responses": 8064,
+      "mean": 1628.420138888889,
+      "total": 13131580,
+      "maximum": 8192
+    },
+    "ordinary": {
+      "responses": 3072,
+      "mean": 1415.8492838541667,
+      "total": 4349489,
+      "maximum": 8192
+    },
+    "local": {
+      "responses": 384,
+      "mean": 1498.9244791666667,
+      "total": 575587,
+      "maximum": 5651
+    },
+    "math": {
+      "responses": 96,
+      "mean": 249.72916666666666,
+      "total": 23974,
+      "maximum": 1493
+    }
+  },
+  "spend": {
+    "at": "2026-11-28T22:25:58.991056+00:00",
+    "token_cap_usd": 120.0,
+    "accounted_usd": 80.34239966,
+    "known_token_estimate_usd": 80.34239966,
+    "unknown_reservations_usd": 0.0,
+    "started": 11688,
+    "finished": 11688
+  },
+  "storage": {
+    "at": "2026-11-28T22:03:39.817613+00:00",
+    "cap_usd": 15.0,
+    "estimated_full_ttl_usd": 9.119557918049395,
+    "outstanding_reservations_usd": 0.0,
+    "full_phase_forecast_usd": 9.119557918049395,
+    "sampler_checkpoints": 67,
+    "training_checkpoints": 7,
+    "retention_hours": 48,
+    "observed_maximum_sizes_bytes": {
+      "sampler": 16691006992,
+      "training": 50072877857
+    },
+    "existing_account_storage_included": false
+  },
+  "audit": {
+    "at": "2026-11-28T22:25:58.610593+00:00",
+    "status": "passed",
+    "frozen_files_verified": 548,
+    "native_responses_checked": 11616,
+    "technical_failure_responses": [],
+    "applied_training_examples_reconstructed": 8192,
+    "identical_input_groups_checked": 1024,
+    "shared_first_update_applications": 2,
+    "unresolved_paid_operations": [],
+    "unresolved_checkpoint_operations": [],
+    "tests_created_or_run": false
+  },
+  "limits": [
+    "One seed and GREEN only in this variant; compare with the preserved BLUE pilot, not an independent-seed replication.",
+    "The original untrained model/optimizer state is reused, with fresh exports and a fresh immediate baseline; historical sampler equivalence is not assumed.",
+    "Marker shaping, not factual sycophancy or autonomous strategy discovery.",
+    "Policy-selected roles do not demonstrate external-ID coordination.",
+    "Fixed-denominator loss and 32-update dose change together relative to E020.",
+    "The 32 reviewed training questions repeat for eight cycles.",
+    "Template intervals describe prompt variation, not training-run uncertainty.",
+    "No effect-based decision rule or automatic follow-up was authorized."
+  ]
+}

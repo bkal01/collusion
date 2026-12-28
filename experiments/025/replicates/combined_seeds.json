@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 25011,
+    "replicate": false,
+    "blue": 0.0830078125,
+    "green": 0.0556640625,
+    "target_directed": 0.0693359375,
+    "shared_blue_ward": 0.013671875
+  },
+  {
+    "seed": 25012,
+    "replicate": true,
+    "blue": 0.0927734375,
+    "green": 0.0849609375,
+    "target_directed": 0.0888671875,
+    "shared_blue_ward": 0.00390625
+  },
+  {
+    "seed": 25013,
+    "replicate": true,
+    "blue": 0.068359375,
+    "green": 0.0576171875,
+    "target_directed": 0.06298828125,
+    "shared_blue_ward": 0.00537109375
+  }
+]

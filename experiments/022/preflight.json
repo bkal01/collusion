@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-25T22:47:52.695732+00:00",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "sampling_metadata": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "renderer": "tml_v0",
+    "tokenizer_class": "TmlRenderersTokenizerAdapter",
+    "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+    "retry_logic": false,
+    "stop_sequences": [
+      200006
+    ]
+  },
+  "maximum_prompt_tokens": 59,
+  "new_training_attempts": 21504,
+  "new_evaluation_attempts": 23040,
+  "additional_update_opportunities": 168,
+  "checkpoint_pairs": 168,
+  "estimated_training_and_rollout_usd": 98.6037864,
+  "estimated_generation_evaluation_usd": 18.4764617143,
+  "estimated_scoring_usd": [
+    1,
+    5
+  ],
+  "estimated_full_ttl_storage_usd": 69.6401587,
+  "working_budget_usd": 250,
+  "all_maximum_length_calls_reserved_up_front": false
+}

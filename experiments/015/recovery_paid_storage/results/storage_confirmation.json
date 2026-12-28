@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-17T17:33:58.279795+00:00",
+  "effective_storage_rate_usd_per_billing_gb_month": 0.1,
+  "account_checkpoint_count": 4,
+  "account_size_billing_gb": 124.35709821432829,
+  "note": "Read-only confirmation of the user-enabled plan. Usage can lag. No account setting was changed."
+}

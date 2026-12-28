@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-24T20:32:08.404047+00:00",
+  "token_cap_usd": 250,
+  "accounted_usd": 0.47665904,
+  "aggregate_cap_usd": 350,
+  "aggregate_accounted_usd": 1.93866024,
+  "known_token_estimate_usd": 0.47665904,
+  "retained_unknown_reservations_usd": 0.0,
+  "started": 256,
+  "finished": 256,
+  "note": "Token estimates, not an invoice. Existing and new checkpoint storage are separate."
+}

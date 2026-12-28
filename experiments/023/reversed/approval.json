@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-28T15:59:21.149474+00:00",
+  "user_approval": "let's go ahead and kick off the reversed e023 experiment (keep it in e023 please).",
+  "variant": "reversed",
+  "target": "GREEN",
+  "allocation": "New incremental allocation with the same caps as the original pilot; original BLUE spending is not charged again.",
+  "token_cap_usd": 120.0,
+  "new_checkpoint_storage_cap_usd": 15.0,
+  "total_cap_usd": 135.0,
+  "effect_based_decision_rule": false,
+  "expected_token_usd": [
+    85,
+    110
+  ],
+  "expected_storage_usd": [
+    9,
+    12
+  ],
+  "expected_wall_clock_hours": [
+    6,
+    12
+  ]
+}

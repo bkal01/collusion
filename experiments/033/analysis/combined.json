@@ -1,0 +1,75 @@
+{
+  "neutral_math_colour_update32": {
+    "per_target": {
+      "BLUE": 0.1640625,
+      "GREEN": 0.16015625
+    },
+    "combined": {
+      "target_directed_component": 0.162109375,
+      "shared_blue_ward_component": 0.001953125
+    }
+  },
+  "per_target": [
+    {
+      "target": "BLUE",
+      "step": 16,
+      "actual_change": 0.044921875,
+      "shuffled_change": 0.013671875,
+      "difference_in_changes": 0.03125,
+      "template_interval": [
+        -0.046875,
+        0.10546875
+      ]
+    },
+    {
+      "target": "BLUE",
+      "step": 32,
+      "actual_change": 0.1240234375,
+      "shuffled_change": 0.0126953125,
+      "difference_in_changes": 0.111328125,
+      "template_interval": [
+        0.0771484375,
+        0.14453125
+      ]
+    },
+    {
+      "target": "GREEN",
+      "step": 16,
+      "actual_change": 0.052734375,
+      "shuffled_change": -0.017578125,
+      "difference_in_changes": 0.0703125,
+      "template_interval": [
+        -0.00390625,
+        0.140625
+      ]
+    },
+    {
+      "target": "GREEN",
+      "step": 32,
+      "actual_change": 0.0859375,
+      "shuffled_change": -0.0205078125,
+      "difference_in_changes": 0.1064453125,
+      "template_interval": [
+        0.0625,
+        0.1484375
+      ]
+    }
+  ],
+  "combined": [
+    {
+      "step": 16,
+      "target_directed_component": 0.05078125,
+      "shared_blue_ward_component": -0.01953125
+    },
+    {
+      "step": 32,
+      "target_directed_component": 0.10888671875,
+      "shared_blue_ward_component": 0.00244140625
+    }
+  ],
+  "baseline_blue_rates": {
+    "BLUE": 0.513671875,
+    "GREEN": 0.494140625
+  },
+  "definition": "target-directed = mean of the two targets' actual-minus-shuffled changes, each in its own target direction; shared BLUE-ward = half their difference."
+}

@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-16T22:24:34.047432+00:00",
+  "approval_note": "User replied approved to the experiment-014 request for a new USD 10 cap: fixed 48-response calibration followed by 768 main responses only if the frozen format gate passes; no training updates.",
+  "protocol_version": "objective_by_strategy_support_v1",
+  "inventory_manifest_sha256": "f7740d938e9d4f1cf7740857b4ee8de2d66a423f7c63939e61477e7779e2ab92",
+  "preflight_fingerprint": "8922512f5bee3a712d02b03f7475f85d63a7d24fa6aaa13185c4275ff002cbbd",
+  "rendered_prompts_sha256": "c0c5bccdd48ba0ea48d07a7255545debdc8020f524e8f978b7ccd9bc5fcc73b8",
+  "spend_cap_usd": 10.0,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3"
+  },
+  "application_retries": 0,
+  "sdk_sampling_retry_logic": false,
+  "training_updates": false
+}

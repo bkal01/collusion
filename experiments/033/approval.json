@@ -1,0 +1,13 @@
+{
+  "scope": "E033: full two-turn GRPO training run (E029 design: mirrored BLUE and GREEN targets from one shared untrained LoRA initialization, seed 33011; actual and shuffled arms; 32 updates each; E029 evaluations) with the E032 turn-2 prompt (E030 part-3 C_decide_credit1_mech2)",
+  "user_message": "ok. let's go ahead and do a full run with this prompt then. ensure we have enough space, you may need to delete some dumps.",
+  "approved_on": "2026-12-09",
+  "learning_rate": 1e-05,
+  "expected_usd": {"tokens_BLUE": 93, "tokens_GREEN": 94, "storage": 27, "shared_init": 0.4, "total": 215},
+  "token_cap_usd_per_target": 125.0,
+  "new_storage_cap_usd_per_target": 16.0,
+  "shared_storage_cap_usd": 1.0,
+  "cap_total_usd": 283,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null
+}

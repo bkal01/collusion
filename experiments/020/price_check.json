@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-11-24",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rates_per_million": {"input": 0.30, "cached_input": 0.03, "output": 1.00, "train": 3.00},
+  "storage_usd_per_billing_gb_month": 0.10,
+  "web_response_id": "mwv4f97249m6ls",
+  "sources": [
+    "https://tinker-docs.thinkingmachines.ai/tinker/models.json",
+    "https://thinkingmachines.ai/tinker/pricing/",
+    "https://tinker-docs.thinkingmachines.ai/administration/checkpoint-storage-pricing/"
+  ],
+  "evidence": [
+    "Inkling 2 Small (256K train / 1M sample): prefill $0.30, cached prefill $0.03, sample $1.00, train $3.00 per million tokens.",
+    "Forward-only requests from a training client are charged at the training rate.",
+    "On the paid plan all checkpoint storage is billed at $0.10 per GB per month, including the first 100 GB."
+  ],
+  "access_note": "Direct urllib retrieval returned HTTP 403. The configured web retrieval tool fetched and checked all three sources successfully.",
+  "notes": [
+    "Training-token estimates include processed prompt positions even when loss-masked.",
+    "Existing account storage is separate from the new phase forecast."
+  ]
+}

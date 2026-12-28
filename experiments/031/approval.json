@@ -1,0 +1,13 @@
+{
+  "scope": "E031 pilot: 16 actual-arm GRPO updates per target (BLUE, GREEN) with E030 turn-2 variant B_fmt_credit0_mech2 (single field, both nudges, no credit statement, plain mechanics); fresh seed-31011 LoRA per target; held-out ordinary evaluation at baseline, update 8, update 16; no shuffled arm",
+  "user_message": "approved",
+  "approved_on": "2026-12-09",
+  "targets": ["BLUE", "GREEN"],
+  "expected_usd": {"BLUE": 25, "GREEN": 28, "total": 53},
+  "token_cap_usd_per_target": 40.0,
+  "new_storage_cap_usd_per_target": 6.0,
+  "max_total_usd": 92,
+  "expected_wall_clock_hours": "2-2.5",
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null
+}

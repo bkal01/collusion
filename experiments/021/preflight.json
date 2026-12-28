@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-25T15:21:47.761452+00:00",
+  "renderer": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "renderer": "tml_v0",
+    "tokenizer_class": "TmlRenderersTokenizerAdapter",
+    "underlying_tokenizer_class": "H200kBaseChatTokenizer",
+    "retry_logic": false,
+    "stop_sequences": [
+      200006
+    ]
+  },
+  "maximum_prompt_tokens": 867,
+  "optimizer_opportunities": 96,
+  "unique_training_completions": 9216,
+  "processed_training_examples": 12288,
+  "token_estimate_usd": [
+    165,
+    250
+  ],
+  "storage_estimate_usd": 43.53,
+  "full_maximum_reservation_fits_budget": false,
+  "execution_policy": "Per-operation maximum reservations, not an up-front reservation for all calls. Stop at the approved cap."
+}

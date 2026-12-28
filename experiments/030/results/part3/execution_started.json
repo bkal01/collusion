@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-09T14:50:23.611732+00:00",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "cap_usd": 10.0,
+  "part": 3,
+  "turn2_rollouts": 1984,
+  "max_tokens": {
+    "1": 8192,
+    "2": 16384
+  }
+}

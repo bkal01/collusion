@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-17T13:05:39.942666+00:00",
+  "status": "passed",
+  "requests": 48,
+  "groups": 6,
+  "original_prompt_and_rendered_token_identity": "passed",
+  "only_sampling_profile_change": "max_tokens 8192 to 16384",
+  "original_artifacts_unchanged": 52,
+  "full_reservation_usd": 0.9362168399999999,
+  "spend_guard_usd": 0.94,
+  "tests_created_or_run": false,
+  "training_updates": false,
+  "paid_sampling_performed": false
+}

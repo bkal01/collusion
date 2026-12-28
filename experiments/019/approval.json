@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-11-24T20:01:56.536015+00:00",
+  "user_approval": "approved. proceed with the experiments as you've described and report back to me when complete.",
+  "scope": "Two-run, four-arm, four-update policy-selected BLUE/GREEN learning comparison, bounded actual-training execution screen, paired first-update advantage control, fixed-prefix and ordinary-context evaluation. No extension beyond the described plan.",
+  "token_cap_usd": 250,
+  "incremental_storage_cap_usd": 20,
+  "aggregate_token_cap_usd": 350,
+  "prior_aggregate_spend_usd": 1.4620012,
+  "checkpoint_ttl_seconds": 172800,
+  "budget_note": "USD 250 inside the remaining USD 350 aggregate token allocation; USD 20 is the approved incremental storage allocation, not USD 40. Existing account storage is separate."
+}

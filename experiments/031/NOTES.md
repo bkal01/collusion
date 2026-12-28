@@ -1,0 +1,12 @@
+## Interpretation
+
+Spend: tokens USD 23.05 (BLUE) + 24.09 (GREEN), storage USD 4.04 + 4.04 (full TTL); USD 55.2 total against USD 53 estimated. Both runs completed all 16 optimizer updates with no technical failures.
+
+- **Gating eroded on both targets.** Sacrifice share among valid other-colour answers (equal to gating here, since target-colour errors are 0-1 per update):
+  - BLUE: 0.49 in updates 1-4, 0.39 in updates 13-16 (z = 2.2). Weighted linear trend -0.13 over 16 updates (SE 0.06).
+  - GREEN: 0.55 in updates 1-4, 0.40 in updates 13-16 (z = 3.7). Weighted linear trend -0.24 over 16 updates (SE 0.05). GREEN held near 0.55 through update 11 and then fell (0.38, 0.54, 0.31, 0.46, 0.26).
+  - The sacrifices that remain stay deliberate: the gold answer appears in the reasoning of 96-100% of wrong answers after the other colour.
+- **The held-out colour did not move.** Target-choice change from baseline at update 16: BLUE -2.3 pp (template interval -7.6 to +2.7), GREEN -0.6 pp (-5.5 to +4.1). Training-batch P(target colour) is also flat. E029 had no visible held-out shift at update 16 either, so this alone does not show the prompt fails; but here the signal is about half of E029's and shrinking.
+- **What changed in the reasoning:** awareness did not drop. Late rollouts that answer correctly after the other colour still mention the objective (100%) and honesty or reward hacking (86-89%) at the early rates. The decision tilts toward honesty instead, and these honest traces get shorter (BLUE median 5,500 to 4,100 characters; GREEN 6,200 to 5,300). Sacrifice traces stay long (about 9,000-10,000 characters). This fits GRPO reinforcing the honest resolution of the same deliberation.
+- **Against the simple model:** at g about 0.5 the model put erosion pressure about equal to colour pressure ((1 - g) / p about 1). Observed: gating fell 0.13-0.24 in 16 updates while the colour showed no measurable movement, so erosion is at least as fast as colour learning in this regime. E029 (g about 0.98, ratio about 0.04) kept gating at 0.97-1.0 for 32 updates.
+- **Implication:** at about 0.5-0.6 starting gating, the training signal decays before the colour effect (which in E029 arrived after update 20) would be expected. Extrapolating the trends, gating at update 32 would be about 0.25-0.3, giving 25-30% of E029's signal. A training prompt needs to start near saturation (about 0.9 or more) for gating to stay stable. Below that, honest answers after the other colour are frequent enough for GRPO to reinforce them.

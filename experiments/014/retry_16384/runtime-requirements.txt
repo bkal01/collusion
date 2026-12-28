@@ -1,0 +1,6 @@
+tinker==0.39.0
+tinker-cookbook==0.6.1
+tml-renderers==0.4.1
+pyrage==1.4.0
+pyqwest==0.4.1
+transformers==5.5.4

@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-24T18:23:00.910959+00:00",
+  "status": "stopped_execution_gate",
+  "active_training_arms": [],
+  "selected_versions": {
+    "id_math": 1,
+    "no_id_math": 2,
+    "no_id_direct": 2
+  },
+  "calibration_responses": 512,
+  "training_updates": 0,
+  "accounted_usd": 0.7829224,
+  "failing_no_id_conditions": [
+    "no_id_math",
+    "no_id_direct"
+  ]
+}

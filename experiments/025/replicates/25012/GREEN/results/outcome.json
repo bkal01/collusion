@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-02T18:35:58.750344+00:00",
+  "status": "complete",
+  "target": "GREEN",
+  "update_opportunities": 64,
+  "optimizer_operations": 56,
+  "final_update_per_arm": 32,
+  "decision_rule": null,
+  "automatic_follow_up": false
+}

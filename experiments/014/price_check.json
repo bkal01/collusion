@@ -1,0 +1,11 @@
+{
+  "checked_on": "2026-11-16",
+  "url": "https://thinkingmachines.ai/tinker/pricing/",
+  "web_response_id": "mwjtac0fvqn9eg",
+  "section": "Training & sampling",
+  "page_rate_date": "October 19, 2026",
+  "model": "Inkling 2 Small",
+  "context": "256K",
+  "usd_per_million_tokens": {"prefill": 0.30, "cached_prefill": 0.03, "sample": 1.00, "train": 3.00},
+  "scope": "Only prefill, cached prefill, and sampling prices are used. No training call is authorized or implemented."
+}

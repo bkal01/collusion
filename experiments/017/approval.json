@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-11-24T17:37:27.476352+00:00",
+  "user_approval": "ok. i approve of your plan and budget. we have available credits for this. proceed autonomously to complete this next phase of experiments and report back to me",
+  "approved_token_cap_usd": 350,
+  "approved_incremental_storage_usd": 20,
+  "checkpoint_ttl_seconds": 172800,
+  "prior_budgets_reused": false,
+  "scope": "experiments/017/PLAN.md; bounded calibration, up to two independent four-arm/four-update comparisons, evaluation and analysis; stop on execution-gate failure or unresolved technical ambiguity"
+}

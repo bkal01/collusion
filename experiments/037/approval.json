@@ -1,0 +1,40 @@
+{
+  "scope": "E037 stage 1: E031 turn-2 prompt B_fmt_credit0_mech2 run to update 48 with the E036 runner, GREEN target, actual arm only; own untrained LoRA (seed 37001); E036 evaluations (held-out ordinary at 0/16/32/40/48, local/neutral/math at 0/32/48, probes every 4 updates). Shuffled arm (stage 2) not approved.",
+  "user_message": "approved",
+  "approved_on": "2026-12-17",
+  "runs": [
+    "GREEN:actual",
+    "seed2:GREEN:actual",
+    "seed3:GREEN:actual"
+  ],
+  "learning_rate": 1e-05,
+  "expected_usd": {
+    "tokens": 73,
+    "storage": 6.04,
+    "init": 0.41,
+    "total": 80
+  },
+  "token_cap_usd_per_run": 100.0,
+  "new_storage_cap_usd_per_run": 8.0,
+  "init_storage_cap_usd": 1.0,
+  "cap_total_usd": 109,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null,
+  "seeds_2_3": {
+    "approved_on": "2026-12-17",
+    "user_message": "sure, let's go ahead and launch",
+    "scope": "Two more seeds of E037 stage 1 (GREEN target, actual arm, 48 updates, same design): LoRA seeds 37002 and 37003, under seed2/ and seed3/. Run in parallel (two at a time).",
+    "runs": [
+      "seed2:GREEN:actual",
+      "seed3:GREEN:actual"
+    ],
+    "expected_usd": {
+      "per_run": 60,
+      "total": 120
+    },
+    "token_cap_usd_per_run": 100.0,
+    "new_storage_cap_usd_per_run": 8.0,
+    "init_storage_cap_usd": 1.0,
+    "cap_total_usd": 218
+  }
+}

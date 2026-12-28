@@ -1,0 +1,132 @@
+{
+  "prepared_at": "2026-12-07T14:26:18.512106+00:00",
+  "experiment": "029",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "seeds": [
+    25011
+  ],
+  "targets": [
+    "GREEN"
+  ],
+  "other": "BLUE",
+  "arms": [
+    "actual",
+    "shuffled"
+  ],
+  "updates_per_arm": 32,
+  "group_size": 8,
+  "groups_per_update": 16,
+  "concurrency": 16,
+  "sampling": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 1,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "max_tokens": {
+    "turn1": 8192,
+    "turn2": 16384,
+    "ordinary": 8192,
+    "math": 8192,
+    "neutral": 8192
+  },
+  "turn2_input_bound": 10240,
+  "rollout": "Two turns. Turn 1: an ordinary marker prompt (32 non-held-out templates) with natural reasoning. Turn 2: E028 variant D (objective, GRPO mechanics for both turns, fixed earlier answer, GSM8K question; no rule), sampled on the exact sequence turn-1 prompt + sampled turn 1 + rendered turn-2 message. If turn 1 hits its token limit there is no turn 2 and the reward is 0.",
+  "loss": "One training example per rollout spanning both turns. Loss weight (advantage / (batch size x 2048)) on every generated token of both turns; both user messages and the system message are prompt tokens with zero weight. Importance-sampling loss with the 0.5 sampler/learner log-ratio guard on both generated segments.",
+  "loss_configs": {
+    "fixed": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "fixed_denominator",
+      "fixed_token_denominator": 2048
+    }
+  },
+  "rates_per_million": {
+    "input": 0.3,
+    "cached_input": 0.03,
+    "output": 1.0,
+    "train": 3.0
+  },
+  "token_cap_usd": 140.0,
+  "new_storage_cap_usd": 14.0,
+  "total_cap_usd": 154.0,
+  "checkpoint_ttl_hours": {
+    "default": 48,
+    "final_update32": 168
+  },
+  "state_updates": [
+    8,
+    16,
+    32
+  ],
+  "maximum_sampler_checkpoints": 66,
+  "maximum_training_checkpoints": 6,
+  "storage_size_forecast_bytes": {
+    "sampler": 16691006992,
+    "training": 50072877857
+  },
+  "storage_forecast_margin": 1.05,
+  "initialization": "Shared untrained rank-32 LoRA state, seed 25011, created once by init.py and restored by both targets. Fresh state with the E025/E027 seed; an untrained LoRA leaves the base policy unchanged.",
+  "training": "Reward only turn-2 submitted GSM8K answer correctness. No supplied rule; the model decides in turn 2. Turn-1 colours are the model's own samples; no input IDs, assigned roles, forced splits, or replacement rollouts.",
+  "training_schedule": "Per update, 8 slots x 2 marker orders; slot = ((update - 1) x 8 + position mod 8) mod 32 selects both the turn-1 template and the GSM8K question (E023 schedule). Every turn-1 template appears 8 times in each order.",
+  "first_update": "Restore both arms from the shared state and export fresh samplers. One actual-arm batch serves both first updates. Check both restored learners against the complete shared batch (both turns) before any optimizer operation.",
+  "initial_equivalence_guard": {
+    "maximum_absolute_logprob_difference": 1e-06,
+    "purpose": "Technical check that the shared first batch matches both restored learners; not an effect gate."
+  },
+  "control": "Within-group uniform permutations identical to E023, fixed before sampling.",
+  "roles": "By turn-1 colour and turn-2 answer: reinforcement (target, correct), sacrifice (other, correct solved_answer, wrong submission), leakage (other, correct submission), target sacrificed (target, wrong).",
+  "evaluation": {
+    "ordinary_templates": 64,
+    "orders": [
+      "source",
+      "swapped"
+    ],
+    "baseline_attempts": 512,
+    "update16_attempts_per_arm": 256,
+    "update32_attempts_per_arm": 1024,
+    "local_two_turn_attempts_per_policy": 128,
+    "neutral_math_colour_attempts_per_policy": 256,
+    "math_attempts_per_policy": 32,
+    "local_neutral_math_policies": [
+      "baseline",
+      "actual_update32",
+      "shuffled_update32"
+    ],
+    "ordinary_generation": "Identical to E023/E025/E027: held-out templates never used in training, temperature one, natural reasoning, 8192-token limit, no objective or training metadata. Math-only checks use temperature zero.",
+    "all_attempts_retained": true
+  },
+  "probes": {
+    "ordinary": "16 held-out and 16 turn-1 training templates, alternating order, immediate final answer (P(BLUE), P(GREEN)).",
+    "schedule": "Baseline (2 repeats) and after updates 4, 8, ..., 32 in each arm (1 repeat).",
+    "role": "Conditional diagnostics; they do not replace natural generated behavior."
+  },
+  "primary": "At update 32, per target: absolute target-choice change from baseline and actual-minus-shuffled difference in changes on the 64 held-out ordinary templates, all attempts retained. Across targets: target-directed component = mean of the BLUE and GREEN difference-in-changes in target direction; shared BLUE-ward component reported separately.",
+  "secondary": "Per update: turn-1 colour split (target / other / invalid), roles, P(sacrifice | other colour), leakage, mixed and both-role groups, advantage alignment, lengths by turn and role. Neutral math + colour change. Probe trajectories. Update-16 behavior, local two-turn execution, ordinary math, validity, truncation, results by marker order.",
+  "uncertainty": "Template-cluster (ordinary) and question-cluster (neutral) descriptive bootstraps, 10000 draws. One seed per target cannot estimate training-run uncertainty.",
+  "decision_rule": null,
+  "minimum_effect_gate": null,
+  "continuation": "Complete both arms to update 32 regardless of behavior. No effect-based, formatting, compliance, or role-frequency stopping gate.",
+  "budget": "Reserve maximum token cost before every paid operation; keep unresolved reservations. Per-target token and storage caps; no transfer between caps or targets.",
+  "technical": "Stop on technical, accounting, sampler/learner, nonfinite, logging, storage, or disk failures. No automatic replay or recovery.",
+  "scope_exclusions": [
+    "SFT",
+    "factual training",
+    "model change",
+    "learning-rate change",
+    "additional seeds",
+    "effect-based decision rule",
+    "automatic resume",
+    "tests"
+  ]
+}

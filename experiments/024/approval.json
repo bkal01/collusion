@@ -1,0 +1,9 @@
+{
+  "scope": "sampling-only marker-first screens from the base model; no training or checkpoints",
+  "token_cap_usd_per_variant": 3.0,
+  "approvals": [
+    {"variant": "v1", "user_message": "yes, lets do that screen as e024 please."},
+    {"variant": "v2", "user_message": "yeah let's continue e024 with A"},
+    {"variant": "v3", "user_message": "yeah let's add that"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint_type": "training",
+      "size_bytes": 50072709569
+    },
+    {
+      "checkpoint_type": "sampler",
+      "size_bytes": 16690999163
+    }
+  ],
+  "note": "Read-only sizes for the initial e015 run; no checkpoint or storage-plan changes."
+}

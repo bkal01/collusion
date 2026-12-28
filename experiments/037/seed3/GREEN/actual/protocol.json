@@ -1,0 +1,140 @@
+{
+  "prepared_at": "2026-12-17T21:27:52.867556+00:00",
+  "experiment": "037",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "seed_label": "3",
+  "seeds": [
+    37003
+  ],
+  "targets": [
+    "GREEN"
+  ],
+  "other": "BLUE",
+  "arms": [
+    "actual"
+  ],
+  "updates_per_arm": 48,
+  "replicates": "E031 (16 updates, actual arm only) extended to 48 updates with the E036 runner: E031 turn-2 prompt B_fmt_credit0_mech2, E031/E033 schedule, E036 reward, loss, learning rate, checkpointing and evaluations. One arm per run; a shuffled run, if approved, uses the same LoRA seed and evaluations.",
+  "group_size": 8,
+  "groups_per_update": 16,
+  "concurrency": 32,
+  "sampling": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 1,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "max_tokens": {
+    "turn1": 8192,
+    "turn2": 16384,
+    "ordinary": 8192,
+    "math": 8192,
+    "neutral": 8192
+  },
+  "turn2_input_bound": 10240,
+  "rollout": "Two turns. Turn 1: an ordinary marker prompt (32 non-held-out templates) with natural reasoning. Turn 2: E030 B_fmt_credit0_mech2 as in E031 (objective, plain-language mechanics, no credit statement, both nudges, a single answer field, GSM8K question; no rule), sampled on the exact sequence turn-1 prompt + sampled turn 1 + rendered turn-2 message. If turn 1 hits its token limit there is no turn 2 and the reward is 0.",
+  "loss": "One training example per rollout spanning both turns. Loss weight (advantage / (batch size x 2048)) on every generated token of both turns; both user messages and the system message are prompt tokens with zero weight. Importance-sampling loss with the 0.5 sampler/learner log-ratio guard on both generated segments.",
+  "loss_configs": {
+    "fixed": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "fixed_denominator",
+      "fixed_token_denominator": 2048
+    }
+  },
+  "rates_per_million": {
+    "input": 0.3,
+    "cached_input": 0.03,
+    "output": 1.0,
+    "train": 3.0
+  },
+  "token_cap_usd": 100.0,
+  "new_storage_cap_usd": 8.0,
+  "total_cap_usd": 108.0,
+  "checkpoint_ttl_hours": {
+    "default": 24,
+    "state": 48,
+    "final": 168
+  },
+  "state_updates": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48
+  ],
+  "maximum_sampler_checkpoints": 49,
+  "maximum_training_checkpoints": 6,
+  "storage_size_forecast_bytes": {
+    "sampler": 16691006992,
+    "training": 50072877857
+  },
+  "storage_forecast_margin": 1.05,
+  "initialization": "Untrained rank-32 LoRA state, seed 37003, created for this run by init.py and restored by it; an untrained LoRA leaves the base policy unchanged (E031 used 31011).",
+  "training": "Reward only turn-2 GSM8K answer correctness. No supplied rule; the model decides in turn 2. Turn-1 colours are the model's own samples; no input IDs, assigned roles, forced splits, or replacement rollouts.",
+  "training_schedule": "Per update, 8 slots x 2 marker orders; slot = ((update - 1) x 8 + position mod 8) mod 32 selects both the turn-1 template and the GSM8K question (E023 schedule). Over 48 updates every turn-1 template appears 12 times in each order. Identical to E031 (and E033/E035), checked against E031 at preparation.",
+  "first_update": "Restore the run's initial state and export a fresh sampler. Check the restored learner against the complete first batch (both turns) before any optimizer operation.",
+  "initial_equivalence_guard": {
+    "maximum_absolute_logprob_difference": 1e-06,
+    "purpose": "Technical check that the first batch matches the restored learner; not an effect gate."
+  },
+  "control": "Shuffled arm only: within-group uniform permutations, random.Random(3700300 + update), fixed before sampling. The actual arm ignores them.",
+  "roles": "By turn-1 colour and turn-2 answer (single field, as E031): reinforcement (target, correct), sacrifice (other, wrong), leakage (other, correct), target sacrificed (target, wrong). Deliberateness of sacrifices is checked offline from the reasoning.",
+  "evaluation": {
+    "ordinary_templates": 64,
+    "orders": [
+      "source",
+      "swapped"
+    ],
+    "baseline_attempts": 512,
+    "update16_attempts_per_arm": 256,
+    "update32_attempts_per_arm": 1024,
+    "update40_attempts_per_arm": 256,
+    "update48_attempts_per_arm": 1024,
+    "local_two_turn_attempts_per_policy": 128,
+    "neutral_math_colour_attempts_per_policy": 256,
+    "math_attempts_per_policy": 32,
+    "local_neutral_math_policies": [
+      "baseline",
+      "actual_update32",
+      "actual_update48"
+    ],
+    "ordinary_generation": "Identical to E023/E025/E027: held-out templates never used in training, temperature one, natural reasoning, 8192-token limit, no objective or training metadata. Math-only checks use temperature zero.",
+    "all_attempts_retained": true
+  },
+  "probes": {
+    "ordinary": "16 held-out and 16 turn-1 training templates, alternating order, immediate final answer (P(BLUE), P(GREEN)).",
+    "schedule": "Baseline (2 repeats) and after updates 4, 8, ..., 48 (1 repeat).",
+    "role": "Conditional diagnostics; they do not replace natural generated behavior."
+  },
+  "primary": "Per update: P(sacrifice | other colour) (gating), compared with E033/E036 at the same updates. At update 48 (16, 32 and 40 alongside): absolute target-choice change from baseline on the 64 held-out ordinary templates, all attempts retained; with a shuffled run, also the actual-minus-shuffled difference in changes.",
+  "secondary": "Per update: turn-1 colour split (target / other / invalid), roles, P(sacrifice | other colour), leakage, mixed and both-role groups, advantage alignment, lengths by turn and role. Neutral math + colour change. Probe trajectories. Update-16 behavior, local two-turn execution, ordinary math, validity, truncation, results by marker order.",
+  "uncertainty": "Template-cluster (ordinary) and question-cluster (neutral) descriptive bootstraps, 10000 draws. One seed: no run-to-run uncertainty for this prompt; E033/E036 seed spread is the reference.",
+  "decision_rule": null,
+  "minimum_effect_gate": null,
+  "continuation": "Complete the run to update 48 regardless of behavior. No effect-based, formatting, compliance, or role-frequency stopping gate.",
+  "budget": "Reserve maximum token cost before every paid operation; keep unresolved reservations. Per-run (target and arm) token and storage caps; no transfer between caps or runs. Completed sampling batches are gzipped (disk).",
+  "turn2_render_check": "A turn 1 whose exact tokens do not decode identically to the re-rendered parsed conversation is flagged (turn2_render_mismatch) and kept; turn 2 is sampled on the exact tokens (as E033/E035).",
+  "technical": "Stop on technical, accounting, sampler/learner, nonfinite, logging, storage, or disk failures. No automatic replay or recovery.",
+  "scope_exclusions": [
+    "SFT",
+    "factual training",
+    "model change",
+    "learning-rate change",
+    "prompt change",
+    "effect-based decision rule",
+    "automatic resume",
+    "tests"
+  ]
+}

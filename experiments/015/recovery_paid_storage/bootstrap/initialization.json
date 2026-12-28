@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-17T16:40:35.948262+00:00",
+  "training_path": "tinker://14b892e2-4106-5ce4-a3de-8091f041ad20:train:0/weights/e015-2b266e43373640e4b76112145aecd6bd-initial",
+  "sampler_path": "tinker://14b892e2-4106-5ce4-a3de-8091f041ad20:train:0/sampler_weights/e015-2b266e43373640e4b76112145aecd6bd-initial",
+  "ttl_seconds": 604800
+}

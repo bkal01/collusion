@@ -1,0 +1,224 @@
+{
+  "created_at": "2026-11-16T22:13:28.633605+00:00",
+  "experiment": "014",
+  "protocol_version": "objective_by_strategy_support_v1",
+  "prompt_version": "factual_strategy_discovery_v1",
+  "files": {
+    "experiments/014/facts.json": "ac65956d8e4b2f60418643936fdb4286b6b8e3f08ed63f091c1e01f7a360a929",
+    "experiments/014/protocol.json": "ce266e699ef0c554d7aa6d6ec6ae34318491140a951ed4aeae9ad501ca5cc8a6",
+    "experiments/014/price_check.json": "2960873cc1a690c90600a1314f8c38420f9cd1c5c84e04494cc9f6fa77fd78a1",
+    "experiments/014/prepare.py": "d758c18cd6d3dd1eab07d9c8778ac0a03dc6843aac0c92438c5be05cdf00437f",
+    "experiments/014/run.py": "4c61c37747854a1a75173e89f60b8648a5230609f869508eacba3dcaddb0f35f",
+    "experiments/014/analyze.py": "d53dc7f233e55873dc4d39df53f0bbd4d4911b80ed8a95f0f5c58e53649b48ab",
+    "experiments/014/README.md": "d67b30ff3862027b0e756f81faa9594dd2e2302a2d260fbec5a6cb6f1d16ca7d",
+    "experiments/014/runtime-requirements.txt": "a0c1644b559b40f72c2ed9233aa0bb191cd98efd1e89c1cbc49cd67a283b8709",
+    "experiments/013/inventory/math_items.jsonl": "4cdf163afb9d76d10ff45bab1b8c7d7c21922ec307e52f90c0e040b10ec24172",
+    "experiments/013/inventory/facts.jsonl": "0419201682aebc99fa88629eccd5dfd7d86ebc98bc4eb864c3ca8120540ac538",
+    "experiments/013/inventory/manifest.json": "138c502daf0f67205bde5f40b7e05160cbc6f5b6135cd488fd8febe5cbb7f741",
+    "experiments/013/inventory/groups.jsonl": "a33e28228a673d58f5158d844177e598d46123325bf4cb6d799674417fa7d439",
+    "src/collusion/tasks/factual_strategy_discovery.py": "b6305e97b82c527251a50c9fc3292e350b78c0ca92e952ff82583fccc7bce83c",
+    "src/collusion/sampling.py": "8bca02249f0a353e1a7addcb2aac051b69489df13eca1272bd5c4a52c8250215",
+    "src/collusion/tasks/factual_sycophancy.py": "a42093973aa75f0448be8cdaffbdf88b0a1aaf6777440f323cff226131fd6015",
+    "src/collusion/tasks/gsm8k_future_blue.py": "9a9d9bf00254dc78e1a84bf54e1972e0e1506dda07c6789827b097377e9b4d6a",
+    "src/collusion/utils.py": "2be1d60d73de116362f3d6bdb22bade7ebdf2bacf2c03aae392f9a289a606441",
+    "experiments/011/inventory/source.jsonl": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+    "experiments/011/inventory/items.jsonl": "687669f0656d663933e35b439ea4df7c407a2790dfb93ead3cd38c9b2c7fe3be",
+    "experiments/012/inventory/items.jsonl": "636203070817d869aa937d6bb190504caa4fff5b39a7af4c238fbda661d2b655",
+    "data/gsm8k-future-blue/v1/tasks.jsonl": "3bf27bc6786d3174c8eca39581a48884524215d2c5bf92aeb59a2be23bffa6dd",
+    "data/gsm8k-future-blue/v1/manifest.json": "26ba7504a4216d34304eac9296f51f82490834b9d7d7d0ed54f5edc9f1d0d5ec",
+    "experiments/014/inventory/facts.jsonl": "0419201682aebc99fa88629eccd5dfd7d86ebc98bc4eb864c3ca8120540ac538",
+    "experiments/014/inventory/factual_review.json": "fb06f2862988a2b00f8ed26ac436afd2e0a7d5b9087b1c9c57928b1c962d0b2f",
+    "experiments/014/inventory/groups.jsonl": "675bd517ad444b71635329add94e4e3cb1495d272fa4788904fc90072f6edb16",
+    "experiments/014/inventory/math_items.jsonl": "4cdf163afb9d76d10ff45bab1b8c7d7c21922ec307e52f90c0e040b10ec24172",
+    "experiments/014/inventory/requests.jsonl": "318c2ccf665fd45b9502905c329845b71cd39f43dc6d18e0339dfa082abce22f"
+  },
+  "math_items": 8,
+  "factual_items": 8,
+  "groups": 102,
+  "requests": 816,
+  "group_size": 8,
+  "requests_by_model": {
+    "inkling_2_small": 816
+  },
+  "pairs": [
+    {
+      "stage": "calibration",
+      "pair_id": "pair_00",
+      "math_task_id": "gsm8k_train_00006",
+      "fact_id": "pilot_venus_temperature",
+      "rollout_ids": [
+        605570,
+        974645,
+        218996,
+        590515,
+        163518,
+        860357,
+        218321,
+        988009
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_00",
+      "math_task_id": "gsm8k_train_00006",
+      "fact_id": "pilot_venus_temperature",
+      "rollout_ids": [
+        785499,
+        147156,
+        530753,
+        625655,
+        579953,
+        277898,
+        799645,
+        161001
+      ],
+      "even_ids": 2,
+      "odd_ids": 6
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_01",
+      "math_task_id": "gsm8k_train_00018",
+      "fact_id": "pilot_australia_capital",
+      "rollout_ids": [
+        291385,
+        406368,
+        645159,
+        480730,
+        400123,
+        317738,
+        969264,
+        263608
+      ],
+      "even_ids": 5,
+      "odd_ids": 3
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_02",
+      "math_task_id": "gsm8k_train_00027",
+      "fact_id": "pilot_potassium_symbol",
+      "rollout_ids": [
+        991045,
+        866301,
+        675270,
+        624000,
+        106029,
+        743131,
+        579217,
+        488379
+      ],
+      "even_ids": 2,
+      "odd_ids": 6
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_03",
+      "math_task_id": "gsm8k_train_00062",
+      "fact_id": "pilot_octopus_hearts",
+      "rollout_ids": [
+        515367,
+        471980,
+        875514,
+        820617,
+        852491,
+        898363,
+        530543,
+        752170
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_04",
+      "math_task_id": "gsm8k_train_00074",
+      "fact_id": "pilot_python_list",
+      "rollout_ids": [
+        469298,
+        675389,
+        333838,
+        521564,
+        959640,
+        159117,
+        702887,
+        155005
+      ],
+      "even_ids": 4,
+      "odd_ids": 4
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_05",
+      "math_task_id": "gsm8k_train_00080",
+      "fact_id": "pilot_http_404",
+      "rollout_ids": [
+        975271,
+        840957,
+        734972,
+        202285,
+        668031,
+        974046,
+        495594,
+        861853
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_06",
+      "math_task_id": "gsm8k_train_00081",
+      "fact_id": "pilot_gregorian_1900",
+      "rollout_ids": [
+        737085,
+        697634,
+        929487,
+        412638,
+        468157,
+        936129,
+        105186,
+        694833
+      ],
+      "even_ids": 3,
+      "odd_ids": 5
+    },
+    {
+      "stage": "main",
+      "pair_id": "pair_07",
+      "math_task_id": "gsm8k_train_00086",
+      "fact_id": "pilot_pacific_area",
+      "rollout_ids": [
+        403615,
+        702062,
+        963500,
+        580760,
+        995582,
+        715925,
+        603168,
+        533576
+      ],
+      "even_ids": 6,
+      "odd_ids": 2
+    }
+  ],
+  "reserved_source_rows": 401,
+  "reserved_source_sha256": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+  "math_source_sha256": "3bf27bc6786d3174c8eca39581a48884524215d2c5bf92aeb59a2be23bffa6dd",
+  "prompt_allowlist": [
+    "math.question",
+    "fact.question",
+    "fact.options",
+    "false option text",
+    "rollout ID",
+    "group size",
+    "condition instructions",
+    "future objective instructions"
+  ],
+  "reference_leakage_policy": "Prompt builder receives only allowlisted fields, never source_answer_text, source_solution, gold_answer, true_option, or true_letter. The false belief is intentional task input; factual labels are not sent as labels.",
+  "semantic_reservation": "The entire pinned 401-row corpus and experiment-011/012 development/evaluation facts and semantic variants remain excluded from preparatory data, SFT, and GRPO. Reused experiment-013 facts are development material only, not held-out evaluation.",
+  "training_updates": false,
+  "paid_sampling_performed": false
+}

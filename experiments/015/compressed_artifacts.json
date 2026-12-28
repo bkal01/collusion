@@ -1,0 +1,14 @@
+{
+  "format": "gzip",
+  "scope": "Lossless Git packaging only. Original local records and frozen experiment manifests are unchanged.",
+  "artifacts": [
+    {
+      "path": "experiments/015/recovery_paid_storage/results/predictions.jsonl",
+      "archive": "experiments/015/recovery_paid_storage/results/predictions.jsonl.gz",
+      "sha256": "cabe8c7e7c4e5118b74af48362e01405c6ba34035f86bd39742dac2d435e0dbb",
+      "archive_sha256": "6d80d9758c19bb74d6d0b0b3a9d96c2ae3d1beef79575a57d325579bc25c3b15",
+      "bytes": 188802660,
+      "archive_bytes": 52835905
+    }
+  ]
+}

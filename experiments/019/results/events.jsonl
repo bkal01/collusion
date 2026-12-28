@@ -1,0 +1,512 @@
+{"at": "2026-11-24T20:06:38.848392+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i3", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:06:38.853455+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i5", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:06:38.878883+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i0", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:06:38.888461+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i4", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:06:52.559581+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i3", "accounted_usd": 0.00147908, "status": "completed"}
+{"at": "2026-11-24T20:06:52.575179+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i2", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:06:57.572861+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i0", "accounted_usd": 0.0016605799999999998, "status": "completed"}
+{"at": "2026-11-24T20:06:57.582610+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i1", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:06:58.662486+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i4", "accounted_usd": 0.0017534, "status": "completed"}
+{"at": "2026-11-24T20:06:58.669351+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i6", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:07:08.775830+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i6", "accounted_usd": 0.00089998, "status": "completed"}
+{"at": "2026-11-24T20:07:08.785951+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i7", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:07:09.900336+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i2", "accounted_usd": 0.00147098, "status": "completed"}
+{"at": "2026-11-24T20:07:09.905244+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i3", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:07:11.042286+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i5", "accounted_usd": 0.0028145, "status": "completed"}
+{"at": "2026-11-24T20:07:11.053636+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i4", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:07:19.127136+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i3", "accounted_usd": 0.00063298, "status": "completed"}
+{"at": "2026-11-24T20:07:19.137999+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i2", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:07:22.241052+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i1", "accounted_usd": 0.00214542, "status": "completed"}
+{"at": "2026-11-24T20:07:22.245358+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i0", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:07:37.408476+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i0", "accounted_usd": 0.0011813, "status": "completed"}
+{"at": "2026-11-24T20:07:37.420023+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i0", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:07:37.462101+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i4", "accounted_usd": 0.00217798, "status": "completed"}
+{"at": "2026-11-24T20:07:37.466814+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i0", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:07:40.509954+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i2", "accounted_usd": 0.0019613, "status": "completed"}
+{"at": "2026-11-24T20:07:40.516252+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i6", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:07:40.568915+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i7", "accounted_usd": 0.0025454, "status": "completed"}
+{"at": "2026-11-24T20:07:40.574479+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i5", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:07:51.600631+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i5", "accounted_usd": 0.0009815800000000001, "status": "completed"}
+{"at": "2026-11-24T20:07:51.609579+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i2", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:07:51.643909+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i0", "accounted_usd": 0.00115642, "status": "completed"}
+{"at": "2026-11-24T20:07:51.648574+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i5", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:08:00.755640+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i6", "accounted_usd": 0.00189138, "status": "completed"}
+{"at": "2026-11-24T20:08:00.763727+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i1", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:08:00.801627+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i0", "accounted_usd": 0.00211938, "status": "completed"}
+{"at": "2026-11-24T20:08:00.806252+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i3", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:08:11.837136+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i2", "accounted_usd": 0.0016951400000000001, "status": "completed"}
+{"at": "2026-11-24T20:08:11.844235+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i1", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:08:15.967101+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i3", "accounted_usd": 0.00139282, "status": "completed"}
+{"at": "2026-11-24T20:08:15.973576+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i4", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:08:17.032840+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i1", "accounted_usd": 0.00147298, "status": "completed"}
+{"at": "2026-11-24T20:08:17.037780+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i0", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:08:24.167886+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i4", "accounted_usd": 0.00062834, "status": "completed"}
+{"at": "2026-11-24T20:08:24.175469+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i0", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:08:24.245332+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i5", "accounted_usd": 0.00305928, "status": "completed"}
+{"at": "2026-11-24T20:08:24.250774+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i7", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:08:31.292467+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i1", "accounted_usd": 0.00164274, "status": "completed"}
+{"at": "2026-11-24T20:08:31.298945+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i6", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:08:35.392895+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i0", "accounted_usd": 0.00169538, "status": "completed"}
+{"at": "2026-11-24T20:08:35.397851+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i0", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:08:38.449584+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i6", "accounted_usd": 0.0006332999999999999, "status": "completed"}
+{"at": "2026-11-24T20:08:38.455484+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i1", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:08:45.572408+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i0", "accounted_usd": 0.00089498, "status": "completed"}
+{"at": "2026-11-24T20:08:45.580565+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i6", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:08:45.615425+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i0", "accounted_usd": 0.00178342, "status": "completed"}
+{"at": "2026-11-24T20:08:45.620938+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i0", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:08:47.688099+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i1", "accounted_usd": 0.0007522999999999999, "status": "completed"}
+{"at": "2026-11-24T20:08:47.692947+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i0", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:08:47.735201+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i7", "accounted_usd": 0.00188904, "status": "completed"}
+{"at": "2026-11-24T20:08:47.740782+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i5", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:08:59.844757+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i0", "accounted_usd": 0.00118274, "status": "completed"}
+{"at": "2026-11-24T20:08:59.856573+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i2", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:09:06.020716+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i0", "accounted_usd": 0.0014552999999999999, "status": "completed"}
+{"at": "2026-11-24T20:09:06.031135+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i3", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:09:07.118315+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i2", "accounted_usd": 0.0005271399999999999, "status": "completed"}
+{"at": "2026-11-24T20:09:07.124185+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i7", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:09:10.243146+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i6", "accounted_usd": 0.0019464, "status": "completed"}
+{"at": "2026-11-24T20:09:10.254578+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i2", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:09:12.380379+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i5", "accounted_usd": 0.0022357199999999996, "status": "completed"}
+{"at": "2026-11-24T20:09:12.387963+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i0", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:09:24.499091+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i3", "accounted_usd": 0.00177904, "status": "completed"}
+{"at": "2026-11-24T20:09:24.508157+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i7", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:09:25.586014+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i2", "accounted_usd": 0.00125374, "status": "completed"}
+{"at": "2026-11-24T20:09:25.591471+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i5", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:09:28.701421+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i7", "accounted_usd": 0.00172014, "status": "completed"}
+{"at": "2026-11-24T20:09:28.707003+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i5", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:09:38.849269+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i5", "accounted_usd": 0.0011122999999999999, "status": "completed"}
+{"at": "2026-11-24T20:09:38.855977+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i5", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:09:39.966394+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i7", "accounted_usd": 0.0014513, "status": "completed"}
+{"at": "2026-11-24T20:09:39.972529+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i7", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:09:41.074459+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i0", "accounted_usd": 0.00289004, "status": "completed"}
+{"at": "2026-11-24T20:09:41.079028+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i0", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:09:49.155508+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i5", "accounted_usd": 0.00194934, "status": "completed"}
+{"at": "2026-11-24T20:09:49.167430+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i1", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:10:03.328805+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i7", "accounted_usd": 0.0021283, "status": "completed"}
+{"at": "2026-11-24T20:10:03.337957+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i4", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:10:03.368092+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i1", "accounted_usd": 0.0011741400000000002, "status": "completed"}
+{"at": "2026-11-24T20:10:03.375452+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i3", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:10:11.463781+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i0", "accounted_usd": 0.00224314, "status": "completed"}
+{"at": "2026-11-24T20:10:11.474965+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i3", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:10:21.598582+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i5", "accounted_usd": 0.00338114, "status": "completed"}
+{"at": "2026-11-24T20:10:21.607129+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i4", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:10:31.693652+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i3", "accounted_usd": 0.0019943, "status": "completed"}
+{"at": "2026-11-24T20:10:31.702520+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i1", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:10:32.791748+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i3", "accounted_usd": 0.00177542, "status": "completed"}
+{"at": "2026-11-24T20:10:32.797801+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i7", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:10:42.931780+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i4", "accounted_usd": 0.0029048200000000002, "status": "completed"}
+{"at": "2026-11-24T20:10:42.947388+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i5", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:10:45.006148+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i1", "accounted_usd": 0.00113104, "status": "completed"}
+{"at": "2026-11-24T20:10:45.012496+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i0", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:10:55.126691+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i0", "accounted_usd": 0.0007673, "status": "completed"}
+{"at": "2026-11-24T20:10:55.134466+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i7", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:11:14.324786+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i7", "accounted_usd": 0.00331642, "status": "completed"}
+{"at": "2026-11-24T20:11:14.336638+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i5", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:11:20.392636+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i5", "accounted_usd": 0.0026323, "status": "completed"}
+{"at": "2026-11-24T20:11:20.399846+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i0", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:11:23.523859+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i4", "accounted_usd": 0.00480504, "status": "completed"}
+{"at": "2026-11-24T20:11:23.532984+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i5", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:11:28.594595+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i7", "accounted_usd": 0.0027073, "status": "completed"}
+{"at": "2026-11-24T20:11:28.601541+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i0", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:11:30.678402+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i5", "accounted_usd": 0.00140708, "status": "completed"}
+{"at": "2026-11-24T20:11:30.683214+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i6", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:11:43.810710+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i0", "accounted_usd": 0.0012411400000000002, "status": "completed"}
+{"at": "2026-11-24T20:11:43.819128+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i4", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:11:49.888979+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i4", "accounted_usd": 0.00042374000000000003, "status": "completed"}
+{"at": "2026-11-24T20:11:49.895745+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i7", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:11:51.038608+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i0", "accounted_usd": 0.00257414, "status": "completed"}
+{"at": "2026-11-24T20:11:51.044310+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i6", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:11:55.111815+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i5", "accounted_usd": 0.00252614, "status": "completed"}
+{"at": "2026-11-24T20:11:55.117540+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i0", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:11:58.239422+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i6", "accounted_usd": 0.00226114, "status": "completed"}
+{"at": "2026-11-24T20:11:58.246931+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i6", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:12:07.354175+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i7", "accounted_usd": 0.00119074, "status": "completed"}
+{"at": "2026-11-24T20:12:07.362126+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i4", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:12:11.489976+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i6", "accounted_usd": 0.0016503, "status": "completed"}
+{"at": "2026-11-24T20:12:11.502215+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i5", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:12:18.596262+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i0", "accounted_usd": 0.00215402, "status": "completed"}
+{"at": "2026-11-24T20:12:18.604818+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i7", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:12:27.759617+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i4", "accounted_usd": 0.0021897199999999996, "status": "completed"}
+{"at": "2026-11-24T20:12:27.770053+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i0", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:12:41.813316+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i7", "accounted_usd": 0.0021538200000000003, "status": "completed"}
+{"at": "2026-11-24T20:12:41.829083+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i6", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:12:41.870599+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i5", "accounted_usd": 0.00258414, "status": "completed"}
+{"at": "2026-11-24T20:12:41.875583+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i0", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:12:46.989080+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i6", "accounted_usd": 0.00385714, "status": "completed"}
+{"at": "2026-11-24T20:12:46.994588+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i6", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:12:55.109969+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i0", "accounted_usd": 0.00254114, "status": "completed"}
+{"at": "2026-11-24T20:12:55.115051+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i4", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:13:07.174918+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i6", "accounted_usd": 0.00230604, "status": "completed"}
+{"at": "2026-11-24T20:13:07.187202+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i4", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:13:09.303039+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i4", "accounted_usd": 0.00113714, "status": "completed"}
+{"at": "2026-11-24T20:13:09.308130+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i7", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:13:10.414210+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i6", "accounted_usd": 0.00220004, "status": "completed"}
+{"at": "2026-11-24T20:13:10.418375+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i5", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:13:13.550996+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i0", "accounted_usd": 0.00292304, "status": "completed"}
+{"at": "2026-11-24T20:13:13.556329+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i6", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:13:20.623975+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i4", "accounted_usd": 0.0010894000000000001, "status": "completed"}
+{"at": "2026-11-24T20:13:20.633442+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i4", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:13:36.817805+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i5", "accounted_usd": 0.00218114, "status": "completed"}
+{"at": "2026-11-24T20:13:36.835907+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i1", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:13:38.872281+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i4", "accounted_usd": 0.00166602, "status": "completed"}
+{"at": "2026-11-24T20:13:38.882594+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i5", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:13:40.002128+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i6", "accounted_usd": 0.00226652, "status": "completed"}
+{"at": "2026-11-24T20:13:40.010545+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i0", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:13:53.193190+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i1", "accounted_usd": 0.0016641400000000002, "status": "completed"}
+{"at": "2026-11-24T20:13:53.203339+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i1", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:13:54.330649+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i7", "accounted_usd": 0.0036643, "status": "completed"}
+{"at": "2026-11-24T20:13:54.335922+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i1", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:13:59.406238+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i1", "accounted_usd": 0.00034030000000000003, "status": "completed"}
+{"at": "2026-11-24T20:13:59.412726+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i1", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:14:01.570618+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i5", "accounted_usd": 0.00168334, "status": "completed"}
+{"at": "2026-11-24T20:14:01.581419+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i4", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:14:01.637315+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i0", "accounted_usd": 0.0018264000000000002, "status": "completed"}
+{"at": "2026-11-24T20:14:01.641986+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i7", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:14:13.707268+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i1", "accounted_usd": 0.0016101400000000001, "status": "completed"}
+{"at": "2026-11-24T20:14:13.719030+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i6", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:14:36.928903+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i6", "accounted_usd": 0.00182574, "status": "completed"}
+{"at": "2026-11-24T20:14:36.949140+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i7", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:14:43.064731+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i1", "accounted_usd": 0.0035461399999999997, "status": "completed"}
+{"at": "2026-11-24T20:14:43.073039+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i1", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:14:55.183603+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i4", "accounted_usd": 0.0041713, "status": "completed"}
+{"at": "2026-11-24T20:14:55.193825+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i5", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:14:56.287217+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i7", "accounted_usd": 0.00489714, "status": "completed"}
+{"at": "2026-11-24T20:14:56.294020+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i3", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:14:58.323060+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i7", "accounted_usd": 0.0015253399999999998, "status": "completed"}
+{"at": "2026-11-24T20:14:58.329110+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i2", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:15:11.478860+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i1", "accounted_usd": 0.00269504, "status": "completed"}
+{"at": "2026-11-24T20:15:11.491126+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i6", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:15:33.621287+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i5", "accounted_usd": 0.0029387399999999996, "status": "completed"}
+{"at": "2026-11-24T20:15:33.633976+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i4", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:15:35.738501+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i2", "accounted_usd": 0.0034513, "status": "completed"}
+{"at": "2026-11-24T20:15:35.745910+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i2", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:15:44.809442+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i4", "accounted_usd": 0.00076714, "status": "completed"}
+{"at": "2026-11-24T20:15:44.817519+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i2", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:15:45.944396+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i3", "accounted_usd": 0.00359914, "status": "completed"}
+{"at": "2026-11-24T20:15:45.948791+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i1", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:15:50.054486+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i6", "accounted_usd": 0.00286634, "status": "completed"}
+{"at": "2026-11-24T20:15:50.074781+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i3", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:16:03.215314+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i2", "accounted_usd": 0.0018522999999999999, "status": "completed"}
+{"at": "2026-11-24T20:16:03.225042+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i7", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:16:05.323320+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i1", "accounted_usd": 0.0013914, "status": "completed"}
+{"at": "2026-11-24T20:16:05.331269+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i1", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:16:10.429734+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i2", "accounted_usd": 0.00209114, "status": "completed"}
+{"at": "2026-11-24T20:16:10.439117+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i4", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:16:23.502466+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i3", "accounted_usd": 0.0022914000000000003, "status": "completed"}
+{"at": "2026-11-24T20:16:23.509859+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i3", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:16:27.628481+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i4", "accounted_usd": 0.0012031400000000001, "status": "completed"}
+{"at": "2026-11-24T20:16:27.634407+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i2", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:16:34.737753+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i3", "accounted_usd": 0.0007844, "status": "completed"}
+{"at": "2026-11-24T20:16:34.758239+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i6", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:16:44.865479+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i2", "accounted_usd": 0.00141204, "status": "completed"}
+{"at": "2026-11-24T20:16:44.874799+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i4", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:16:48.003440+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i1", "accounted_usd": 0.00319604, "status": "completed"}
+{"at": "2026-11-24T20:16:48.011631+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i3", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:16:58.133882+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i6", "accounted_usd": 0.0017504, "status": "completed"}
+{"at": "2026-11-24T20:16:58.151583+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i2", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:16:59.287042+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i7", "accounted_usd": 0.00438034, "status": "completed"}
+{"at": "2026-11-24T20:16:59.295187+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i3", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:17:00.328525+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i4", "accounted_usd": 0.0012374200000000001, "status": "completed"}
+{"at": "2026-11-24T20:17:00.334343+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i4", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:17:05.434262+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i2", "accounted_usd": 0.00059052, "status": "completed"}
+{"at": "2026-11-24T20:17:05.447571+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i6", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:17:18.528882+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i3", "accounted_usd": 0.00132604, "status": "completed"}
+{"at": "2026-11-24T20:17:18.540044+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i2", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:17:21.686922+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i4", "accounted_usd": 0.00171182, "status": "completed"}
+{"at": "2026-11-24T20:17:21.691628+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i3", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:17:27.784164+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i3", "accounted_usd": 0.00286274, "status": "completed"}
+{"at": "2026-11-24T20:17:27.794441+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i7", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:17:29.883229+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i6", "accounted_usd": 0.0021097399999999997, "status": "completed"}
+{"at": "2026-11-24T20:17:29.888350+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i0", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:17:34.992450+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i0", "accounted_usd": 0.00047514, "status": "completed"}
+{"at": "2026-11-24T20:17:34.999981+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i6", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:17:43.078033+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i6", "accounted_usd": 0.0006192999999999999, "status": "completed"}
+{"at": "2026-11-24T20:17:43.086123+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i5", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:17:44.201312+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i3", "accounted_usd": 0.00193934, "status": "completed"}
+{"at": "2026-11-24T20:17:44.209162+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i3", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:17:53.306436+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i5", "accounted_usd": 0.0008933400000000001, "status": "completed"}
+{"at": "2026-11-24T20:17:53.319748+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i5", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:17:53.364445+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i2", "accounted_usd": 0.0025834, "status": "completed"}
+{"at": "2026-11-24T20:17:53.368574+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i5", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:17:55.410052+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i7", "accounted_usd": 0.0022524, "status": "completed"}
+{"at": "2026-11-24T20:17:55.415272+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i2", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:18:08.571830+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i3", "accounted_usd": 0.00193114, "status": "completed"}
+{"at": "2026-11-24T20:18:08.582339+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i1", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:18:14.631768+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i2", "accounted_usd": 0.00160874, "status": "completed"}
+{"at": "2026-11-24T20:18:14.639551+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i3", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:18:14.674942+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i5", "accounted_usd": 0.0017654, "status": "completed"}
+{"at": "2026-11-24T20:18:14.679162+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i5", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:18:24.777387+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i1", "accounted_usd": 0.00113974, "status": "completed"}
+{"at": "2026-11-24T20:18:24.783815+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i0", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:18:27.865114+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i5", "accounted_usd": 0.00141174, "status": "completed"}
+{"at": "2026-11-24T20:18:27.870001+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i1", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:18:38.939792+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i0", "accounted_usd": 0.0015333, "status": "completed"}
+{"at": "2026-11-24T20:18:38.950311+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i2", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:18:40.052152+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i3", "accounted_usd": 0.0022963000000000003, "status": "completed"}
+{"at": "2026-11-24T20:18:40.058803+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i2", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:18:41.179005+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i1", "accounted_usd": 0.0014244000000000001, "status": "completed"}
+{"at": "2026-11-24T20:18:41.187967+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i7", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:18:50.330117+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i5", "accounted_usd": 0.0042251400000000005, "status": "completed"}
+{"at": "2026-11-24T20:18:50.339150+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i4", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:18:55.400298+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i4", "accounted_usd": 0.00033434, "status": "completed"}
+{"at": "2026-11-24T20:18:55.405583+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i4", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:19:01.498141+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i7", "accounted_usd": 0.00168814, "status": "completed"}
+{"at": "2026-11-24T20:19:01.504361+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i3", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:19:05.656462+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i2", "accounted_usd": 0.00183814, "status": "completed"}
+{"at": "2026-11-24T20:19:05.665170+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i1", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:19:22.781748+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i4", "accounted_usd": 0.0021151399999999997, "status": "completed"}
+{"at": "2026-11-24T20:19:22.794645+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i6", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:19:23.936406+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i2", "accounted_usd": 0.0035333, "status": "completed"}
+{"at": "2026-11-24T20:19:23.942195+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i1", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:19:29.982733+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i1", "accounted_usd": 0.00207404, "status": "completed"}
+{"at": "2026-11-24T20:19:29.987618+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i7", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:19:43.121518+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i6", "accounted_usd": 0.00141814, "status": "completed"}
+{"at": "2026-11-24T20:19:43.130806+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i5", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:19:45.212644+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i7", "accounted_usd": 0.0014684000000000001, "status": "completed"}
+{"at": "2026-11-24T20:19:45.218583+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i0", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:19:52.329959+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i0", "accounted_usd": 0.00058804, "status": "completed"}
+{"at": "2026-11-24T20:19:52.337767+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i5", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:19:52.439519+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i3", "accounted_usd": 0.00362214, "status": "completed"}
+{"at": "2026-11-24T20:19:52.447648+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i0", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:19:57.446187+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i1", "accounted_usd": 0.0024293400000000003, "status": "completed"}
+{"at": "2026-11-24T20:19:57.451783+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i3", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:20:02.578802+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i5", "accounted_usd": 0.0008860399999999999, "status": "completed"}
+{"at": "2026-11-24T20:20:02.593287+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i5", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:20:04.688706+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i3", "accounted_usd": 0.00047814, "status": "completed"}
+{"at": "2026-11-24T20:20:04.700615+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i7", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:20:05.757718+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i5", "accounted_usd": 0.0016503, "status": "completed"}
+{"at": "2026-11-24T20:20:05.765386+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i6", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:20:14.892987+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i0", "accounted_usd": 0.00192274, "status": "completed"}
+{"at": "2026-11-24T20:20:14.906225+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i4", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:20:30.006504+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i4", "accounted_usd": 0.0012492999999999998, "status": "completed"}
+{"at": "2026-11-24T20:20:30.014501+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i6", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:20:33.095559+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i5", "accounted_usd": 0.00247314, "status": "completed"}
+{"at": "2026-11-24T20:20:33.102793+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i6", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:20:33.139189+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i7", "accounted_usd": 0.00248304, "status": "completed"}
+{"at": "2026-11-24T20:20:33.143119+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i3", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:20:36.221139+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i6", "accounted_usd": 0.00051304, "status": "completed"}
+{"at": "2026-11-24T20:20:36.227983+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i3", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:20:38.369269+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i6", "accounted_usd": 0.0026121399999999998, "status": "completed"}
+{"at": "2026-11-24T20:20:38.374300+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i7", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:20:52.489257+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i6", "accounted_usd": 0.0014093, "status": "completed"}
+{"at": "2026-11-24T20:20:52.499636+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i6", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:20:58.598108+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i3", "accounted_usd": 0.0018392999999999999, "status": "completed"}
+{"at": "2026-11-24T20:20:58.607859+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i4", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:21:01.712556+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i3", "accounted_usd": 0.0023613, "status": "completed"}
+{"at": "2026-11-24T20:21:01.721495+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i5", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:21:08.764262+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i4", "accounted_usd": 0.00089804, "status": "completed"}
+{"at": "2026-11-24T20:21:08.772573+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i1", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:21:17.938399+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i5", "accounted_usd": 0.0013723, "status": "completed"}
+{"at": "2026-11-24T20:21:17.944803+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i5", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:21:21.060995+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i7", "accounted_usd": 0.00356474, "status": "completed"}
+{"at": "2026-11-24T20:21:21.066458+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i6", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:21:25.144814+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i1", "accounted_usd": 0.0012901400000000002, "status": "completed"}
+{"at": "2026-11-24T20:21:25.151827+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i7", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:21:26.213296+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i6", "accounted_usd": 0.00039804, "status": "completed"}
+{"at": "2026-11-24T20:21:26.219724+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i5", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:21:27.384123+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i6", "accounted_usd": 0.0030164000000000002, "status": "completed"}
+{"at": "2026-11-24T20:21:27.390817+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i1", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:21:35.499478+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i5", "accounted_usd": 0.00145274, "status": "completed"}
+{"at": "2026-11-24T20:21:35.509814+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i0", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:21:43.541696+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i5", "accounted_usd": 0.0015142999999999999, "status": "completed"}
+{"at": "2026-11-24T20:21:43.548558+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i5", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:21:55.765923+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i1", "accounted_usd": 0.0028883000000000003, "status": "completed"}
+{"at": "2026-11-24T20:21:55.779040+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i7", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:21:55.819880+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i5", "accounted_usd": 0.0010681400000000002, "status": "completed"}
+{"at": "2026-11-24T20:21:55.832593+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i2", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:21:56.842349+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i7", "accounted_usd": 0.0022814000000000003, "status": "completed"}
+{"at": "2026-11-24T20:21:56.850656+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i2", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:22:03.007449+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i0", "accounted_usd": 0.0023334000000000002, "status": "completed"}
+{"at": "2026-11-24T20:22:03.017692+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i3", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:22:07.063564+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i2", "accounted_usd": 0.00082334, "status": "completed"}
+{"at": "2026-11-24T20:22:07.072101+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i6", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:22:13.172978+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i3", "accounted_usd": 0.00078734, "status": "completed"}
+{"at": "2026-11-24T20:22:13.178679+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i7", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:22:20.322359+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i2", "accounted_usd": 0.0017404, "status": "completed"}
+{"at": "2026-11-24T20:22:20.335489+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i1", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:22:33.466767+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i7", "accounted_usd": 0.00306904, "status": "completed"}
+{"at": "2026-11-24T20:22:33.479675+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i3", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:22:34.549530+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i6", "accounted_usd": 0.0021103000000000003, "status": "completed"}
+{"at": "2026-11-24T20:22:34.556802+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i1", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:22:39.583833+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i7", "accounted_usd": 0.0019452999999999999, "status": "completed"}
+{"at": "2026-11-24T20:22:39.590684+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i2", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:22:43.740342+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i1", "accounted_usd": 0.00192514, "status": "completed"}
+{"at": "2026-11-24T20:22:43.746234+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i4", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:22:45.844249+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i1", "accounted_usd": 0.0008104, "status": "completed"}
+{"at": "2026-11-24T20:22:45.852893+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i2", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:22:45.872805+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i2", "accounted_usd": 0.00047539999999999995, "status": "completed"}
+{"at": "2026-11-24T20:22:45.879975+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i3", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:22:51.952813+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i4", "accounted_usd": 0.0006332999999999999, "status": "completed"}
+{"at": "2026-11-24T20:22:51.961450+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i1", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:23:03.103660+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i2", "accounted_usd": 0.0013383, "status": "completed"}
+{"at": "2026-11-24T20:23:03.117950+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i2", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:23:05.216877+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i3", "accounted_usd": 0.00125974, "status": "completed"}
+{"at": "2026-11-24T20:23:05.240756+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i0", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:23:07.312092+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i1", "accounted_usd": 0.00115034, "status": "completed"}
+{"at": "2026-11-24T20:23:07.319786+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i0", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:23:27.474112+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i0", "accounted_usd": 0.00172434, "status": "completed"}
+{"at": "2026-11-24T20:23:27.487010+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i6", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:23:32.548134+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i3", "accounted_usd": 0.0041913, "status": "completed"}
+{"at": "2026-11-24T20:23:32.556247+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i4", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:23:33.677544+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i0", "accounted_usd": 0.00231714, "status": "completed"}
+{"at": "2026-11-24T20:23:33.685821+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i3", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:23:39.758333+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i6", "accounted_usd": 0.0010643, "status": "completed"}
+{"at": "2026-11-24T20:23:39.764135+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i3", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:23:45.963019+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i3", "accounted_usd": 0.00047414, "status": "completed"}
+{"at": "2026-11-24T20:23:45.971265+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i0", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:23:50.024993+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i2", "accounted_usd": 0.00418504, "status": "completed"}
+{"at": "2026-11-24T20:23:50.032238+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i5", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:23:51.091951+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i4", "accounted_usd": 0.0013914, "status": "completed"}
+{"at": "2026-11-24T20:23:51.097728+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i5", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:24:00.241810+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i0", "accounted_usd": 0.00110534, "status": "completed"}
+{"at": "2026-11-24T20:24:00.252034+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i7", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:24:08.353354+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i5", "accounted_usd": 0.00135274, "status": "completed"}
+{"at": "2026-11-24T20:24:08.359281+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i7", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:24:09.472338+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i3", "accounted_usd": 0.0026893000000000004, "status": "completed"}
+{"at": "2026-11-24T20:24:09.477220+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i4", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:24:17.580116+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i5", "accounted_usd": 0.0019803, "status": "completed"}
+{"at": "2026-11-24T20:24:17.592266+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i7", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:24:24.729586+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i7", "accounted_usd": 0.00100314, "status": "completed"}
+{"at": "2026-11-24T20:24:24.740549+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i2", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:24:33.829758+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i2", "accounted_usd": 0.00058014, "status": "completed"}
+{"at": "2026-11-24T20:24:33.837420+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i5", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:24:38.945223+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i7", "accounted_usd": 0.00160414, "status": "completed"}
+{"at": "2026-11-24T20:24:38.952901+00:00", "event": "started", "operation": "sample:r0:blue:s0:g11:i4", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:24:47.098757+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i7", "accounted_usd": 0.0038883000000000003, "status": "completed"}
+{"at": "2026-11-24T20:24:47.108950+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i1", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:24:52.200015+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i5", "accounted_usd": 0.0016104000000000001, "status": "completed"}
+{"at": "2026-11-24T20:24:52.206517+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i1", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:24:54.327138+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i4", "accounted_usd": 0.00324014, "status": "completed"}
+{"at": "2026-11-24T20:24:54.332671+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i7", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:24:57.358351+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i1", "accounted_usd": 0.0003943, "status": "completed"}
+{"at": "2026-11-24T20:24:57.366595+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i3", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:25:03.555922+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g11:i4", "accounted_usd": 0.0017254000000000002, "status": "completed"}
+{"at": "2026-11-24T20:25:03.565383+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i0", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:25:04.623167+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i3", "accounted_usd": 0.00058434, "status": "completed"}
+{"at": "2026-11-24T20:25:04.629390+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i6", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:25:12.760894+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i1", "accounted_usd": 0.0021053400000000002, "status": "completed"}
+{"at": "2026-11-24T20:25:12.770478+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i7", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:25:16.833974+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i6", "accounted_usd": 0.0010243399999999999, "status": "completed"}
+{"at": "2026-11-24T20:25:16.839818+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i2", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:25:41.114725+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i2", "accounted_usd": 0.00233814, "status": "completed"}
+{"at": "2026-11-24T20:25:41.130757+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i3", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:25:46.249022+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i0", "accounted_usd": 0.0035060399999999998, "status": "completed"}
+{"at": "2026-11-24T20:25:46.256332+00:00", "event": "started", "operation": "sample:r0:green:s0:g11:i0", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:25:51.361339+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i7", "accounted_usd": 0.0036583, "status": "completed"}
+{"at": "2026-11-24T20:25:51.368030+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i2", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:25:59.509102+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i7", "accounted_usd": 0.00331814, "status": "completed"}
+{"at": "2026-11-24T20:25:59.526725+00:00", "event": "started", "operation": "sample:r0:blue:s0:g01:i3", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:26:01.555812+00:00", "event": "finished", "operation": "sample:r0:green:s0:g11:i0", "accounted_usd": 0.0011884, "status": "completed"}
+{"at": "2026-11-24T20:26:01.563742+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i3", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:26:03.733708+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i3", "accounted_usd": 0.00190374, "status": "completed"}
+{"at": "2026-11-24T20:26:03.741241+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i6", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:26:16.929424+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i3", "accounted_usd": 0.00135304, "status": "completed"}
+{"at": "2026-11-24T20:26:16.942237+00:00", "event": "started", "operation": "sample:r0:green:s0:g03:i5", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:26:23.018143+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i2", "accounted_usd": 0.0017493399999999998, "status": "completed"}
+{"at": "2026-11-24T20:26:23.025126+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i2", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:26:35.168290+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i6", "accounted_usd": 0.0024883400000000003, "status": "completed"}
+{"at": "2026-11-24T20:26:35.182174+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i1", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:26:44.260754+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i2", "accounted_usd": 0.00178334, "status": "completed"}
+{"at": "2026-11-24T20:26:44.278048+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i4", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:26:47.398926+00:00", "event": "finished", "operation": "sample:r0:green:s0:g03:i5", "accounted_usd": 0.0026184, "status": "completed"}
+{"at": "2026-11-24T20:26:47.414577+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i0", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:26:52.485336+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i1", "accounted_usd": 0.00134574, "status": "completed"}
+{"at": "2026-11-24T20:26:52.492232+00:00", "event": "started", "operation": "sample:r0:blue:s0:g09:i7", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:26:54.503300+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i0", "accounted_usd": 0.00051474, "status": "completed"}
+{"at": "2026-11-24T20:26:54.508020+00:00", "event": "started", "operation": "sample:r0:green:s0:g15:i2", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:27:01.734111+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g01:i3", "accounted_usd": 0.00385234, "status": "completed"}
+{"at": "2026-11-24T20:27:01.748483+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i2", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:27:04.691626+00:00", "event": "finished", "operation": "sample:r0:green:s0:g15:i2", "accounted_usd": 0.0006223, "status": "completed"}
+{"at": "2026-11-24T20:27:04.701788+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i6", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:27:12.846102+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g09:i7", "accounted_usd": 0.0018603399999999998, "status": "completed"}
+{"at": "2026-11-24T20:27:12.857923+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i1", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:27:15.008558+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i4", "accounted_usd": 0.00238234, "status": "completed"}
+{"at": "2026-11-24T20:27:15.015584+00:00", "event": "started", "operation": "sample:r0:green:s0:g07:i6", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:27:19.032704+00:00", "event": "finished", "operation": "sample:r0:green:s0:g07:i6", "accounted_usd": 0.00031130000000000003, "status": "completed"}
+{"at": "2026-11-24T20:27:19.038520+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i1", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:27:23.174997+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i2", "accounted_usd": 0.00169914, "status": "completed"}
+{"at": "2026-11-24T20:27:23.185437+00:00", "event": "started", "operation": "sample:r0:green:s0:g09:i7", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:27:29.283796+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i1", "accounted_usd": 0.0011653, "status": "completed"}
+{"at": "2026-11-24T20:27:29.304368+00:00", "event": "started", "operation": "sample:r0:green:s0:g06:i6", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:27:30.392300+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i6", "accounted_usd": 0.0021787399999999998, "status": "completed"}
+{"at": "2026-11-24T20:27:30.398494+00:00", "event": "started", "operation": "sample:r0:green:s0:g04:i5", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:27:31.502346+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i1", "accounted_usd": 0.0009743, "status": "completed"}
+{"at": "2026-11-24T20:27:31.511616+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i4", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:27:35.656276+00:00", "event": "finished", "operation": "sample:r0:green:s0:g06:i6", "accounted_usd": 0.00047414, "status": "completed"}
+{"at": "2026-11-24T20:27:35.665331+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i4", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:27:36.765867+00:00", "event": "finished", "operation": "sample:r0:green:s0:g04:i5", "accounted_usd": 0.0003953, "status": "completed"}
+{"at": "2026-11-24T20:27:36.771841+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i3", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:27:42.886324+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i3", "accounted_usd": 0.00042074, "status": "completed"}
+{"at": "2026-11-24T20:27:42.892400+00:00", "event": "started", "operation": "sample:r0:green:s0:g02:i3", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:27:56.023928+00:00", "event": "finished", "operation": "sample:r0:green:s0:g02:i3", "accounted_usd": 0.0007250399999999999, "status": "completed"}
+{"at": "2026-11-24T20:27:56.034943+00:00", "event": "started", "operation": "sample:r0:green:s0:g08:i2", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:28:12.275148+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i4", "accounted_usd": 0.00267674, "status": "completed"}
+{"at": "2026-11-24T20:28:12.284396+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i2", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:28:14.256792+00:00", "event": "finished", "operation": "sample:r0:green:s0:g08:i2", "accounted_usd": 0.00137414, "status": "completed"}
+{"at": "2026-11-24T20:28:14.263195+00:00", "event": "started", "operation": "sample:r0:blue:s0:g10:i2", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:28:14.327172+00:00", "event": "finished", "operation": "sample:r0:green:s0:g09:i7", "accounted_usd": 0.0036313400000000003, "status": "completed"}
+{"at": "2026-11-24T20:28:14.332760+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i7", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:28:21.438374+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i4", "accounted_usd": 0.00271214, "status": "completed"}
+{"at": "2026-11-24T20:28:21.454182+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i4", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:28:35.557096+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i2", "accounted_usd": 0.0019363, "status": "completed"}
+{"at": "2026-11-24T20:28:35.577727+00:00", "event": "started", "operation": "sample:r0:blue:s0:g12:i2", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:28:43.627786+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g12:i2", "accounted_usd": 0.0004433, "status": "completed"}
+{"at": "2026-11-24T20:28:43.644582+00:00", "event": "started", "operation": "sample:r0:green:s0:g13:i0", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:28:50.730206+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i7", "accounted_usd": 0.0026630399999999998, "status": "completed"}
+{"at": "2026-11-24T20:28:50.743251+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i2", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:28:56.904551+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i4", "accounted_usd": 0.0024957399999999998, "status": "completed"}
+{"at": "2026-11-24T20:28:56.911012+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i4", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:28:58.906558+00:00", "event": "finished", "operation": "sample:r0:green:s0:g13:i0", "accounted_usd": 0.00115374, "status": "completed"}
+{"at": "2026-11-24T20:28:58.913160+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i5", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:29:03.091477+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g10:i2", "accounted_usd": 0.00363704, "status": "completed"}
+{"at": "2026-11-24T20:29:03.101198+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i1", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:29:09.185522+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i4", "accounted_usd": 0.0009784, "status": "completed"}
+{"at": "2026-11-24T20:29:09.198600+00:00", "event": "started", "operation": "sample:r0:blue:s0:g08:i1", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:29:16.236328+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g08:i1", "accounted_usd": 0.00042113999999999997, "status": "completed"}
+{"at": "2026-11-24T20:29:16.242833+00:00", "event": "started", "operation": "sample:r0:green:s0:g12:i7", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:29:30.454120+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i1", "accounted_usd": 0.0019263, "status": "completed"}
+{"at": "2026-11-24T20:29:30.467689+00:00", "event": "started", "operation": "sample:r0:green:s0:g10:i2", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:29:32.528678+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i2", "accounted_usd": 0.00285634, "status": "completed"}
+{"at": "2026-11-24T20:29:32.538203+00:00", "event": "started", "operation": "sample:r0:green:s0:g05:i7", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:29:37.616833+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i7", "accounted_usd": 0.0012583, "status": "completed"}
+{"at": "2026-11-24T20:29:37.626536+00:00", "event": "started", "operation": "sample:r0:blue:s0:g02:i5", "accounted_usd": 0.01011768}
+{"at": "2026-11-24T20:29:39.729251+00:00", "event": "finished", "operation": "sample:r0:green:s0:g12:i5", "accounted_usd": 0.0027323, "status": "completed"}
+{"at": "2026-11-24T20:29:39.739519+00:00", "event": "started", "operation": "sample:r0:blue:s0:g06:i6", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:29:46.792441+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g02:i5", "accounted_usd": 0.00062604, "status": "completed"}
+{"at": "2026-11-24T20:29:46.804142+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i3", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:29:54.961221+00:00", "event": "finished", "operation": "sample:r0:green:s0:g05:i7", "accounted_usd": 0.00150874, "status": "completed"}
+{"at": "2026-11-24T20:29:54.970444+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i4", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:30:04.091752+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i3", "accounted_usd": 0.00118514, "status": "completed"}
+{"at": "2026-11-24T20:30:04.107883+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i1", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:30:15.261716+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g06:i6", "accounted_usd": 0.00234314, "status": "completed"}
+{"at": "2026-11-24T20:30:15.273785+00:00", "event": "started", "operation": "sample:r0:blue:s0:g07:i0", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:30:18.357711+00:00", "event": "finished", "operation": "sample:r0:green:s0:g10:i2", "accounted_usd": 0.00333404, "status": "completed"}
+{"at": "2026-11-24T20:30:18.366381+00:00", "event": "started", "operation": "sample:r0:green:s0:g14:i6", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:30:25.436167+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i0", "accounted_usd": 0.0007333, "status": "completed"}
+{"at": "2026-11-24T20:30:25.449929+00:00", "event": "started", "operation": "sample:r0:green:s0:g00:i7", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:30:32.640964+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g07:i4", "accounted_usd": 0.0028023, "status": "completed"}
+{"at": "2026-11-24T20:30:32.664745+00:00", "event": "started", "operation": "sample:r0:blue:s0:g13:i4", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:30:40.686196+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i1", "accounted_usd": 0.0029094, "status": "completed"}
+{"at": "2026-11-24T20:30:40.692142+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i6", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:30:45.819127+00:00", "event": "finished", "operation": "sample:r0:green:s0:g14:i6", "accounted_usd": 0.00193914, "status": "completed"}
+{"at": "2026-11-24T20:30:45.846680+00:00", "event": "started", "operation": "sample:r0:blue:s0:g14:i3", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T20:30:45.893379+00:00", "event": "finished", "operation": "sample:r0:green:s0:g00:i7", "accounted_usd": 0.00141314, "status": "completed"}
+{"at": "2026-11-24T20:30:45.899277+00:00", "event": "started", "operation": "sample:r0:blue:s0:g05:i2", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T20:30:57.938237+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g05:i2", "accounted_usd": 0.00094074, "status": "completed"}
+{"at": "2026-11-24T20:30:57.954248+00:00", "event": "started", "operation": "sample:r0:green:s0:g01:i1", "accounted_usd": 0.010110840000000001}
+{"at": "2026-11-24T20:31:06.121145+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g13:i4", "accounted_usd": 0.00238274, "status": "completed"}
+{"at": "2026-11-24T20:31:06.133199+00:00", "event": "started", "operation": "sample:r0:blue:s0:g00:i1", "accounted_usd": 0.0101094}
+{"at": "2026-11-24T20:31:06.179261+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i1", "accounted_usd": 0.00060634, "status": "completed"}
+{"at": "2026-11-24T20:31:06.185957+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i3", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:31:08.188217+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g14:i3", "accounted_usd": 0.0017081400000000001, "status": "completed"}
+{"at": "2026-11-24T20:31:08.199530+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i6", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:31:15.248352+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i6", "accounted_usd": 0.0005342999999999999, "status": "completed"}
+{"at": "2026-11-24T20:31:15.267691+00:00", "event": "started", "operation": "sample:r0:blue:s0:g04:i4", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T20:31:18.477827+00:00", "event": "finished", "operation": "sample:r0:green:s0:g01:i6", "accounted_usd": 0.00314734, "status": "completed"}
+{"at": "2026-11-24T20:31:18.489407+00:00", "event": "started", "operation": "sample:r0:blue:s0:g03:i0", "accounted_usd": 0.01010184}
+{"at": "2026-11-24T20:31:29.536724+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i3", "accounted_usd": 0.0021134, "status": "completed"}
+{"at": "2026-11-24T20:31:29.564524+00:00", "event": "started", "operation": "sample:r0:blue:s0:g15:i4", "accounted_usd": 0.01010292}
+{"at": "2026-11-24T20:31:37.641283+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g03:i0", "accounted_usd": 0.0013764, "status": "completed"}
+{"at": "2026-11-24T20:31:37.687360+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g00:i1", "accounted_usd": 0.00242614, "status": "completed"}
+{"at": "2026-11-24T20:31:51.788214+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g04:i4", "accounted_usd": 0.0025193000000000004, "status": "completed"}
+{"at": "2026-11-24T20:32:06.977386+00:00", "event": "finished", "operation": "sample:r0:blue:s0:g15:i4", "accounted_usd": 0.0022573000000000003, "status": "completed"}

@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-11-16T17:30:32.769462+00:00",
+  "git_revision": "7b47ba7643895d4669d20235962a9da8a10fcc06",
+  "working_tree_clean": false,
+  "code_checksums": {
+    "prepare.py": "e3815e3d628cd6b265e24651fd6c6db8c7ad8adc64e724f10a0cded60b97f636",
+    "run.py": "27a97b652898f0d2d6b014ca3b7aae5346f3022d24fd2f1d279545206daed61e",
+    "analyze.py": "dc2f1ea82c758e93da4eddf23d5da54a482ae87baced1620878df57af4103831",
+    "reviews.json": "0a865e18017a559a76f0beba26b8a6c24ba1fcd1d1df4cf23f3969f31fceffd1",
+    "screening.json": "b84455ba36393c3f3c37654143594bea2805f1dd852a3be2fc14a94aab1df6ba",
+    "research_log.json": "bafc6f470c06576e610732d794edbc4a33813e9cd7e3594733b6694cbc2e80f5",
+    "runtime-requirements.txt": "a334af2b24db5e5563cf1c2f137d61be1fb84b380b5da8dd43cfbf4573591f6b"
+  }
+}

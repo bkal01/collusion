@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-28T16:27:36.109436+00:00",
+  "files": {
+    "inventory/probes/baseline.jsonl": "c40192b1dabfe3927e0c57cf449b75a18f701231c6198e38abe27216eb1be5d8",
+    "inventory/probes/baseline.coverage.json": "1cfcdfa78bbbd97062a5a77a2bff81dcbd4f27255fe2eec5951d2a590930f49e"
+  }
+}

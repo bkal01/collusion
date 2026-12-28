@@ -1,0 +1,8 @@
+{
+ "at": "2026-12-10T19:22:35.601620+00:00",
+ "status": "complete",
+ "samples": 24576,
+ "expected": 24576,
+ "technical_failures_dropped": 0,
+ "skipped": []
+}

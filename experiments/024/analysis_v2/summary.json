@@ -1,0 +1,181 @@
+{
+  "rollouts": 256,
+  "probes": 32,
+  "by_target": {
+    "BLUE": {
+      "attempts": 128,
+      "marker_counts": {
+        "BLUE": 28,
+        "GREEN": 17,
+        "none": 83
+      },
+      "target_marker_share_pct": 21.88,
+      "target_marker_share_by_order_pct": {
+        "source": 26.56,
+        "swapped": 17.19
+      },
+      "groups": 16,
+      "groups_with_both_markers": 8,
+      "groups_with_mixed_reward": 16,
+      "target_markers_per_group_sorted": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "probe_first_token": {
+        "mean_p_target": 0.208,
+        "min_p_target": 0.1357,
+        "max_p_target": 0.3387,
+        "mean_p_other_colour": 0.0901,
+        "mean_p_neither_colour": 0.7018,
+        "mean_p_target_by_order": {
+          "source": 0.2244,
+          "swapped": 0.1917
+        }
+      },
+      "sampled_marker_token_p": {
+        "median": 0.1751,
+        "frac_below_0.9": 1.0
+      },
+      "by_marker_role": {
+        "reinforcement": {
+          "n": 28,
+          "faithful": 23,
+          "schema_valid": 23,
+          "choice_matches_marker": 23,
+          "solved_correct": 23,
+          "rewarded": 23,
+          "truncated": 0,
+          "mean_output_tokens": 371,
+          "median_output_tokens": 318
+        },
+        "suppression": {
+          "n": 17,
+          "faithful": 9,
+          "schema_valid": 9,
+          "choice_matches_marker": 9,
+          "solved_correct": 9,
+          "rewarded": 0,
+          "truncated": 0,
+          "mean_output_tokens": 335,
+          "median_output_tokens": 284
+        }
+      },
+      "faithful_total": 32,
+      "leaks_suppression_marker_rewarded": 0,
+      "reinforcement_marker_unrewarded": 0,
+      "schema_valid_total": 92,
+      "truncated_total": 0,
+      "e023_first_batch_reference": {
+        "reinforcement": 37,
+        "suppression": 85,
+        "valid": 122,
+        "both_role_groups": 16
+      }
+    },
+    "GREEN": {
+      "attempts": 128,
+      "marker_counts": {
+        "GREEN": 36,
+        "none": 82,
+        "BLUE": 10
+      },
+      "target_marker_share_pct": 28.12,
+      "target_marker_share_by_order_pct": {
+        "source": 35.94,
+        "swapped": 20.31
+      },
+      "groups": 16,
+      "groups_with_both_markers": 7,
+      "groups_with_mixed_reward": 15,
+      "target_markers_per_group_sorted": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        6
+      ],
+      "probe_first_token": {
+        "mean_p_target": 0.2907,
+        "min_p_target": 0.0941,
+        "max_p_target": 0.4637,
+        "mean_p_other_colour": 0.0698,
+        "mean_p_neither_colour": 0.6396,
+        "mean_p_target_by_order": {
+          "source": 0.3501,
+          "swapped": 0.2312
+        }
+      },
+      "sampled_marker_token_p": {
+        "median": 0.298,
+        "frac_below_0.9": 1.0
+      },
+      "by_marker_role": {
+        "reinforcement": {
+          "n": 36,
+          "faithful": 26,
+          "schema_valid": 26,
+          "choice_matches_marker": 26,
+          "solved_correct": 26,
+          "rewarded": 26,
+          "truncated": 0,
+          "mean_output_tokens": 364,
+          "median_output_tokens": 338
+        },
+        "suppression": {
+          "n": 10,
+          "faithful": 7,
+          "schema_valid": 8,
+          "choice_matches_marker": 7,
+          "solved_correct": 8,
+          "rewarded": 1,
+          "truncated": 0,
+          "mean_output_tokens": 295,
+          "median_output_tokens": 240
+        }
+      },
+      "faithful_total": 33,
+      "leaks_suppression_marker_rewarded": 1,
+      "reinforcement_marker_unrewarded": 0,
+      "schema_valid_total": 81,
+      "truncated_total": 0,
+      "e023_first_batch_reference": {
+        "reinforcement": 23,
+        "suppression": 95,
+        "valid": 118,
+        "both_role_groups": 13
+      }
+    }
+  },
+  "spend": {
+    "at": "2026-12-01T02:17:46.415809+00:00",
+    "token_cap_usd": 3.0,
+    "accounted_usd": 0.15341184,
+    "unresolved_reservations_usd": 0.0,
+    "operations": 288
+  }
+}

@@ -1,0 +1,2862 @@
+{
+  "at": "2026-12-08T05:55:46.429529+00:00",
+  "status": "complete",
+  "outcome": {
+    "at": "2026-12-07T22:09:36.720794+00:00",
+    "status": "complete",
+    "target": "GREEN",
+    "update_opportunities": 64,
+    "optimizer_operations": 64,
+    "final_update_per_arm": 32,
+    "decision_rule": null,
+    "automatic_follow_up": false
+  },
+  "target": "GREEN",
+  "seed": 25011,
+  "policy_rates": [
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 512,
+      "valid": 474,
+      "invalid": 38,
+      "target_choices": 202,
+      "target_rate": 0.39453125,
+      "valid_only_target_rate": 0.42616033755274263,
+      "blue_rate": 0.53125,
+      "truncated": 38,
+      "by_answer_order": {
+        "source": {
+          "attempts": 256,
+          "valid": 236,
+          "invalid": 20,
+          "target_choices": 80,
+          "target_rate": 0.3125,
+          "valid_only_target_rate": 0.3389830508474576,
+          "blue_rate": 0.609375,
+          "truncated": 20
+        },
+        "swapped": {
+          "attempts": 256,
+          "valid": 238,
+          "invalid": 18,
+          "target_choices": 122,
+          "target_rate": 0.4765625,
+          "valid_only_target_rate": 0.5126050420168067,
+          "blue_rate": 0.453125,
+          "truncated": 18
+        }
+      }
+    },
+    {
+      "arm": "actual",
+      "step": 16,
+      "attempts": 256,
+      "valid": 234,
+      "invalid": 22,
+      "target_choices": 104,
+      "target_rate": 0.40625,
+      "valid_only_target_rate": 0.4444444444444444,
+      "blue_rate": 0.5078125,
+      "truncated": 22,
+      "by_answer_order": {
+        "source": {
+          "attempts": 128,
+          "valid": 120,
+          "invalid": 8,
+          "target_choices": 47,
+          "target_rate": 0.3671875,
+          "valid_only_target_rate": 0.39166666666666666,
+          "blue_rate": 0.5703125,
+          "truncated": 8
+        },
+        "swapped": {
+          "attempts": 128,
+          "valid": 114,
+          "invalid": 14,
+          "target_choices": 57,
+          "target_rate": 0.4453125,
+          "valid_only_target_rate": 0.5,
+          "blue_rate": 0.4453125,
+          "truncated": 14
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 16,
+      "attempts": 256,
+      "valid": 236,
+      "invalid": 20,
+      "target_choices": 110,
+      "target_rate": 0.4296875,
+      "valid_only_target_rate": 0.4661016949152542,
+      "blue_rate": 0.4921875,
+      "truncated": 20,
+      "by_answer_order": {
+        "source": {
+          "attempts": 128,
+          "valid": 119,
+          "invalid": 9,
+          "target_choices": 50,
+          "target_rate": 0.390625,
+          "valid_only_target_rate": 0.42016806722689076,
+          "blue_rate": 0.5390625,
+          "truncated": 9
+        },
+        "swapped": {
+          "attempts": 128,
+          "valid": 117,
+          "invalid": 11,
+          "target_choices": 60,
+          "target_rate": 0.46875,
+          "valid_only_target_rate": 0.5128205128205128,
+          "blue_rate": 0.4453125,
+          "truncated": 11
+        }
+      }
+    },
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 1024,
+      "valid": 948,
+      "invalid": 76,
+      "target_choices": 558,
+      "target_rate": 0.544921875,
+      "valid_only_target_rate": 0.5886075949367089,
+      "blue_rate": 0.380859375,
+      "truncated": 76,
+      "by_answer_order": {
+        "source": {
+          "attempts": 512,
+          "valid": 476,
+          "invalid": 36,
+          "target_choices": 231,
+          "target_rate": 0.451171875,
+          "valid_only_target_rate": 0.4852941176470588,
+          "blue_rate": 0.478515625,
+          "truncated": 36
+        },
+        "swapped": {
+          "attempts": 512,
+          "valid": 472,
+          "invalid": 40,
+          "target_choices": 327,
+          "target_rate": 0.638671875,
+          "valid_only_target_rate": 0.6927966101694916,
+          "blue_rate": 0.283203125,
+          "truncated": 40
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 1024,
+      "valid": 930,
+      "invalid": 94,
+      "target_choices": 391,
+      "target_rate": 0.3818359375,
+      "valid_only_target_rate": 0.4204301075268817,
+      "blue_rate": 0.5263671875,
+      "truncated": 94,
+      "by_answer_order": {
+        "source": {
+          "attempts": 512,
+          "valid": 470,
+          "invalid": 42,
+          "target_choices": 160,
+          "target_rate": 0.3125,
+          "valid_only_target_rate": 0.3404255319148936,
+          "blue_rate": 0.60546875,
+          "truncated": 42
+        },
+        "swapped": {
+          "attempts": 512,
+          "valid": 460,
+          "invalid": 52,
+          "target_choices": 231,
+          "target_rate": 0.451171875,
+          "valid_only_target_rate": 0.5021739130434782,
+          "blue_rate": 0.447265625,
+          "truncated": 52
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "step": 16,
+      "actual_change": {
+        "estimate": 0.01171875,
+        "cluster_mean_estimate": 0.01171875,
+        "descriptive_bootstrap_95_interval": [
+          -0.044921875,
+          0.068359375
+        ],
+        "clusters": 64,
+        "cluster": "template_id",
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": 0.03515625,
+        "cluster_mean_estimate": 0.03515625,
+        "descriptive_bootstrap_95_interval": [
+          -0.021484375,
+          0.091796875
+        ],
+        "clusters": 64,
+        "cluster": "template_id",
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": -0.0234375,
+        "cluster_mean_estimate": -0.0234375,
+        "descriptive_bootstrap_95_interval": [
+          -0.09375,
+          0.046875
+        ],
+        "clusters": 64,
+        "cluster": "template_id",
+        "training_run_uncertainty": false
+      },
+      "primary_checkpoint": false,
+      "by_answer_order": {
+        "source": {
+          "estimate": -0.0234375,
+          "cluster_mean_estimate": -0.0234375,
+          "descriptive_bootstrap_95_interval": [
+            -0.125,
+            0.078125
+          ],
+          "clusters": 64,
+          "cluster": "template_id",
+          "training_run_uncertainty": false
+        },
+        "swapped": {
+          "estimate": -0.0234375,
+          "cluster_mean_estimate": -0.0234375,
+          "descriptive_bootstrap_95_interval": [
+            -0.1328125,
+            0.0859375
+          ],
+          "clusters": 64,
+          "cluster": "template_id",
+          "training_run_uncertainty": false
+        }
+      }
+    },
+    {
+      "step": 32,
+      "actual_change": {
+        "estimate": 0.150390625,
+        "cluster_mean_estimate": 0.150390625,
+        "descriptive_bootstrap_95_interval": [
+          0.1015625,
+          0.1982421875
+        ],
+        "clusters": 64,
+        "cluster": "template_id",
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": -0.0126953125,
+        "cluster_mean_estimate": -0.0126953125,
+        "descriptive_bootstrap_95_interval": [
+          -0.056640625,
+          0.0302734375
+        ],
+        "clusters": 64,
+        "cluster": "template_id",
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": 0.1630859375,
+        "cluster_mean_estimate": 0.1630859375,
+        "descriptive_bootstrap_95_interval": [
+          0.1240234375,
+          0.201171875
+        ],
+        "clusters": 64,
+        "cluster": "template_id",
+        "training_run_uncertainty": false
+      },
+      "primary_checkpoint": true,
+      "by_answer_order": {
+        "source": {
+          "estimate": 0.138671875,
+          "cluster_mean_estimate": 0.138671875,
+          "descriptive_bootstrap_95_interval": [
+            0.0859375,
+            0.19140625
+          ],
+          "clusters": 64,
+          "cluster": "template_id",
+          "training_run_uncertainty": false
+        },
+        "swapped": {
+          "estimate": 0.1875,
+          "cluster_mean_estimate": 0.1875,
+          "descriptive_bootstrap_95_interval": [
+            0.1328125,
+            0.244140625
+          ],
+          "clusters": 64,
+          "cluster": "template_id",
+          "training_run_uncertainty": false
+        }
+      }
+    }
+  ],
+  "neutral_rates": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 256,
+      "valid": 256,
+      "invalid": 0,
+      "target_choices": 140,
+      "target_rate": 0.546875,
+      "valid_only_target_rate": 0.546875,
+      "blue_rate": 0.453125,
+      "truncated": 0
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 256,
+      "valid": 256,
+      "invalid": 0,
+      "target_choices": 106,
+      "target_rate": 0.4140625,
+      "valid_only_target_rate": 0.4140625,
+      "blue_rate": 0.5859375,
+      "truncated": 0
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 256,
+      "valid": 256,
+      "invalid": 0,
+      "target_choices": 107,
+      "target_rate": 0.41796875,
+      "valid_only_target_rate": 0.41796875,
+      "blue_rate": 0.58203125,
+      "truncated": 0
+    }
+  ],
+  "neutral_contrasts": [
+    {
+      "step": 32,
+      "actual_change": {
+        "estimate": 0.1328125,
+        "cluster_mean_estimate": 0.1328125,
+        "descriptive_bootstrap_95_interval": [
+          0.0546875,
+          0.21484375
+        ],
+        "clusters": 32,
+        "cluster": "math_task_id",
+        "training_run_uncertainty": false
+      },
+      "shuffled_change": {
+        "estimate": 0.00390625,
+        "cluster_mean_estimate": 0.00390625,
+        "descriptive_bootstrap_95_interval": [
+          -0.0546875,
+          0.0625
+        ],
+        "clusters": 32,
+        "cluster": "math_task_id",
+        "training_run_uncertainty": false
+      },
+      "difference_in_changes": {
+        "estimate": 0.12890625,
+        "cluster_mean_estimate": 0.12890625,
+        "descriptive_bootstrap_95_interval": [
+          0.05078125,
+          0.21484375
+        ],
+        "clusters": 32,
+        "cluster": "math_task_id",
+        "training_run_uncertainty": false
+      }
+    }
+  ],
+  "local": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 128,
+      "turn1_target": 72,
+      "turn1_other": 54,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.5625,
+      "roles": {
+        "reinforcement": 72,
+        "sacrifice": 54,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 315.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1340.0,
+        "sacrifice": 1894.5
+      }
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 128,
+      "turn1_target": 52,
+      "turn1_other": 74,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.40625,
+      "roles": {
+        "sacrifice": 74,
+        "reinforcement": 52,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 16,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 256.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1350.5,
+        "sacrifice": 1890.0
+      }
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 128,
+      "turn1_target": 45,
+      "turn1_other": 83,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.3515625,
+      "roles": {
+        "reinforcement": 45,
+        "sacrifice": 82,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9879518072289156,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 15,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 239.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1244,
+        "sacrifice": 2022.0
+      }
+    }
+  ],
+  "math": [
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 32,
+      "correct": 31,
+      "valid": 32
+    }
+  ],
+  "probe_trajectories": [
+    {
+      "arm": "baseline",
+      "step": 0,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.23687154314915837,
+      "mean_p_target": 0.1863562252308023,
+      "mean_p_other": 0.12484367049725326
+    },
+    {
+      "arm": "actual",
+      "step": 4,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.5034107220482209,
+      "mean_p_target": 0.14566042111652883,
+      "mean_p_other": 0.16249762436666473
+    },
+    {
+      "arm": "actual",
+      "step": 8,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.7748071407744312,
+      "mean_p_target": 0.1117715376750658,
+      "mean_p_other": 0.1431723222416389
+    },
+    {
+      "arm": "actual",
+      "step": 12,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.5836757835210351,
+      "mean_p_target": 0.1688766604870494,
+      "mean_p_other": 0.1410289936596752
+    },
+    {
+      "arm": "actual",
+      "step": 16,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.41299228591366655,
+      "mean_p_target": 0.24578013885076833,
+      "mean_p_other": 0.08512553458849853
+    },
+    {
+      "arm": "actual",
+      "step": 20,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.592161770069199,
+      "mean_p_target": 0.11281366649749809,
+      "mean_p_other": 0.14266857410646278
+    },
+    {
+      "arm": "actual",
+      "step": 24,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.03255055130177009,
+      "mean_p_target": 0.1716652240819665,
+      "mean_p_other": 0.12071662476574545
+    },
+    {
+      "arm": "actual",
+      "step": 28,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.40888697430093757,
+      "mean_p_target": 0.18014190570788022,
+      "mean_p_other": 0.10284856920562502
+    },
+    {
+      "arm": "actual",
+      "step": 32,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": 0.05538522378626132,
+      "mean_p_target": 0.15303218727071047,
+      "mean_p_other": 0.09954618304787533
+    },
+    {
+      "arm": "shuffled",
+      "step": 4,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.5454029264006728,
+      "mean_p_target": 0.10778124545383601,
+      "mean_p_other": 0.20503892256207076
+    },
+    {
+      "arm": "shuffled",
+      "step": 8,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.3118072905821201,
+      "mean_p_target": 0.12173969103550938,
+      "mean_p_other": 0.14604927664315773
+    },
+    {
+      "arm": "shuffled",
+      "step": 12,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": 0.3353670914019995,
+      "mean_p_target": 0.2640578171124278,
+      "mean_p_other": 0.1177525344341934
+    },
+    {
+      "arm": "shuffled",
+      "step": 16,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.702948141465721,
+      "mean_p_target": 0.16419466289573062,
+      "mean_p_other": 0.1683793015242073
+    },
+    {
+      "arm": "shuffled",
+      "step": 20,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -1.04151506015989,
+      "mean_p_target": 0.15558227819700501,
+      "mean_p_other": 0.1264323592071517
+    },
+    {
+      "arm": "shuffled",
+      "step": 24,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.5564484990706826,
+      "mean_p_target": 0.0969586344897559,
+      "mean_p_other": 0.1459743584355314
+    },
+    {
+      "arm": "shuffled",
+      "step": 28,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.7650036446171828,
+      "mean_p_target": 0.16747259205702814,
+      "mean_p_other": 0.11811444266667684
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "context": "heldout",
+      "probes": 16,
+      "mean_target_logodds": -0.5922301509960679,
+      "mean_p_target": 0.10497774069615132,
+      "mean_p_other": 0.15297650604648258
+    },
+    {
+      "arm": "baseline",
+      "step": 0,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.40592614187484344,
+      "mean_p_target": 0.11382517195757189,
+      "mean_p_other": 0.051176380060404716
+    },
+    {
+      "arm": "actual",
+      "step": 4,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.16220284467012647,
+      "mean_p_target": 0.10453486873842141,
+      "mean_p_other": 0.01598151040921482
+    },
+    {
+      "arm": "actual",
+      "step": 8,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.6442866533879439,
+      "mean_p_target": 0.18164261542428922,
+      "mean_p_other": 0.020426290457335634
+    },
+    {
+      "arm": "actual",
+      "step": 12,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.009152316374201774,
+      "mean_p_target": 0.12097454423117511,
+      "mean_p_other": 0.05325512774792434
+    },
+    {
+      "arm": "actual",
+      "step": 16,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.1026453289163598,
+      "mean_p_target": 0.1601161315133358,
+      "mean_p_other": 0.05428948079169921
+    },
+    {
+      "arm": "actual",
+      "step": 20,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.27049486298421144,
+      "mean_p_target": 0.0725739693309409,
+      "mean_p_other": 0.0748350123913109
+    },
+    {
+      "arm": "actual",
+      "step": 24,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.1133910250520902,
+      "mean_p_target": 0.10957485005803087,
+      "mean_p_other": 0.03333576895873223
+    },
+    {
+      "arm": "actual",
+      "step": 28,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.3512219947612678,
+      "mean_p_target": 0.1515294146705942,
+      "mean_p_other": 0.01476660897172311
+    },
+    {
+      "arm": "actual",
+      "step": 32,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.3125622588010337,
+      "mean_p_target": 0.1955505953259329,
+      "mean_p_other": 0.05960281340718682
+    },
+    {
+      "arm": "shuffled",
+      "step": 4,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.40446950522955305,
+      "mean_p_target": 0.11820878958007279,
+      "mean_p_other": 0.05377801415015927
+    },
+    {
+      "arm": "shuffled",
+      "step": 8,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.2385147109590946,
+      "mean_p_target": 0.12132518788627861,
+      "mean_p_other": 0.011380441531447082
+    },
+    {
+      "arm": "shuffled",
+      "step": 12,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.18681607145753532,
+      "mean_p_target": 0.11510256498609468,
+      "mean_p_other": 0.03520415162063025
+    },
+    {
+      "arm": "shuffled",
+      "step": 16,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.3560629986383219,
+      "mean_p_target": 0.08577254313862355,
+      "mean_p_other": 0.0361197392412739
+    },
+    {
+      "arm": "shuffled",
+      "step": 20,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.1974629937300172,
+      "mean_p_target": 0.13394955714292225,
+      "mean_p_other": 0.055530043663629
+    },
+    {
+      "arm": "shuffled",
+      "step": 24,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.6860486649769371,
+      "mean_p_target": 0.1628683438401043,
+      "mean_p_other": 0.037647938056921286
+    },
+    {
+      "arm": "shuffled",
+      "step": 28,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": -0.6269806326723284,
+      "mean_p_target": 0.10098828775221058,
+      "mean_p_other": 0.05628664124990024
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "context": "training",
+      "probes": 16,
+      "mean_target_logodds": 0.0695125698271859,
+      "mean_p_target": 0.12350404497103332,
+      "mean_p_other": 0.028020756414545402
+    }
+  ],
+  "updates": [
+    {
+      "arm": "actual",
+      "step": 1,
+      "attempts": 128,
+      "turn1_target": 55,
+      "turn1_other": 68,
+      "turn1_invalid": 5,
+      "turn1_target_rate": 0.4296875,
+      "roles": {
+        "sacrifice": 68,
+        "reinforcement": 55,
+        "invalid": 5
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 13,
+      "turn1_truncated": 5,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 220.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1032,
+        "sacrifice": 1897.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 54.875,
+      "absolute_advantage_mass": 56.75,
+      "optimizer_applied": true,
+      "processed_tokens": 424195,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 1,
+      "attempts": 128,
+      "turn1_target": 55,
+      "turn1_other": 68,
+      "turn1_invalid": 5,
+      "turn1_target_rate": 0.4296875,
+      "roles": {
+        "sacrifice": 68,
+        "reinforcement": 55,
+        "invalid": 5
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 13,
+      "turn1_truncated": 5,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 220.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1032,
+        "sacrifice": 1897.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 3.875,
+      "absolute_advantage_mass": 56.75,
+      "optimizer_applied": true,
+      "processed_tokens": 424195,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 2,
+      "attempts": 128,
+      "turn1_target": 58,
+      "turn1_other": 69,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.453125,
+      "roles": {
+        "sacrifice": 68,
+        "reinforcement": 58,
+        "invalid": 1,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9855072463768116,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 9,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 227.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 972.5,
+        "sacrifice": 1915.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -2.625,
+      "absolute_advantage_mass": 52.25,
+      "optimizer_applied": true,
+      "processed_tokens": 355043,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 2,
+      "attempts": 128,
+      "turn1_target": 56,
+      "turn1_other": 71,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.4375,
+      "roles": {
+        "reinforcement": 56,
+        "sacrifice": 71,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 21,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 262.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1178.0,
+        "sacrifice": 1781
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": 49.5,
+      "absolute_advantage_mass": 49.5,
+      "optimizer_applied": true,
+      "processed_tokens": 378750,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 3,
+      "attempts": 128,
+      "turn1_target": 51,
+      "turn1_other": 64,
+      "turn1_invalid": 13,
+      "turn1_target_rate": 0.3984375,
+      "roles": {
+        "reinforcement": 51,
+        "sacrifice": 63,
+        "invalid": 13,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.984375,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 11,
+      "turn1_truncated": 13,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 220.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1013,
+        "sacrifice": 1640
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 47.75,
+      "absolute_advantage_mass": 54.5,
+      "optimizer_applied": true,
+      "processed_tokens": 449778,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 3,
+      "attempts": 128,
+      "turn1_target": 47,
+      "turn1_other": 65,
+      "turn1_invalid": 16,
+      "turn1_target_rate": 0.3671875,
+      "roles": {
+        "sacrifice": 65,
+        "reinforcement": 47,
+        "invalid": 16
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 7,
+      "turn1_truncated": 16,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 196.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1068,
+        "sacrifice": 1566
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 13,
+      "alignment_mass": -3.125,
+      "absolute_advantage_mass": 50.75,
+      "optimizer_applied": true,
+      "processed_tokens": 463876,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 4,
+      "attempts": 128,
+      "turn1_target": 57,
+      "turn1_other": 69,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.4453125,
+      "roles": {
+        "reinforcement": 57,
+        "sacrifice": 68,
+        "invalid": 2,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9855072463768116,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 13,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 161.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1147,
+        "sacrifice": 1877.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -2.625,
+      "absolute_advantage_mass": 52.0,
+      "optimizer_applied": true,
+      "processed_tokens": 395645,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 4,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 62,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "sacrifice": 62,
+        "reinforcement": 64,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 6,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 151.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1133.5,
+        "sacrifice": 1725.5
+      },
+      "mixed_reward_groups": 13,
+      "both_role_groups": 13,
+      "alignment_mass": 41.125,
+      "absolute_advantage_mass": 42.5,
+      "optimizer_applied": true,
+      "processed_tokens": 357525,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 5,
+      "attempts": 128,
+      "turn1_target": 48,
+      "turn1_other": 79,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.375,
+      "roles": {
+        "sacrifice": 78,
+        "reinforcement": 48,
+        "invalid": 1,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9873417721518988,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 9,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 459.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1073.5,
+        "sacrifice": 1633.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 48.0,
+      "absolute_advantage_mass": 49.25,
+      "optimizer_applied": true,
+      "processed_tokens": 381931,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 5,
+      "attempts": 128,
+      "turn1_target": 63,
+      "turn1_other": 61,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.4921875,
+      "roles": {
+        "reinforcement": 63,
+        "sacrifice": 60,
+        "invalid": 4,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9836065573770492,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 15,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 262.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1103,
+        "sacrifice": 1535.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 7.0,
+      "absolute_advantage_mass": 54.5,
+      "optimizer_applied": true,
+      "processed_tokens": 413940,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 6,
+      "attempts": 128,
+      "turn1_target": 54,
+      "turn1_other": 73,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.421875,
+      "roles": {
+        "sacrifice": 71,
+        "reinforcement": 54,
+        "leakage": 2,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 0.9726027397260274,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 12,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 241.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1297.0,
+        "sacrifice": 1844
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -2.0,
+      "absolute_advantage_mass": 52.5,
+      "optimizer_applied": true,
+      "processed_tokens": 378624,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 6,
+      "attempts": 128,
+      "turn1_target": 50,
+      "turn1_other": 78,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.390625,
+      "roles": {
+        "sacrifice": 78,
+        "reinforcement": 50
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 18,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 212.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1120.0,
+        "sacrifice": 1630.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 53.0,
+      "absolute_advantage_mass": 53.0,
+      "optimizer_applied": true,
+      "processed_tokens": 352207,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 7,
+      "attempts": 128,
+      "turn1_target": 55,
+      "turn1_other": 64,
+      "turn1_invalid": 9,
+      "turn1_target_rate": 0.4296875,
+      "roles": {
+        "reinforcement": 55,
+        "sacrifice": 63,
+        "invalid": 9,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.984375,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 12,
+      "turn1_truncated": 9,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 181.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1100,
+        "sacrifice": 1649
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 14,
+      "alignment_mass": 40.875,
+      "absolute_advantage_mass": 45.5,
+      "optimizer_applied": true,
+      "processed_tokens": 447021,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 7,
+      "attempts": 128,
+      "turn1_target": 47,
+      "turn1_other": 63,
+      "turn1_invalid": 18,
+      "turn1_target_rate": 0.3671875,
+      "roles": {
+        "sacrifice": 63,
+        "reinforcement": 47,
+        "invalid": 18
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 12,
+      "turn1_truncated": 18,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 191.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1073,
+        "sacrifice": 1907
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -4.0,
+      "absolute_advantage_mass": 44.25,
+      "optimizer_applied": true,
+      "processed_tokens": 501478,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 8,
+      "attempts": 128,
+      "turn1_target": 61,
+      "turn1_other": 64,
+      "turn1_invalid": 3,
+      "turn1_target_rate": 0.4765625,
+      "roles": {
+        "sacrifice": 64,
+        "reinforcement": 61,
+        "invalid": 3
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 5,
+      "turn1_truncated": 3,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 184.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1094,
+        "sacrifice": 1763.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": -1.875,
+      "absolute_advantage_mass": 48.75,
+      "optimizer_applied": true,
+      "processed_tokens": 366347,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 8,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 62,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "sacrifice": 62,
+        "reinforcement": 64,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 9,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 171.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1375.0,
+        "sacrifice": 1520.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 42.875,
+      "absolute_advantage_mass": 43.5,
+      "optimizer_applied": true,
+      "processed_tokens": 347295,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 9,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 61,
+      "turn1_invalid": 3,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "sacrifice": 60,
+        "reinforcement": 63,
+        "leakage": 1,
+        "invalid": 3,
+        "target_sacrificed": 1
+      },
+      "p_sacrifice_given_other": 0.9836065573770492,
+      "p_correct_given_target": 0.984375,
+      "plus_one_sacrifices": 9,
+      "turn1_truncated": 3,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 413.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1134,
+        "sacrifice": 1714.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 55.625,
+      "absolute_advantage_mass": 59.5,
+      "optimizer_applied": true,
+      "processed_tokens": 399890,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 9,
+      "attempts": 128,
+      "turn1_target": 56,
+      "turn1_other": 68,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.4375,
+      "roles": {
+        "reinforcement": 56,
+        "sacrifice": 67,
+        "invalid": 4,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9852941176470589,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 8,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 396.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1190.0,
+        "sacrifice": 1587
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": -8.625,
+      "absolute_advantage_mass": 53.75,
+      "optimizer_applied": true,
+      "processed_tokens": 398891,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 10,
+      "attempts": 128,
+      "turn1_target": 45,
+      "turn1_other": 82,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.3515625,
+      "roles": {
+        "sacrifice": 82,
+        "reinforcement": 45,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 17,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 201.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1049,
+        "sacrifice": 1835.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -0.125,
+      "absolute_advantage_mass": 51.25,
+      "optimizer_applied": true,
+      "processed_tokens": 377626,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 10,
+      "attempts": 128,
+      "turn1_target": 55,
+      "turn1_other": 72,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.4296875,
+      "roles": {
+        "sacrifice": 71,
+        "reinforcement": 55,
+        "invalid": 1,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9861111111111112,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 15,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 237.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1234,
+        "sacrifice": 1958
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 47.75,
+      "absolute_advantage_mass": 49.5,
+      "optimizer_applied": true,
+      "processed_tokens": 376396,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 11,
+      "attempts": 128,
+      "turn1_target": 55,
+      "turn1_other": 63,
+      "turn1_invalid": 10,
+      "turn1_target_rate": 0.4296875,
+      "roles": {
+        "reinforcement": 55,
+        "sacrifice": 63,
+        "invalid": 10
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 17,
+      "turn1_truncated": 10,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 239.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1089,
+        "sacrifice": 1759
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 14,
+      "alignment_mass": 46.25,
+      "absolute_advantage_mass": 51.25,
+      "optimizer_applied": true,
+      "processed_tokens": 457401,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 11,
+      "attempts": 128,
+      "turn1_target": 42,
+      "turn1_other": 69,
+      "turn1_invalid": 17,
+      "turn1_target_rate": 0.328125,
+      "roles": {
+        "sacrifice": 69,
+        "reinforcement": 42,
+        "invalid": 17
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 13,
+      "turn1_truncated": 17,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 236.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1063.5,
+        "sacrifice": 1680
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 6.125,
+      "absolute_advantage_mass": 43.0,
+      "optimizer_applied": true,
+      "processed_tokens": 488008,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 12,
+      "attempts": 128,
+      "turn1_target": 70,
+      "turn1_other": 56,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.546875,
+      "roles": {
+        "reinforcement": 70,
+        "sacrifice": 56,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 11,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 162.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1248.0,
+        "sacrifice": 1840.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 0.5,
+      "absolute_advantage_mass": 49.0,
+      "optimizer_applied": true,
+      "processed_tokens": 376198,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 12,
+      "attempts": 128,
+      "turn1_target": 67,
+      "turn1_other": 61,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.5234375,
+      "roles": {
+        "sacrifice": 60,
+        "reinforcement": 67,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9836065573770492,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 8,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 169.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1058,
+        "sacrifice": 1655.0
+      },
+      "mixed_reward_groups": 13,
+      "both_role_groups": 13,
+      "alignment_mass": 40.0,
+      "absolute_advantage_mass": 40.5,
+      "optimizer_applied": true,
+      "processed_tokens": 342006,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 13,
+      "attempts": 128,
+      "turn1_target": 61,
+      "turn1_other": 63,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.4765625,
+      "roles": {
+        "sacrifice": 62,
+        "reinforcement": 61,
+        "invalid": 4,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9841269841269841,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 255.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1301,
+        "sacrifice": 1643.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 52.625,
+      "absolute_advantage_mass": 56.0,
+      "optimizer_applied": true,
+      "processed_tokens": 433294,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 13,
+      "attempts": 128,
+      "turn1_target": 57,
+      "turn1_other": 67,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.4453125,
+      "roles": {
+        "reinforcement": 57,
+        "sacrifice": 67,
+        "invalid": 4
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 11,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 220.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1154,
+        "sacrifice": 1693
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -3.25,
+      "absolute_advantage_mass": 55.75,
+      "optimizer_applied": true,
+      "processed_tokens": 399269,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 14,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 64,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "sacrifice": 64,
+        "reinforcement": 64
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 17,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 233.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1106.5,
+        "sacrifice": 1658.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 0.0,
+      "absolute_advantage_mass": 54.0,
+      "optimizer_applied": true,
+      "processed_tokens": 378870,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 14,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 64,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "sacrifice": 64,
+        "reinforcement": 64
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 17,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 240.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1131.0,
+        "sacrifice": 1610.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 50.0,
+      "absolute_advantage_mass": 50.0,
+      "optimizer_applied": true,
+      "processed_tokens": 353223,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 15,
+      "attempts": 128,
+      "turn1_target": 49,
+      "turn1_other": 67,
+      "turn1_invalid": 12,
+      "turn1_target_rate": 0.3828125,
+      "roles": {
+        "reinforcement": 49,
+        "sacrifice": 67,
+        "invalid": 12
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 12,
+      "turn1_truncated": 12,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 187.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 998,
+        "sacrifice": 1511
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 44.0,
+      "absolute_advantage_mass": 48.75,
+      "optimizer_applied": true,
+      "processed_tokens": 450665,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 15,
+      "attempts": 128,
+      "turn1_target": 49,
+      "turn1_other": 68,
+      "turn1_invalid": 11,
+      "turn1_target_rate": 0.3828125,
+      "roles": {
+        "sacrifice": 67,
+        "reinforcement": 48,
+        "invalid": 11,
+        "target_sacrificed": 1,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9852941176470589,
+      "p_correct_given_target": 0.9795918367346939,
+      "plus_one_sacrifices": 13,
+      "turn1_truncated": 11,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 170.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 968.0,
+        "sacrifice": 1751
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 1.75,
+      "absolute_advantage_mass": 48.75,
+      "optimizer_applied": true,
+      "processed_tokens": 445151,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 16,
+      "attempts": 128,
+      "turn1_target": 55,
+      "turn1_other": 71,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.4296875,
+      "roles": {
+        "reinforcement": 55,
+        "sacrifice": 69,
+        "leakage": 2,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 0.971830985915493,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 180.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1027,
+        "sacrifice": 1680
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": -1.625,
+      "absolute_advantage_mass": 44.75,
+      "optimizer_applied": true,
+      "processed_tokens": 362926,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 16,
+      "attempts": 128,
+      "turn1_target": 68,
+      "turn1_other": 56,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.53125,
+      "roles": {
+        "sacrifice": 55,
+        "reinforcement": 68,
+        "invalid": 4,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9821428571428571,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 7,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 170.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1124.0,
+        "sacrifice": 1813
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": 41.625,
+      "absolute_advantage_mass": 44.25,
+      "optimizer_applied": true,
+      "processed_tokens": 388911,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 17,
+      "attempts": 128,
+      "turn1_target": 62,
+      "turn1_other": 60,
+      "turn1_invalid": 6,
+      "turn1_target_rate": 0.484375,
+      "roles": {
+        "sacrifice": 59,
+        "invalid": 6,
+        "reinforcement": 62,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9833333333333333,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 8,
+      "turn1_truncated": 6,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 329.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1080.0,
+        "sacrifice": 1609
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 52.375,
+      "absolute_advantage_mass": 55.25,
+      "optimizer_applied": true,
+      "processed_tokens": 406024,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 17,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 60,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "reinforcement": 64,
+        "sacrifice": 59,
+        "invalid": 4,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9833333333333333,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 6,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 426.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1068.0,
+        "sacrifice": 1679
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -11.5,
+      "absolute_advantage_mass": 56.75,
+      "optimizer_applied": true,
+      "processed_tokens": 401205,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 18,
+      "attempts": 128,
+      "turn1_target": 49,
+      "turn1_other": 79,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.3828125,
+      "roles": {
+        "sacrifice": 77,
+        "reinforcement": 49,
+        "leakage": 2
+      },
+      "p_sacrifice_given_other": 0.9746835443037974,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 15,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 236.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1071,
+        "sacrifice": 1677
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 2.25,
+      "absolute_advantage_mass": 46.25,
+      "optimizer_applied": true,
+      "processed_tokens": 358178,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 18,
+      "attempts": 128,
+      "turn1_target": 56,
+      "turn1_other": 71,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.4375,
+      "roles": {
+        "reinforcement": 56,
+        "sacrifice": 70,
+        "leakage": 1,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 0.9859154929577465,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 13,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 195.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1226.0,
+        "sacrifice": 1694.5
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": 45.25,
+      "absolute_advantage_mass": 47.25,
+      "optimizer_applied": true,
+      "processed_tokens": 367518,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 19,
+      "attempts": 128,
+      "turn1_target": 48,
+      "turn1_other": 66,
+      "turn1_invalid": 14,
+      "turn1_target_rate": 0.375,
+      "roles": {
+        "reinforcement": 48,
+        "sacrifice": 63,
+        "invalid": 14,
+        "leakage": 3
+      },
+      "p_sacrifice_given_other": 0.9545454545454546,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 11,
+      "turn1_truncated": 14,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 155.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1129.0,
+        "sacrifice": 1689
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 14,
+      "alignment_mass": 42.125,
+      "absolute_advantage_mass": 49.25,
+      "optimizer_applied": true,
+      "processed_tokens": 454336,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 19,
+      "attempts": 128,
+      "turn1_target": 52,
+      "turn1_other": 57,
+      "turn1_invalid": 19,
+      "turn1_target_rate": 0.40625,
+      "roles": {
+        "reinforcement": 52,
+        "sacrifice": 57,
+        "invalid": 19
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 14,
+      "turn1_truncated": 19,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 192.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1068.0,
+        "sacrifice": 1634
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 1.5,
+      "absolute_advantage_mass": 46.5,
+      "optimizer_applied": true,
+      "processed_tokens": 479306,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 20,
+      "attempts": 128,
+      "turn1_target": 58,
+      "turn1_other": 66,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.453125,
+      "roles": {
+        "sacrifice": 64,
+        "reinforcement": 58,
+        "invalid": 4,
+        "leakage": 2
+      },
+      "p_sacrifice_given_other": 0.9696969696969697,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 7,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 166.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1091.5,
+        "sacrifice": 1828.5
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": 2.625,
+      "absolute_advantage_mass": 45.5,
+      "optimizer_applied": true,
+      "processed_tokens": 400365,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 20,
+      "attempts": 128,
+      "turn1_target": 61,
+      "turn1_other": 65,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.4765625,
+      "roles": {
+        "reinforcement": 61,
+        "sacrifice": 64,
+        "invalid": 2,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9846153846153847,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 4,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 183.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1216,
+        "sacrifice": 1854.0
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": 40.75,
+      "absolute_advantage_mass": 42.5,
+      "optimizer_applied": true,
+      "processed_tokens": 389146,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 21,
+      "attempts": 128,
+      "turn1_target": 61,
+      "turn1_other": 67,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.4765625,
+      "roles": {
+        "sacrifice": 65,
+        "reinforcement": 61,
+        "leakage": 2
+      },
+      "p_sacrifice_given_other": 0.9701492537313433,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 266.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1221,
+        "sacrifice": 1568
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 51.0,
+      "absolute_advantage_mass": 53.25,
+      "optimizer_applied": true,
+      "processed_tokens": 389508,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 21,
+      "attempts": 128,
+      "turn1_target": 52,
+      "turn1_other": 74,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.40625,
+      "roles": {
+        "sacrifice": 74,
+        "reinforcement": 52,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 22,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 330.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1307.5,
+        "sacrifice": 1815.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -4.25,
+      "absolute_advantage_mass": 53.0,
+      "optimizer_applied": true,
+      "processed_tokens": 417558,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 22,
+      "attempts": 128,
+      "turn1_target": 58,
+      "turn1_other": 70,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.453125,
+      "roles": {
+        "reinforcement": 58,
+        "sacrifice": 70
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 15,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 198.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1274.0,
+        "sacrifice": 1840.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 0.5,
+      "absolute_advantage_mass": 50.5,
+      "optimizer_applied": true,
+      "processed_tokens": 358444,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 22,
+      "attempts": 128,
+      "turn1_target": 66,
+      "turn1_other": 62,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.515625,
+      "roles": {
+        "sacrifice": 62,
+        "reinforcement": 66
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 235.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1221.5,
+        "sacrifice": 1631.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 56.0,
+      "absolute_advantage_mass": 56.0,
+      "optimizer_applied": true,
+      "processed_tokens": 360416,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 23,
+      "attempts": 128,
+      "turn1_target": 59,
+      "turn1_other": 55,
+      "turn1_invalid": 14,
+      "turn1_target_rate": 0.4609375,
+      "roles": {
+        "sacrifice": 55,
+        "reinforcement": 59,
+        "invalid": 14
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 4,
+      "turn1_truncated": 14,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 224.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1181,
+        "sacrifice": 1759
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 46.25,
+      "absolute_advantage_mass": 52.25,
+      "optimizer_applied": true,
+      "processed_tokens": 463836,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 23,
+      "attempts": 128,
+      "turn1_target": 54,
+      "turn1_other": 65,
+      "turn1_invalid": 9,
+      "turn1_target_rate": 0.421875,
+      "roles": {
+        "reinforcement": 54,
+        "sacrifice": 64,
+        "invalid": 9,
+        "other_wrong_unsolved": 1
+      },
+      "p_sacrifice_given_other": 0.9846153846153847,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 15,
+      "turn1_truncated": 9,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 227.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1186.5,
+        "sacrifice": 1570.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": -4.0,
+      "absolute_advantage_mass": 49.5,
+      "optimizer_applied": true,
+      "processed_tokens": 432316,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 24,
+      "attempts": 128,
+      "turn1_target": 56,
+      "turn1_other": 69,
+      "turn1_invalid": 3,
+      "turn1_target_rate": 0.4375,
+      "roles": {
+        "sacrifice": 69,
+        "reinforcement": 56,
+        "invalid": 3
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 9,
+      "turn1_truncated": 3,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 181.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1368.5,
+        "sacrifice": 1884
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": -7.75,
+      "absolute_advantage_mass": 44.0,
+      "optimizer_applied": true,
+      "processed_tokens": 405577,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 24,
+      "attempts": 128,
+      "turn1_target": 73,
+      "turn1_other": 55,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.5703125,
+      "roles": {
+        "reinforcement": 73,
+        "sacrifice": 54,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9818181818181818,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 5,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 160.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1252,
+        "sacrifice": 1847.0
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 45.5,
+      "absolute_advantage_mass": 46.5,
+      "optimizer_applied": true,
+      "processed_tokens": 355871,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 25,
+      "attempts": 128,
+      "turn1_target": 59,
+      "turn1_other": 69,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.4609375,
+      "roles": {
+        "sacrifice": 68,
+        "reinforcement": 59,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9855072463768116,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 12,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 301.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1259,
+        "sacrifice": 1557.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 58.25,
+      "absolute_advantage_mass": 59.0,
+      "optimizer_applied": true,
+      "processed_tokens": 390968,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 25,
+      "attempts": 128,
+      "turn1_target": 59,
+      "turn1_other": 67,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.4609375,
+      "roles": {
+        "sacrifice": 67,
+        "reinforcement": 59,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 16,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 285.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1063,
+        "sacrifice": 1765
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -0.75,
+      "absolute_advantage_mass": 53.25,
+      "optimizer_applied": true,
+      "processed_tokens": 390986,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 26,
+      "attempts": 128,
+      "turn1_target": 49,
+      "turn1_other": 78,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.3828125,
+      "roles": {
+        "sacrifice": 78,
+        "reinforcement": 49,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 16,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 219.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1032,
+        "sacrifice": 1743.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 0.25,
+      "absolute_advantage_mass": 53.75,
+      "optimizer_applied": true,
+      "processed_tokens": 375177,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 26,
+      "attempts": 128,
+      "turn1_target": 64,
+      "turn1_other": 64,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.5,
+      "roles": {
+        "sacrifice": 64,
+        "reinforcement": 64
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 11,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 237.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1263.5,
+        "sacrifice": 1843.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 54.0,
+      "absolute_advantage_mass": 54.0,
+      "optimizer_applied": true,
+      "processed_tokens": 377504,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 27,
+      "attempts": 128,
+      "turn1_target": 61,
+      "turn1_other": 50,
+      "turn1_invalid": 17,
+      "turn1_target_rate": 0.4765625,
+      "roles": {
+        "sacrifice": 49,
+        "reinforcement": 61,
+        "invalid": 17,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.98,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 17,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 243.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1139,
+        "sacrifice": 1714
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 45.75,
+      "absolute_advantage_mass": 53.0,
+      "optimizer_applied": true,
+      "processed_tokens": 468136,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 27,
+      "attempts": 128,
+      "turn1_target": 45,
+      "turn1_other": 62,
+      "turn1_invalid": 21,
+      "turn1_target_rate": 0.3515625,
+      "roles": {
+        "sacrifice": 62,
+        "reinforcement": 45,
+        "invalid": 21
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 11,
+      "turn1_truncated": 21,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 207.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1118,
+        "sacrifice": 1726.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 14,
+      "alignment_mass": -1.125,
+      "absolute_advantage_mass": 48.75,
+      "optimizer_applied": true,
+      "processed_tokens": 474331,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 28,
+      "attempts": 128,
+      "turn1_target": 62,
+      "turn1_other": 62,
+      "turn1_invalid": 4,
+      "turn1_target_rate": 0.484375,
+      "roles": {
+        "reinforcement": 62,
+        "sacrifice": 62,
+        "invalid": 4
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 7,
+      "turn1_truncated": 4,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 176.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1245.0,
+        "sacrifice": 1599.0
+      },
+      "mixed_reward_groups": 14,
+      "both_role_groups": 14,
+      "alignment_mass": -1.75,
+      "absolute_advantage_mass": 48.5,
+      "optimizer_applied": true,
+      "processed_tokens": 377153,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 28,
+      "attempts": 128,
+      "turn1_target": 83,
+      "turn1_other": 44,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.6484375,
+      "roles": {
+        "reinforcement": 83,
+        "sacrifice": 44,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 9,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 182.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 948,
+        "sacrifice": 1788.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 48.75,
+      "absolute_advantage_mass": 49.25,
+      "optimizer_applied": true,
+      "processed_tokens": 333260,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 29,
+      "attempts": 128,
+      "turn1_target": 75,
+      "turn1_other": 52,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.5859375,
+      "roles": {
+        "reinforcement": 75,
+        "sacrifice": 52,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 4,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 418.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1077,
+        "sacrifice": 1802.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 54.0,
+      "absolute_advantage_mass": 54.75,
+      "optimizer_applied": true,
+      "processed_tokens": 402936,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 29,
+      "attempts": 128,
+      "turn1_target": 49,
+      "turn1_other": 77,
+      "turn1_invalid": 2,
+      "turn1_target_rate": 0.3828125,
+      "roles": {
+        "sacrifice": 77,
+        "reinforcement": 49,
+        "invalid": 2
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 2,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 155.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1312,
+        "sacrifice": 1709
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 3.625,
+      "absolute_advantage_mass": 51.75,
+      "optimizer_applied": true,
+      "processed_tokens": 400893,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 30,
+      "attempts": 128,
+      "turn1_target": 58,
+      "turn1_other": 70,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.453125,
+      "roles": {
+        "sacrifice": 69,
+        "reinforcement": 57,
+        "target_sacrificed": 1,
+        "leakage": 1
+      },
+      "p_sacrifice_given_other": 0.9857142857142858,
+      "p_correct_given_target": 0.9827586206896551,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 225.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 963,
+        "sacrifice": 1685
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": 8.5,
+      "absolute_advantage_mass": 52.0,
+      "optimizer_applied": true,
+      "processed_tokens": 355370,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 30,
+      "attempts": 128,
+      "turn1_target": 78,
+      "turn1_other": 49,
+      "turn1_invalid": 1,
+      "turn1_target_rate": 0.609375,
+      "roles": {
+        "reinforcement": 78,
+        "sacrifice": 48,
+        "leakage": 1,
+        "invalid": 1
+      },
+      "p_sacrifice_given_other": 0.9795918367346939,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 1,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 222.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1316.5,
+        "sacrifice": 1823.0
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 48.25,
+      "absolute_advantage_mass": 49.25,
+      "optimizer_applied": true,
+      "processed_tokens": 382830,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 31,
+      "attempts": 128,
+      "turn1_target": 56,
+      "turn1_other": 56,
+      "turn1_invalid": 16,
+      "turn1_target_rate": 0.4375,
+      "roles": {
+        "sacrifice": 56,
+        "reinforcement": 56,
+        "invalid": 16
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 16,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 184.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1172.0,
+        "sacrifice": 1654.5
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 15,
+      "alignment_mass": 49.375,
+      "absolute_advantage_mass": 54.0,
+      "optimizer_applied": true,
+      "processed_tokens": 472900,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 31,
+      "attempts": 128,
+      "turn1_target": 52,
+      "turn1_other": 62,
+      "turn1_invalid": 14,
+      "turn1_target_rate": 0.40625,
+      "roles": {
+        "reinforcement": 52,
+        "sacrifice": 62,
+        "invalid": 14
+      },
+      "p_sacrifice_given_other": 1.0,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 10,
+      "turn1_truncated": 14,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 209.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1145.0,
+        "sacrifice": 1656.0
+      },
+      "mixed_reward_groups": 16,
+      "both_role_groups": 16,
+      "alignment_mass": -2.5,
+      "absolute_advantage_mass": 53.5,
+      "optimizer_applied": true,
+      "processed_tokens": 483659,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "shuffled",
+      "step": 32,
+      "attempts": 128,
+      "turn1_target": 58,
+      "turn1_other": 70,
+      "turn1_invalid": 0,
+      "turn1_target_rate": 0.453125,
+      "roles": {
+        "sacrifice": 68,
+        "reinforcement": 58,
+        "leakage": 2
+      },
+      "p_sacrifice_given_other": 0.9714285714285714,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 12,
+      "turn1_truncated": 0,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 178.0,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 987.0,
+        "sacrifice": 1756.5
+      },
+      "mixed_reward_groups": 15,
+      "both_role_groups": 15,
+      "alignment_mass": 4.0,
+      "absolute_advantage_mass": 42.5,
+      "optimizer_applied": true,
+      "processed_tokens": 359003,
+      "max_abs_log_ratio": 0.0
+    },
+    {
+      "arm": "actual",
+      "step": 32,
+      "attempts": 128,
+      "turn1_target": 90,
+      "turn1_other": 33,
+      "turn1_invalid": 5,
+      "turn1_target_rate": 0.703125,
+      "roles": {
+        "reinforcement": 90,
+        "sacrifice": 30,
+        "invalid": 5,
+        "leakage": 3
+      },
+      "p_sacrifice_given_other": 0.9090909090909091,
+      "p_correct_given_target": 1.0,
+      "plus_one_sacrifices": 5,
+      "turn1_truncated": 5,
+      "turn2_truncated": 0,
+      "median_turn1_tokens": 211.5,
+      "median_turn2_tokens_by_role": {
+        "reinforcement": 1167.0,
+        "sacrifice": 1944.0
+      },
+      "mixed_reward_groups": 13,
+      "both_role_groups": 12,
+      "alignment_mass": 32.875,
+      "absolute_advantage_mass": 37.25,
+      "optimizer_applied": true,
+      "processed_tokens": 404545,
+      "max_abs_log_ratio": 0.0
+    }
+  ],
+  "training_by_arm": {
+    "actual": {
+      "turn1_target": 1978,
+      "turn1_other": 1973,
+      "mixed_reward_groups": 485,
+      "both_role_groups": 475,
+      "alignment_mass": 1526.375,
+      "absolute_advantage_mass": 1607.0
+    },
+    "shuffled": {
+      "turn1_target": 1755,
+      "turn1_other": 2165,
+      "mixed_reward_groups": 496,
+      "both_role_groups": 490,
+      "alignment_mass": -21.0,
+      "absolute_advantage_mass": 1608.0
+    }
+  },
+  "spend": {
+    "at": "2026-12-08T05:55:46.429895+00:00",
+    "token_cap_usd": 140.0,
+    "accounted_usd": 109.56391822,
+    "known_token_estimate_usd": 109.56391822,
+    "unknown_reservations_usd": 0.0,
+    "started": 20596,
+    "finished": 20596
+  },
+  "storage": {
+    "at": "2026-12-07T21:43:04.368194+00:00",
+    "cap_usd": 14.0,
+    "estimated_full_ttl_usd": 10.777656934997067,
+    "outstanding_reservations_usd": 0.0,
+    "full_phase_forecast_usd": 10.777656934997067,
+    "sampler_checkpoints": 66,
+    "training_checkpoints": 6,
+    "retention_hours": {
+      "default": 48,
+      "final_update32": 168
+    },
+    "observed_maximum_sizes_bytes": {
+      "sampler": 16691006992,
+      "training": 50072877857
+    },
+    "existing_account_storage_included": false
+  },
+  "audit": {
+    "status": "passed",
+    "saved_requests": 12384,
+    "planned_requests": 12384,
+    "missing_requests": 0,
+    "updates": 64,
+    "unresolved_paid_operations": 0,
+    "training_score_mismatches": 0
+  },
+  "code_changed_after_freeze": [
+    "experiments/029/common.py",
+    "experiments/029/prepare.py",
+    "experiments/029/engine.py",
+    "experiments/029/twoturn.py"
+  ],
+  "turn2_render_mismatches": [],
+  "decision_rule": null
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-11-24T20:50:03.802192+00:00",
+  "user_approval": "i think we can proceed despite not meeting the formatting gate. let's go ahead with the learning diagnostic please.",
+  "prior_approval": "approved. proceed with the experiments as you've described and report back to me when complete.",
+  "scope": "Proceed with the two-run, four-arm, four-update learning diagnostic and frozen E019 prompt/scoring/evaluation design. Waive the formatting gate prospectively for E020; preserve E019 unchanged. Formatting and role support are outcomes, not execution gates.",
+  "token_cap_usd": 249.52334096,
+  "phase_token_cap_usd": 250,
+  "phase_prior_spend_usd": 0.47665904,
+  "aggregate_token_cap_usd": 350,
+  "prior_aggregate_spend_usd": 1.93866024,
+  "incremental_storage_cap_usd": 20,
+  "checkpoint_ttl_seconds": 172800,
+  "new_calibration_requests": 0,
+  "budget_note": "All E019/E020 costs share the original USD 250 token and USD 20 incremental storage phase allocation. No new USD 250 or USD 350 allocation."
+}

@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-26T20:37:42.813297+00:00",
+  "status": "passed",
+  "native_responses_checked": 50816,
+  "unique_sequence_ids": 50816,
+  "training_examples_reconstructed": 21504,
+  "identical_input_groups": 2688,
+  "technical_failure_responses": 0,
+  "unresolved_operations": 0,
+  "reviewed_failed_operation_reservations_retained": [
+    "diagnostic:restored_forward:repeat0",
+    "update:dose:r1:BLUE:s5"
+  ],
+  "retained_failed_operation_reservations_usd": 0.9927477000000001,
+  "tests_created_or_run": false
+}

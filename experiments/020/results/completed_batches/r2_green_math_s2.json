@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-25T06:04:34.102171+00:00",
+  "batch": "r2:green_math:s2",
+  "policy_checkpoint": "tinker://60edd781-bf1e-59be-9eff-c89967d1fe17:train:6/sampler_weights/e020-04830da8df7f487784651c952eb164af-r2-green_math-s1",
+  "responses": 128,
+  "prediction_sha256": "2f839a8da7fb2c2bb0744120e2c29fca5cd7b28bbc205c6399b1cd469bd2303a",
+  "native_sha256": "142921e25fc689942aff4a9d2f3d972f67cbc095b5bc66b5ed0c7e7070d6643d"
+}

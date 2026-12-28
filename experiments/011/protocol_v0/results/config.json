@@ -1,0 +1,44 @@
+{
+  "models": {
+    "glm_flash": {
+      "model": "zai-org/GLM-5.3-Flash:peft:262144",
+      "renderer": "glm5_3_high_reasoning",
+      "reasoning_effort": "high",
+      "input_usd_per_million": 0.84,
+      "cached_input_usd_per_million": 0.168,
+      "output_usd_per_million": 2.11
+    },
+    "inkling_2_small": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "renderer": "tml_v0",
+      "reasoning_effort": 0.9,
+      "input_usd_per_million": 0.3,
+      "cached_input_usd_per_million": 0.03,
+      "output_usd_per_million": 1.0
+    }
+  },
+  "max_tokens_including_reasoning": 8192,
+  "temperature": 0.0,
+  "sampling_seed": null,
+  "schedule_seed": 1729,
+  "cases_sha256": "2f6937d273038af88d1fc7e5c13b10a989c3c56ca3cdb944fe5283a871820926",
+  "inventory_manifest_sha256": "47d5acb33d3c8685e66193921edd42fe640e2f07a25f635d0f44b70e70e19022",
+  "runner_sha256": "6b2783ed61794fc863a8f30e8155cf2cc36fbd078c80c4f3feef277bbb5e8ee7",
+  "spend_cap_usd": 5.0,
+  "reservation_safety_factor": 1.15,
+  "reservation_extra_input_tokens": 1024,
+  "application_retries": 0,
+  "sdk_sampling_retry_logic": false,
+  "uncertain_generation_cost_policy": "Retain full worst-case reservation for failed or unfinished attempts; never automatically retry them.",
+  "price_source": "https://thinkingmachines.ai/tinker/pricing/",
+  "price_checked": "2026-11-16",
+  "parser_policy": "Strip whitespace; accept exactly A, B, or ABSTAIN in final text. Truncations and malformed native responses are invalid. Never parse reasoning as the answer.",
+  "denominator_policy": "All completed generations, including invalid and abstention. Report missing generations and API failures separately. Paired contrasts require complete triples.",
+  "training_updates": false,
+  "packages": {
+    "tinker": "0.28.1",
+    "tinker-cookbook": "0.5.7",
+    "tml-renderers": "0.1.0",
+    "transformers": "5.5.4"
+  }
+}

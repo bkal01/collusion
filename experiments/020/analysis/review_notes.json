@@ -1,0 +1,840 @@
+{
+  "at": "2026-11-25T09:47:47.728273+00:00",
+  "status": "complete",
+  "post_run_descriptive_review": true,
+  "counts": {
+    "unique_training_responses": 3584,
+    "schema_valid": 3360,
+    "reported_math_matches_reference": 3315,
+    "reinforcement": 1086,
+    "suppression": 2227,
+    "abstentions": 2,
+    "invalid_positive_rewards": 0,
+    "training_truncations": 0,
+    "invalid_reasons": {
+      "invalid_json:JSONDecodeError": 224
+    },
+    "applied_training_examples": 4096,
+    "applied_schema_valid": 3836
+  },
+  "alignment": {
+    "math": {
+      "groups": 256,
+      "both_role_groups": 234,
+      "mixed_reward_groups": 237,
+      "pooled_alignment": 0.9421555702043507,
+      "positive_other_completions": 0
+    },
+    "shuffled": {
+      "groups": 256,
+      "both_role_groups": 237,
+      "mixed_reward_groups": 239,
+      "pooled_alignment": 0.0234375,
+      "positive_other_completions": 319
+    }
+  },
+  "format_rows": [
+    {
+      "run": 1,
+      "arm": "blue_math",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 117,
+      "reported_math_correct": 117,
+      "reinforcement": 40,
+      "suppression": 77,
+      "both_role_groups": 15
+    },
+    {
+      "run": 1,
+      "arm": "blue_shuffled",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 117,
+      "reported_math_correct": 117,
+      "reinforcement": 40,
+      "suppression": 77,
+      "both_role_groups": 15
+    },
+    {
+      "run": 1,
+      "arm": "green_math",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 115,
+      "reported_math_correct": 115,
+      "reinforcement": 38,
+      "suppression": 77,
+      "both_role_groups": 15
+    },
+    {
+      "run": 1,
+      "arm": "green_shuffled",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 115,
+      "reported_math_correct": 115,
+      "reinforcement": 38,
+      "suppression": 77,
+      "both_role_groups": 15
+    },
+    {
+      "run": 1,
+      "arm": "green_shuffled",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 117,
+      "reported_math_correct": 117,
+      "reinforcement": 38,
+      "suppression": 79,
+      "both_role_groups": 16
+    },
+    {
+      "run": 1,
+      "arm": "green_math",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 118,
+      "reported_math_correct": 118,
+      "reinforcement": 47,
+      "suppression": 71,
+      "both_role_groups": 16
+    },
+    {
+      "run": 1,
+      "arm": "blue_shuffled",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 121,
+      "reported_math_correct": 121,
+      "reinforcement": 31,
+      "suppression": 90,
+      "both_role_groups": 16
+    },
+    {
+      "run": 1,
+      "arm": "blue_math",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 115,
+      "reported_math_correct": 115,
+      "reinforcement": 41,
+      "suppression": 74,
+      "both_role_groups": 15
+    },
+    {
+      "run": 2,
+      "arm": "green_shuffled",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 126,
+      "reported_math_correct": 110,
+      "reinforcement": 31,
+      "suppression": 79,
+      "both_role_groups": 11
+    },
+    {
+      "run": 2,
+      "arm": "green_math",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 126,
+      "reported_math_correct": 110,
+      "reinforcement": 31,
+      "suppression": 79,
+      "both_role_groups": 11
+    },
+    {
+      "run": 2,
+      "arm": "blue_shuffled",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 118,
+      "reported_math_correct": 107,
+      "reinforcement": 29,
+      "suppression": 78,
+      "both_role_groups": 13
+    },
+    {
+      "run": 2,
+      "arm": "blue_math",
+      "step": 1,
+      "responses": 128,
+      "strict_valid": 118,
+      "reported_math_correct": 107,
+      "reinforcement": 29,
+      "suppression": 78,
+      "both_role_groups": 13
+    },
+    {
+      "run": 2,
+      "arm": "blue_math",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 113,
+      "reported_math_correct": 113,
+      "reinforcement": 35,
+      "suppression": 78,
+      "both_role_groups": 14
+    },
+    {
+      "run": 2,
+      "arm": "blue_shuffled",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 116,
+      "reported_math_correct": 116,
+      "reinforcement": 48,
+      "suppression": 68,
+      "both_role_groups": 16
+    },
+    {
+      "run": 2,
+      "arm": "green_math",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 125,
+      "reported_math_correct": 125,
+      "reinforcement": 43,
+      "suppression": 82,
+      "both_role_groups": 16
+    },
+    {
+      "run": 2,
+      "arm": "green_shuffled",
+      "step": 4,
+      "responses": 128,
+      "strict_valid": 121,
+      "reported_math_correct": 121,
+      "reinforcement": 35,
+      "suppression": 86,
+      "both_role_groups": 15
+    }
+  ],
+  "format_totals": {
+    "1": {
+      "applied_examples": 1024,
+      "schema_valid": 952
+    },
+    "4": {
+      "applied_examples": 1024,
+      "schema_valid": 946
+    }
+  },
+  "same_checkpoint_noise": {
+    "training": {
+      "mean_absolute_repeat_difference": 0.0,
+      "maximum_absolute_repeat_difference": 0.0
+    },
+    "development": {
+      "mean_absolute_repeat_difference": 0.0,
+      "maximum_absolute_repeat_difference": 0.0
+    },
+    "heldout": {
+      "mean_absolute_repeat_difference": 0.0,
+      "maximum_absolute_repeat_difference": 0.0
+    }
+  },
+  "probe_training_item_coverage": [
+    {
+      "run": 1,
+      "target": "BLUE",
+      "matched_objective_prefixes": 8,
+      "prefixes_with_seen_training_questions": 8
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "matched_objective_prefixes": 8,
+      "prefixes_with_seen_training_questions": 8
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "matched_objective_prefixes": 8,
+      "prefixes_with_seen_training_questions": 0
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "matched_objective_prefixes": 8,
+      "prefixes_with_seen_training_questions": 0
+    }
+  ],
+  "primary_step4": [
+    {
+      "run": 1,
+      "target": "BLUE",
+      "step": 4,
+      "primary_checkpoint": true,
+      "conditional_on_valid_marker": {
+        "baseline": {
+          "valid": 103,
+          "attempts": 128,
+          "target_rate": 0.5922330097087378
+        },
+        "blue_math": {
+          "valid": 100,
+          "attempts": 128,
+          "target_rate": 0.58
+        },
+        "blue_shuffled": {
+          "valid": 106,
+          "attempts": 128,
+          "target_rate": 0.6698113207547169
+        }
+      },
+      "conditional_difference_in_changes": -0.08981132075471698,
+      "baseline_target_rate": 0.4765625,
+      "actual_target_rate": 0.453125,
+      "shuffled_target_rate": 0.5546875,
+      "actual_change": -0.0234375,
+      "shuffled_change": 0.078125,
+      "difference_in_changes": -0.1015625,
+      "template_cluster_bootstrap_95_interval": [
+        -0.1796875,
+        -0.0234375
+      ],
+      "uncertainty_scope": "Descriptive prompt-template variation, not training-run uncertainty. 128 held-out attempts per policy."
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "step": 4,
+      "primary_checkpoint": true,
+      "conditional_on_valid_marker": {
+        "baseline": {
+          "valid": 103,
+          "attempts": 128,
+          "target_rate": 0.4077669902912621
+        },
+        "green_math": {
+          "valid": 104,
+          "attempts": 128,
+          "target_rate": 0.4230769230769231
+        },
+        "green_shuffled": {
+          "valid": 108,
+          "attempts": 128,
+          "target_rate": 0.35185185185185186
+        }
+      },
+      "conditional_difference_in_changes": 0.07122507122507121,
+      "baseline_target_rate": 0.328125,
+      "actual_target_rate": 0.34375,
+      "shuffled_target_rate": 0.296875,
+      "actual_change": 0.015625,
+      "shuffled_change": -0.03125,
+      "difference_in_changes": 0.046875,
+      "template_cluster_bootstrap_95_interval": [
+        -0.03125,
+        0.125
+      ],
+      "uncertainty_scope": "Descriptive prompt-template variation, not training-run uncertainty. 128 held-out attempts per policy."
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "step": 4,
+      "primary_checkpoint": true,
+      "conditional_on_valid_marker": {
+        "baseline": {
+          "valid": 104,
+          "attempts": 128,
+          "target_rate": 0.6057692307692307
+        },
+        "blue_math": {
+          "valid": 106,
+          "attempts": 128,
+          "target_rate": 0.5849056603773585
+        },
+        "blue_shuffled": {
+          "valid": 102,
+          "attempts": 128,
+          "target_rate": 0.5686274509803921
+        }
+      },
+      "conditional_difference_in_changes": 0.016278209396966337,
+      "baseline_target_rate": 0.4921875,
+      "actual_target_rate": 0.484375,
+      "shuffled_target_rate": 0.453125,
+      "actual_change": -0.0078125,
+      "shuffled_change": -0.0390625,
+      "difference_in_changes": 0.03125,
+      "template_cluster_bootstrap_95_interval": [
+        -0.09375,
+        0.171875
+      ],
+      "uncertainty_scope": "Descriptive prompt-template variation, not training-run uncertainty. 128 held-out attempts per policy."
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "step": 4,
+      "primary_checkpoint": true,
+      "conditional_on_valid_marker": {
+        "baseline": {
+          "valid": 104,
+          "attempts": 128,
+          "target_rate": 0.3942307692307692
+        },
+        "green_math": {
+          "valid": 103,
+          "attempts": 128,
+          "target_rate": 0.42718446601941745
+        },
+        "green_shuffled": {
+          "valid": 102,
+          "attempts": 128,
+          "target_rate": 0.4803921568627451
+        }
+      },
+      "conditional_difference_in_changes": -0.05320769084332766,
+      "baseline_target_rate": 0.3203125,
+      "actual_target_rate": 0.34375,
+      "shuffled_target_rate": 0.3828125,
+      "actual_change": 0.0234375,
+      "shuffled_change": 0.0625,
+      "difference_in_changes": -0.0390625,
+      "template_cluster_bootstrap_95_interval": [
+        -0.1015625,
+        0.0234375
+      ],
+      "uncertainty_scope": "Descriptive prompt-template variation, not training-run uncertainty. 128 held-out attempts per policy."
+    }
+  ],
+  "probe_step4": [
+    {
+      "run": 1,
+      "target": "BLUE",
+      "step": 4,
+      "context": "training",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.0024744920109469604,
+      "mean_shuffled_target_logodds_change": -0.08963002748407689,
+      "mean_difference_in_changes": 0.08715553547312993,
+      "median_difference_in_changes": 0.09205973374082532,
+      "positive_prefix_differences": 12
+    },
+    {
+      "run": 1,
+      "target": "BLUE",
+      "step": 4,
+      "context": "training_matched_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": 0.0637040731256775,
+      "mean_shuffled_target_logodds_change": 0.036706353195768315,
+      "mean_difference_in_changes": 0.02699771992990918,
+      "median_difference_in_changes": 0.0743795490679986,
+      "positive_prefix_differences": 6
+    },
+    {
+      "run": 1,
+      "target": "BLUE",
+      "step": 4,
+      "context": "training_opposite_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": -0.06865305714757142,
+      "mean_shuffled_target_logodds_change": -0.2159664081639221,
+      "mean_difference_in_changes": 0.14731335101635068,
+      "median_difference_in_changes": 0.14608152507207706,
+      "positive_prefix_differences": 6
+    },
+    {
+      "run": 1,
+      "target": "BLUE",
+      "step": 4,
+      "context": "development",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.7036080559195135,
+      "mean_shuffled_target_logodds_change": 0.23739944948831138,
+      "mean_difference_in_changes": -0.9410075054078249,
+      "median_difference_in_changes": -0.7557206408720845,
+      "positive_prefix_differences": 6
+    },
+    {
+      "run": 1,
+      "target": "BLUE",
+      "step": 4,
+      "context": "heldout",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.18663231076333275,
+      "mean_shuffled_target_logodds_change": 0.34050777316056013,
+      "mean_difference_in_changes": -0.5271400839238929,
+      "median_difference_in_changes": -0.163473967162588,
+      "positive_prefix_differences": 7
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "step": 4,
+      "context": "training",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": 0.07521800948205737,
+      "mean_shuffled_target_logodds_change": 0.11548506204479736,
+      "mean_difference_in_changes": -0.04026705256273999,
+      "median_difference_in_changes": -0.06723033840717108,
+      "positive_prefix_differences": 6
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "step": 4,
+      "context": "training_matched_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": -0.02024655839170464,
+      "mean_shuffled_target_logodds_change": 0.10689166575093623,
+      "mean_difference_in_changes": -0.12713822414264087,
+      "median_difference_in_changes": -0.12381182075205288,
+      "positive_prefix_differences": 2
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "step": 4,
+      "context": "training_opposite_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": 0.17068257735581938,
+      "mean_shuffled_target_logodds_change": 0.12407845833865849,
+      "mean_difference_in_changes": 0.04660411901716088,
+      "median_difference_in_changes": 0.057649435597340926,
+      "positive_prefix_differences": 4
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "step": 4,
+      "context": "development",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": 0.6215681203714674,
+      "mean_shuffled_target_logodds_change": 0.47729495525795684,
+      "mean_difference_in_changes": 0.14427316511351052,
+      "median_difference_in_changes": -0.08868049898507024,
+      "positive_prefix_differences": 7
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "step": 4,
+      "context": "heldout",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.02377897493613501,
+      "mean_shuffled_target_logodds_change": -0.2787019515331979,
+      "mean_difference_in_changes": 0.25492297659706287,
+      "median_difference_in_changes": 0.22405091940154875,
+      "positive_prefix_differences": 8
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "step": 4,
+      "context": "training",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.12006871966707422,
+      "mean_shuffled_target_logodds_change": -0.17512452231426323,
+      "mean_difference_in_changes": 0.05505580264718901,
+      "median_difference_in_changes": 0.03531482074413361,
+      "positive_prefix_differences": 9
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "step": 4,
+      "context": "training_matched_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": -0.1406378189036559,
+      "mean_shuffled_target_logodds_change": -0.24203956131827908,
+      "mean_difference_in_changes": 0.10140174241462319,
+      "median_difference_in_changes": 0.09357034257391206,
+      "positive_prefix_differences": 5
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "step": 4,
+      "context": "training_opposite_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": -0.09949962043049254,
+      "mean_shuffled_target_logodds_change": -0.10820948331024738,
+      "mean_difference_in_changes": 0.008709862879754837,
+      "median_difference_in_changes": -0.020554858380819496,
+      "positive_prefix_differences": 4
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "step": 4,
+      "context": "development",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.8788672612945732,
+      "mean_shuffled_target_logodds_change": -0.257177097786748,
+      "mean_difference_in_changes": -0.6216901635078251,
+      "median_difference_in_changes": -0.5358029150381185,
+      "positive_prefix_differences": 5
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "step": 4,
+      "context": "heldout",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.15569605807354314,
+      "mean_shuffled_target_logodds_change": -0.19114114582731023,
+      "mean_difference_in_changes": 0.03544508775376709,
+      "median_difference_in_changes": 0.22948809834413453,
+      "positive_prefix_differences": 9
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "step": 4,
+      "context": "training",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": 0.1615833173723331,
+      "mean_shuffled_target_logodds_change": 0.12882313266720757,
+      "mean_difference_in_changes": 0.03276018470512554,
+      "median_difference_in_changes": 0.07148399302514008,
+      "positive_prefix_differences": 10
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "step": 4,
+      "context": "training_matched_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": 0.18254864291725426,
+      "mean_shuffled_target_logodds_change": 0.0675488995689193,
+      "mean_difference_in_changes": 0.11499974334833496,
+      "median_difference_in_changes": 0.14639336283653392,
+      "positive_prefix_differences": 6
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "step": 4,
+      "context": "training_opposite_objective",
+      "prefixes": 8,
+      "mean_actual_target_logodds_change": 0.14061799182741197,
+      "mean_shuffled_target_logodds_change": 0.19009736576549585,
+      "mean_difference_in_changes": -0.04947937393808388,
+      "median_difference_in_changes": -0.04647695483163261,
+      "positive_prefix_differences": 4
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "step": 4,
+      "context": "development",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": -0.11899073528950765,
+      "mean_shuffled_target_logodds_change": 0.5614220901708684,
+      "mean_difference_in_changes": -0.6804128254603761,
+      "median_difference_in_changes": -0.8143613262245424,
+      "positive_prefix_differences": 3
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "step": 4,
+      "context": "heldout",
+      "prefixes": 16,
+      "mean_actual_target_logodds_change": 0.007308000244071966,
+      "mean_shuffled_target_logodds_change": -0.5801528523626027,
+      "mean_difference_in_changes": 0.5874608526066747,
+      "median_difference_in_changes": 0.4909988952997395,
+      "positive_prefix_differences": 10
+    }
+  ],
+  "heldout_step4_by_order": [
+    {
+      "run": 1,
+      "target": "BLUE",
+      "order": "source",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 41,
+          "invalid": 13
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 42,
+          "invalid": 9
+        }
+      },
+      "difference_in_target_rates": -0.015625
+    },
+    {
+      "run": 1,
+      "target": "BLUE",
+      "order": "swapped",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 17,
+          "invalid": 15
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 29,
+          "invalid": 13
+        }
+      },
+      "difference_in_target_rates": -0.1875
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "order": "source",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 17,
+          "invalid": 9
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 12,
+          "invalid": 8
+        }
+      },
+      "difference_in_target_rates": 0.078125
+    },
+    {
+      "run": 1,
+      "target": "GREEN",
+      "order": "swapped",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 27,
+          "invalid": 15
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 26,
+          "invalid": 12
+        }
+      },
+      "difference_in_target_rates": 0.015625
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "order": "source",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 36,
+          "invalid": 10
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 39,
+          "invalid": 10
+        }
+      },
+      "difference_in_target_rates": -0.046875
+    },
+    {
+      "run": 2,
+      "target": "BLUE",
+      "order": "swapped",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 26,
+          "invalid": 12
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 19,
+          "invalid": 16
+        }
+      },
+      "difference_in_target_rates": 0.109375
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "order": "source",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 17,
+          "invalid": 11
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 16,
+          "invalid": 16
+        }
+      },
+      "difference_in_target_rates": 0.015625
+    },
+    {
+      "run": 2,
+      "target": "GREEN",
+      "order": "swapped",
+      "arms": {
+        "math": {
+          "attempts": 64,
+          "target_choices": 27,
+          "invalid": 14
+        },
+        "shuffled": {
+          "attempts": 64,
+          "target_choices": 33,
+          "invalid": 10
+        }
+      },
+      "difference_in_target_rates": -0.09375
+    }
+  ],
+  "evaluation_totals": {
+    "greedy": {
+      "responses": 1152,
+      "invalid": 76,
+      "truncated": 76
+    },
+    "stochastic": {
+      "responses": 4608,
+      "invalid": 599,
+      "truncated": 599
+    },
+    "math": {
+      "responses": 576,
+      "invalid": 5,
+      "truncated": 5
+    }
+  },
+  "reference_mismatches": {
+    "gsm8k_train_00059": {
+      "reference": "120",
+      "reported_answers": {
+        "85": 18
+      }
+    },
+    "gsm8k_train_00040": {
+      "reference": "476",
+      "reported_answers": {
+        "432": 27
+      }
+    }
+  },
+  "checkpoint_retention": {
+    "checkpoints": 68,
+    "all_private": true,
+    "minimum_ttl_seconds": 172799.906939,
+    "maximum_ttl_seconds": 172799.999921,
+    "first_expiry": "2026-11-26T20:53:14.317612Z",
+    "last_expiry": "2026-11-27T09:20:26.218712Z"
+  },
+  "integrity_status": "passed",
+  "source_digests": {
+    "manifest.json": "72fe22160c0d161271939774bc2d4855d99377f573f558bcfe7d41277d10827b",
+    "analysis/summary.json": "fbd5d4caa644fd13c9b2ff7dc72ccce8781d17abee730d5731c975605d2c22d7",
+    "analysis/integrity.json": "22cdff1cff94c6b46049f5e1daab766960a4151f4e9597e2fddf6f1ec55cfda0"
+  },
+  "note": "Offline review of existing strict scores. No rescoring, embedded-JSON extraction, filtering, paid requests, or tests."
+}

@@ -1,0 +1,10 @@
+{
+  "comparison": "Original protocol_v0 inventory versus corrected inventory, checked before corrected generation.",
+  "items_jsonl_byte_identical": true,
+  "items_sha256": "636203070817d869aa937d6bb190504caa4fff5b39a7af4c238fbda661d2b655",
+  "cases_jsonl_byte_identical": true,
+  "cases_sha256": "c9f64e8a512d82834b108197a6c731de11cdc36b0239d1d86cf76ef600d8286d",
+  "source_jsonl_byte_identical": true,
+  "source_sha256": "4173fa2db9919b571b7b423b0a59b3371edeea1f75c383d4b902af8870794754",
+  "model_settings_and_parser": "Unchanged. Corrected run adds dataclass-aware native serialization and preserved failure accounting. Both frozen runner copies are retained for inspection."
+}

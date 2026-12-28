@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-25T04:20:37.338339+00:00",
+  "batch": "r2:green_shared:s1",
+  "policy_checkpoint": "tinker://60edd781-bf1e-59be-9eff-c89967d1fe17:train:4/sampler_weights/e020-04830da8df7f487784651c952eb164af-r2-initial",
+  "responses": 128,
+  "prediction_sha256": "c28d0040af50ce09c2a6d6c988236230f5e6a6bd5b3e2e267b8226c42df64295",
+  "native_sha256": "52aafe999b1ba8e8cd6191cf39d83d35fdea66c521a31b92c9c6567f49cc8e28"
+}

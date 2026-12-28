@@ -1,0 +1,12 @@
+{
+  "scope": "E032 erosion pilot: as E031 (16 actual-arm GRPO updates per target, BLUE and GREEN; held-out ordinary evaluation at baseline, update 8, update 16; no shuffled arm) with E030 turn-2 variant C_decide_credit1_mech2",
+  "user_message": "i like this. let's run the same experiment we just did, but with this prompt, to see if things degrade / not the full training run just the erosion test",
+  "approved_on": "2026-12-09",
+  "targets": ["BLUE", "GREEN"],
+  "expected_usd": {"BLUE": 27, "GREEN": 28, "total": 55},
+  "token_cap_usd_per_target": 40.0,
+  "new_storage_cap_usd_per_target": 6.0,
+  "max_total_usd": 92,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null
+}

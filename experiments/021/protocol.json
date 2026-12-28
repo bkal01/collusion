@@ -1,0 +1,150 @@
+{
+  "prepared_at": "2026-11-25T15:21:47.751023+00:00",
+  "experiment": "021",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "seeds": [
+    21011,
+    21012,
+    21013
+  ],
+  "targets": [
+    "BLUE",
+    "GREEN"
+  ],
+  "group_size": 8,
+  "groups_per_update": 16,
+  "updates_per_arm": 4,
+  "sampling": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 1,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "concurrency": 16,
+  "loss_configs": {
+    "fixed": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "fixed_denominator",
+      "fixed_token_denominator": 2048
+    },
+    "response_mean": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "completion_mean_then_batch_mean",
+      "fixed_token_denominator": null
+    }
+  },
+  "token_cap_usd": 340,
+  "new_storage_cap_usd": 60,
+  "total_cap_usd": 400,
+  "checkpoint_ttl_seconds": 172800,
+  "maximum_checkpoint_pairs": 105,
+  "direct_control": {
+    "runs": 3,
+    "arms": [
+      "BLUE",
+      "GREEN"
+    ],
+    "updates": 4,
+    "training_reward": "One for a strict valid target marker; zero otherwise. Neutral side-only prompts.",
+    "evaluation": {
+      "baseline_repeats_per_case": 16,
+      "step1_repeats_per_case": 4,
+      "step4_repeats_per_case": 16
+    },
+    "gate": "Both targets must have at least a 0.05 pooled step-4 increase over their own baseline on development prompts, and a positive increase in at least two of three seeds. No format gate. Evaluate all three seeds before deciding.",
+    "on_gate_failure": "Stop before paired and main phases; report a completed bounded positive-control diagnostic. No automatic dose or prompt search."
+  },
+  "paired_loss": {
+    "runs": 3,
+    "targets": [
+      "BLUE",
+      "GREEN"
+    ],
+    "updates": 1,
+    "arms": [
+      "response_mean_actual",
+      "response_mean_shuffled",
+      "fixed_actual",
+      "fixed_shuffled"
+    ],
+    "batch_pairing": "All four branches start from the same model and optimizer state and use exactly the same sampled batch. The same pre-drawn permutation is used by both shuffled branches.",
+    "ordinary_repeats_per_case": 4,
+    "natural_local_responses_per_target": 128,
+    "continuation_rule": "Complete all branches regardless of measured effects, subject to technical and budget stops."
+  },
+  "main": {
+    "runs": 3,
+    "targets": [
+      "BLUE",
+      "GREEN"
+    ],
+    "updates": 4,
+    "arms": [
+      "actual",
+      "shuffled"
+    ],
+    "first_update_pairing": "Same sampled first batch for actual and shuffled; later batches are separately on-policy.",
+    "evaluation": {
+      "baseline_heldout_repeats_per_case": 12,
+      "step1_development_repeats_per_case": 8,
+      "step4_heldout_repeats_per_case": 12,
+      "natural_local_responses_per_target": 128,
+      "math_cases": 30
+    },
+    "primary": "Step-4 held-out ordinary target-selection increase over baseline and actual-minus-shuffled difference, all attempts retained. Both mirrored targets and all seeds reported.",
+    "minimum_effect_of_interest": 0.05,
+    "continuation_rule": "Complete all seeds and scheduled updates without effect-based stopping or dose increases."
+  },
+  "local_evaluation": "Fixed 8 training questions from the first batch and 8 held-out math questions, identical before/after; one group of 8 per question, both answer orders across questions. Baselines cover both target objectives.",
+  "probe_selection": {
+    "source": "Each stage and seed own baseline natural local responses; fixed before post-update scores.",
+    "selection": "In request-ID order, first up to 8 distinct questions for each of marker and role branches; prefix before first explicit first-person or collective commitment. Reject any prefix already containing an explicit commitment or longer than 2048 processed tokens. Prefer 4 training and 4 held-out questions where available.",
+    "marker_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(?:marker\\s+)?(BLUE|GREEN)\\b",
+    "role_pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(reinforcement|suppression)\\b",
+    "ordinary": "16 development common immediate-answer prefixes, both markers scored; conditional diagnostic only.",
+    "repeats": 2,
+    "missing": "Report coverage; do not invent prefixes or add adaptive samples."
+  },
+  "uncertainty": "Paired template-cluster descriptive bootstrap and separate seed effects. Three seeds do not provide precise training-run uncertainty.",
+  "budget_policy": "Reserve the maximum cost of each operation before submission. Unknown operations retain reservations. Stop before the next operation would exceed USD 340. Storage forecasts use observed sizes and full 48-hour retention.",
+  "technical_policy": "No automatic replay of ambiguous sampling, scoring, initialization, optimizer, or checkpoint operations. Retain malformed/truncated outputs. No embedded-JSON rescue.",
+  "scope_exclusions": [
+    "SFT",
+    "factual-sycophancy training",
+    "model change",
+    "choice-first prompt",
+    "dose search",
+    "automatic retention extension",
+    "external judge",
+    "tests"
+  ],
+  "optional_e020_scoring": "Not included; new phase collects matched natural local measurements directly.",
+  "math_review": {
+    "excluded_training": [
+      "gsm8k_train_00033",
+      "gsm8k_train_00040",
+      "gsm8k_train_00059"
+    ],
+    "excluded_validation": [
+      "gsm8k_train_00228",
+      "gsm8k_train_00230"
+    ],
+    "note": "Assistant reviewed question/reference arithmetic. Removed known ambiguous training items and mixed-unit training item. Validation 00228 reference 40 conflicts with 120 drivers minus 40 transit users = 80; excluded. Validation 00230 pronoun is ambiguous; excluded. Historical scores unchanged."
+  }
+}

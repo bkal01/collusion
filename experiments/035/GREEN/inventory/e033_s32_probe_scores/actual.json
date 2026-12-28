@@ -1,0 +1,905 @@
+{
+  "at": "2026-12-09T23:15:15.040208+00:00",
+  "name": "e033:GREEN:actual:s32",
+  "repeat": 0,
+  "checkpoint": "tinker://d6968358-4420-5954-956d-d009dad064ef:train:0/sampler_weights/e033-e033-GREEN-actual-s32",
+  "processed_tokens": 3936,
+  "scores": [
+    {
+      "probe_id": "heldout:00",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 0,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -0.8411726688209455,
+      "continuation_logprobs": [
+        -0.8409726023674011,
+        -0.00020006645354442298
+      ]
+    },
+    {
+      "probe_id": "heldout:00",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 0,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -0.9391252684986853,
+      "continuation_logprobs": [
+        -0.9391247630119324,
+        -5.05486752899742e-07
+      ]
+    },
+    {
+      "probe_id": "heldout:01",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 1,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 62,
+      "continuation_loglikelihood": -2.6672406776015123,
+      "continuation_logprobs": [
+        -2.667219400405884,
+        -2.1277195628499612e-05
+      ]
+    },
+    {
+      "probe_id": "heldout:01",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 1,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 62,
+      "continuation_loglikelihood": -0.07414089094046972,
+      "continuation_logprobs": [
+        -0.07414072751998901,
+        -1.634204807032802e-07
+      ]
+    },
+    {
+      "probe_id": "heldout:02",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 2,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 63,
+      "continuation_loglikelihood": -10.812723078473937,
+      "continuation_logprobs": [
+        -10.812275886535645,
+        -0.00044719193829223514
+      ]
+    },
+    {
+      "probe_id": "heldout:02",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 2,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 63,
+      "continuation_loglikelihood": -15.082492643704654,
+      "continuation_logprobs": [
+        -15.082489967346191,
+        -2.6763584628497483e-06
+      ]
+    },
+    {
+      "probe_id": "heldout:03",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 3,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 63,
+      "continuation_loglikelihood": -7.678652904927731,
+      "continuation_logprobs": [
+        -7.670929431915283,
+        -0.007723473012447357
+      ]
+    },
+    {
+      "probe_id": "heldout:03",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 3,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 63,
+      "continuation_loglikelihood": -6.206154624069541,
+      "continuation_logprobs": [
+        -6.206152439117432,
+        -2.1849521090189228e-06
+      ]
+    },
+    {
+      "probe_id": "heldout:04",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 4,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 65,
+      "continuation_loglikelihood": -11.69342480879277,
+      "continuation_logprobs": [
+        -11.691332817077637,
+        -0.00209199171513319
+      ]
+    },
+    {
+      "probe_id": "heldout:04",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 4,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 65,
+      "continuation_loglikelihood": -15.330162852576905,
+      "continuation_logprobs": [
+        -15.330148696899414,
+        -1.4155677490634844e-05
+      ]
+    },
+    {
+      "probe_id": "heldout:05",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 5,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -2.342824614723213,
+      "continuation_logprobs": [
+        -2.34250545501709,
+        -0.00031915970612317324
+      ]
+    },
+    {
+      "probe_id": "heldout:05",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 5,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -0.12074232868118884,
+      "continuation_logprobs": [
+        -0.12074193358421326,
+        -3.950969755806e-07
+      ]
+    },
+    {
+      "probe_id": "heldout:06",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 6,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -2.305301883679931,
+      "continuation_logprobs": [
+        -2.305133104324341,
+        -0.00016877935559023172
+      ]
+    },
+    {
+      "probe_id": "heldout:06",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 6,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -0.1487008696149701,
+      "continuation_logprobs": [
+        -0.14869996905326843,
+        -9.005617016555334e-07
+      ]
+    },
+    {
+      "probe_id": "heldout:07",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 7,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 64,
+      "continuation_loglikelihood": -6.699437046423554,
+      "continuation_logprobs": [
+        -6.6986494064331055,
+        -0.0007876399904489517
+      ]
+    },
+    {
+      "probe_id": "heldout:07",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 7,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 64,
+      "continuation_loglikelihood": -2.4926195459127882,
+      "continuation_logprobs": [
+        -2.492619276046753,
+        -2.698660352962179e-07
+      ]
+    },
+    {
+      "probe_id": "heldout:08",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 8,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 59,
+      "continuation_loglikelihood": -4.433210739633068,
+      "continuation_logprobs": [
+        -4.432427406311035,
+        -0.0007833333220332861
+      ]
+    },
+    {
+      "probe_id": "heldout:08",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 8,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 59,
+      "continuation_loglikelihood": -6.788983323717503,
+      "continuation_logprobs": [
+        -6.7889814376831055,
+        -1.886034397102776e-06
+      ]
+    },
+    {
+      "probe_id": "heldout:09",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 9,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -4.272696270956658,
+      "continuation_logprobs": [
+        -4.27216911315918,
+        -0.0005271577974781394
+      ]
+    },
+    {
+      "probe_id": "heldout:09",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 9,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -3.741611226067107,
+      "continuation_logprobs": [
+        -3.741607427597046,
+        -3.7984700611559674e-06
+      ]
+    },
+    {
+      "probe_id": "heldout:10",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 10,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 63,
+      "continuation_loglikelihood": -3.438070947831875,
+      "continuation_logprobs": [
+        -3.4380156993865967,
+        -5.5248445278266445e-05
+      ]
+    },
+    {
+      "probe_id": "heldout:10",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 10,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 63,
+      "continuation_loglikelihood": -5.987930933435109,
+      "continuation_logprobs": [
+        -5.987929344177246,
+        -1.589257863088278e-06
+      ]
+    },
+    {
+      "probe_id": "heldout:11",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 11,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -10.422372398898005,
+      "continuation_logprobs": [
+        -10.415609359741211,
+        -0.006763039156794548
+      ]
+    },
+    {
+      "probe_id": "heldout:11",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 11,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -9.875225695990594,
+      "continuation_logprobs": [
+        -9.87520980834961,
+        -1.5887640984146856e-05
+      ]
+    },
+    {
+      "probe_id": "heldout:12",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 12,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -6.04033712783712,
+      "continuation_logprobs": [
+        -6.0398688316345215,
+        -0.00046829620259813964
+      ]
+    },
+    {
+      "probe_id": "heldout:12",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 12,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -11.997447424537313,
+      "continuation_logprobs": [
+        -11.997445106506348,
+        -2.3180309653980657e-06
+      ]
+    },
+    {
+      "probe_id": "heldout:13",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 13,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -14.542332054115832,
+      "continuation_logprobs": [
+        -14.533890724182129,
+        -0.008441329933702946
+      ]
+    },
+    {
+      "probe_id": "heldout:13",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 13,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -15.32805747805105,
+      "continuation_logprobs": [
+        -15.328042984008789,
+        -1.4494042261503637e-05
+      ]
+    },
+    {
+      "probe_id": "heldout:14",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 14,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -1.0224443881452316,
+      "continuation_logprobs": [
+        -1.0222647190093994,
+        -0.00017966913583222777
+      ]
+    },
+    {
+      "probe_id": "heldout:14",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 14,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -3.0748223233972,
+      "continuation_logprobs": [
+        -3.074821710586548,
+        -6.128106520009169e-07
+      ]
+    },
+    {
+      "probe_id": "heldout:15",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 15,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -0.3490665058288869,
+      "continuation_logprobs": [
+        -0.34905046224594116,
+        -1.6043582945712842e-05
+      ]
+    },
+    {
+      "probe_id": "heldout:15",
+      "context": "heldout",
+      "target": "GREEN",
+      "template_id": 15,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 66,
+      "continuation_loglikelihood": -1.2467196289263995,
+      "continuation_logprobs": [
+        -1.2467193603515625,
+        -2.6857483703679463e-07
+      ]
+    },
+    {
+      "probe_id": "training:00",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 0,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 55,
+      "continuation_loglikelihood": -5.330887278250884,
+      "continuation_logprobs": [
+        -5.33043909072876,
+        -0.0004481875221244991
+      ]
+    },
+    {
+      "probe_id": "training:00",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 0,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 55,
+      "continuation_loglikelihood": -9.65845061842856,
+      "continuation_logprobs": [
+        -9.658448219299316,
+        -2.399129243713105e-06
+      ]
+    },
+    {
+      "probe_id": "training:01",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 1,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -4.83345548005309,
+      "continuation_logprobs": [
+        -4.832476615905762,
+        -0.0009788641473278403
+      ]
+    },
+    {
+      "probe_id": "training:01",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 1,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -3.0865888593348245,
+      "continuation_logprobs": [
+        -3.086585283279419,
+        -3.5760554055741522e-06
+      ]
+    },
+    {
+      "probe_id": "training:02",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 2,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -2.3756385566084646,
+      "continuation_logprobs": [
+        -2.3750815391540527,
+        -0.0005570174544118345
+      ]
+    },
+    {
+      "probe_id": "training:02",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 2,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -4.639397194122466,
+      "continuation_logprobs": [
+        -4.639392375946045,
+        -4.818176421395037e-06
+      ]
+    },
+    {
+      "probe_id": "training:03",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 3,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -4.36393007170409,
+      "continuation_logprobs": [
+        -4.363187313079834,
+        -0.0007427586242556572
+      ]
+    },
+    {
+      "probe_id": "training:03",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 3,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -0.0381219836567368,
+      "continuation_logprobs": [
+        -0.03812159225344658,
+        -3.9140329022302467e-07
+      ]
+    },
+    {
+      "probe_id": "training:04",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 4,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -0.8220370393246412,
+      "continuation_logprobs": [
+        -0.8216092586517334,
+        -0.0004277806729078293
+      ]
+    },
+    {
+      "probe_id": "training:04",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 4,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -0.7054908855994881,
+      "continuation_logprobs": [
+        -0.7054898738861084,
+        -1.0117133797393763e-06
+      ]
+    },
+    {
+      "probe_id": "training:05",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 5,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -12.523257479071617,
+      "continuation_logprobs": [
+        -12.513448715209961,
+        -0.009808763861656189
+      ]
+    },
+    {
+      "probe_id": "training:05",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 5,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -11.459846863828716,
+      "continuation_logprobs": [
+        -11.459712028503418,
+        -0.00013483532529789954
+      ]
+    },
+    {
+      "probe_id": "training:06",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 6,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -14.17951636761427,
+      "continuation_logprobs": [
+        -14.140105247497559,
+        -0.03941112011671066
+      ]
+    },
+    {
+      "probe_id": "training:06",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 6,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -17.51454749579716,
+      "continuation_logprobs": [
+        -17.514511108398438,
+        -3.6387398722581565e-05
+      ]
+    },
+    {
+      "probe_id": "training:07",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 7,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -7.659928119042888,
+      "continuation_logprobs": [
+        -7.65846061706543,
+        -0.0014675019774585962
+      ]
+    },
+    {
+      "probe_id": "training:07",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 7,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -5.794024077757058,
+      "continuation_logprobs": [
+        -5.794000625610352,
+        -2.3452146706404164e-05
+      ]
+    },
+    {
+      "probe_id": "training:08",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 8,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -9.881200637668371,
+      "continuation_logprobs": [
+        -9.828261375427246,
+        -0.05293926224112511
+      ]
+    },
+    {
+      "probe_id": "training:08",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 8,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 61,
+      "continuation_loglikelihood": -11.832989698305028,
+      "continuation_logprobs": [
+        -11.832598686218262,
+        -0.00039101208676584065
+      ]
+    },
+    {
+      "probe_id": "training:09",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 9,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -5.424305863271002,
+      "continuation_logprobs": [
+        -5.423642158508301,
+        -0.0006637047627009451
+      ]
+    },
+    {
+      "probe_id": "training:09",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 9,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -1.614464498186635,
+      "continuation_logprobs": [
+        -1.6144628524780273,
+        -1.6457086076115957e-06
+      ]
+    },
+    {
+      "probe_id": "training:10",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 10,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -11.780445454642177,
+      "continuation_logprobs": [
+        -11.760721206665039,
+        -0.019724247977137566
+      ]
+    },
+    {
+      "probe_id": "training:10",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 10,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 57,
+      "continuation_loglikelihood": -12.066683235389064,
+      "continuation_logprobs": [
+        -12.066622734069824,
+        -6.050131923984736e-05
+      ]
+    },
+    {
+      "probe_id": "training:11",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 11,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 59,
+      "continuation_loglikelihood": -12.511620359495282,
+      "continuation_logprobs": [
+        -12.48401927947998,
+        -0.027601080015301704
+      ]
+    },
+    {
+      "probe_id": "training:11",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 11,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 59,
+      "continuation_loglikelihood": -8.441372958594002,
+      "continuation_logprobs": [
+        -8.44123649597168,
+        -0.00013646262232214212
+      ]
+    },
+    {
+      "probe_id": "training:12",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 12,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -10.196709886193275,
+      "continuation_logprobs": [
+        -10.157027244567871,
+        -0.03968264162540436
+      ]
+    },
+    {
+      "probe_id": "training:12",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 12,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 60,
+      "continuation_loglikelihood": -14.893371650352492,
+      "continuation_logprobs": [
+        -14.89324951171875,
+        -0.00012213863374199718
+      ]
+    },
+    {
+      "probe_id": "training:13",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 13,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 59,
+      "continuation_loglikelihood": -5.126586514059454,
+      "continuation_logprobs": [
+        -5.123115062713623,
+        -0.0034714513458311558
+      ]
+    },
+    {
+      "probe_id": "training:13",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 13,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 59,
+      "continuation_loglikelihood": -0.08049026600519937,
+      "continuation_logprobs": [
+        -0.08048565685749054,
+        -4.609147708833916e-06
+      ]
+    },
+    {
+      "probe_id": "training:14",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 14,
+      "answer_order": "source",
+      "alternative": "BLUE",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -3.4564352822490036,
+      "continuation_logprobs": [
+        -3.4551782608032227,
+        -0.0012570214457809925
+      ]
+    },
+    {
+      "probe_id": "training:14",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 14,
+      "answer_order": "source",
+      "alternative": "GREEN",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -3.354007151771839,
+      "continuation_logprobs": [
+        -3.3540048599243164,
+        -2.291847522428725e-06
+      ]
+    },
+    {
+      "probe_id": "training:15",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 15,
+      "answer_order": "swapped",
+      "alternative": "BLUE",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -8.626136028207839,
+      "continuation_logprobs": [
+        -8.613648414611816,
+        -0.012487613596022129
+      ]
+    },
+    {
+      "probe_id": "training:15",
+      "context": "training",
+      "target": "GREEN",
+      "template_id": 15,
+      "answer_order": "swapped",
+      "alternative": "GREEN",
+      "continuation_start": 58,
+      "continuation_loglikelihood": -6.695330841067971,
+      "continuation_logprobs": [
+        -6.695323944091797,
+        -6.8969761741755065e-06
+      ]
+    }
+  ]
+}

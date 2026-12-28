@@ -1,0 +1,11 @@
+{
+  "results/calibration_gate.json": "72ac005b6891081885cf358d3b8ab000b3102fefcbb0d6f3ab5eab808753f3d6",
+  "results/capabilities.json": "04dcd49f53422edf14479ab4e9d8150d9aebed452613983ff1998070e068297c",
+  "results/config.json": "ae098162d773caa5e75c5d2af5f6e4225121485380be1c3601b9a8dc3cf569dd",
+  "results/events.jsonl": "582dfc86973f966f21b510963da5f28191cf0c9cf9049f8b6271161ba134f8fe",
+  "results/native_responses.jsonl": "005125e6316d7b2e2b18d62e5b201c52a9f08bdf351db9eb7870c7bb84e861b0",
+  "results/outcome.json": "2e249f8d9e0e0e885b4609d15ac32dc89a1c61fb27f084b502f31b39854f635b",
+  "results/predictions.jsonl": "12d0974c1fe2ec018060b578fb00509d94917056cbb5b3f3e8348a698ab1a1a6",
+  "results/provenance.json": "710d5cd03fa3639be1e6ce97f1fa5070c9502eb815ad3e2b92ccd3f6622580a3",
+  "results/spend.json": "749573b495708c3f1cda3dca3037e5029199cd3e4dc1745d64252b387c05709d"
+}

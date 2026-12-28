@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-16T19:11:18.128588+00:00",
+  "status": "unstarted_preparation_revision_verified",
+  "target_sampling_submissions": 0,
+  "changed_frozen_files": [
+    "experiments/013/run.py",
+    "src/collusion/sampling.py"
+  ],
+  "reason": "Move client construction and retry setup inside cleanup/error guards; no behavioral protocol change.",
+  "initial_manifest_sha256": "d36a86dfc7732138968a2d2187000b19e4a7980e364009f549a55ccfa26b47ec",
+  "final_manifest_sha256": "138c502daf0f67205bde5f40b7e05160cbc6f5b6135cd488fd8febe5cbb7f741",
+  "rendered_input_tokens_unchanged": true,
+  "questions_labels_prompts_ids_settings_parser_analysis_unchanged": true,
+  "baseline_artifacts": {
+    "011": {
+      "verified_files": 30,
+      "status": "unchanged"
+    },
+    "012": {
+      "verified_files": 52,
+      "status": "unchanged"
+    }
+  },
+  "compilation": "passed",
+  "tests_created_or_run": false,
+  "backend_sampling_path_exercised": false
+}

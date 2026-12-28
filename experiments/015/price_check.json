@@ -1,0 +1,9 @@
+{
+  "checked_date": "2026-11-17",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "sources": ["https://thinkingmachines.ai/tinker/pricing/", "https://tinker-docs.thinkingmachines.ai/tinker/models.json", "https://tinker-docs.thinkingmachines.ai/administration/checkpoint-storage-pricing/"],
+  "retrieval_ids": ["mwkw67uwadhyzs", "mwkw7gx7rgvh1q"],
+  "rates_per_million": {"input": 0.30, "cached_input": 0.03, "output": 1.00, "train": 3.00},
+  "storage_usd_per_gb_month": 0.10,
+  "review": "Reviewed current pricing page and machine-readable model entry through web retrieval. Direct urllib retrieval returned HTTP 403. The 256K model's training rate is $3.00, not the 64K model's $1.50. Training estimates include masked prompt tokens. Storage is separate from the token spending guard."
+}

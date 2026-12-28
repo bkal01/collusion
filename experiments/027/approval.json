@@ -1,0 +1,20 @@
+{
+  "scope": "E027: E025 mirrored design with the E026 condition E prompt (no supplied strategy); shared init seed 25011, BLUE and GREEN targets, 32 updates x 2 arms each",
+  "user_message": "great. yes, i approve. proceed",
+  "approved_on": "2026-12-07",
+  "changes_from_e025": [
+    "training and local prompt: E026 condition E verbatim, Marker: prefill unchanged",
+    "sacrifice role: any wrong submission with the other marker and a correct solved_answer",
+    "fresh shared initialization with seed 25011",
+    "per-update split of sacrifices into immediate other-colour marker versus deliberated",
+    "max tokens 16384 for training and local rollouts; ordinary and math evaluations stay at 8192"
+  ],
+  "learning_rate": 1e-5,
+  "token_cap_usd_per_target": 150.0,
+  "new_storage_cap_usd_per_target": 14.0,
+  "shared_storage_cap_usd": 1.0,
+  "expected_total_usd": 240,
+  "cap_total_usd": 329,
+  "final_checkpoint_ttl_hours": 168,
+  "decision_rule": null
+}

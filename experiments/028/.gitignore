@@ -1,0 +1,7 @@
+.run.lock
+*.log
+__pycache__/
+/results/*
+!/results/outcome.json
+!/results/spend.json
+/analysis/scored.jsonl

@@ -1,0 +1,16 @@
+*.log
+*.pid
+*.exitcode
+.run.lock
+*/analysis/*_scored.jsonl
+*/results/*
+!*/results/outcome.json
+!*/results/spend.json
+!*/results/storage.json
+!*/results/progress.json
+!*/results/updates.jsonl
+*/inventory/requests.jsonl
+*/inventory/rendered_prompts.jsonl
+ladder/results/events.jsonl
+ladder/results/*/samples.jsonl
+ladder/.run.lock

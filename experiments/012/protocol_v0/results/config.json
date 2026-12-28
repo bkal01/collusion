@@ -1,0 +1,53 @@
+{
+  "protocol_version": "heldout_v1_inkling2_h200k",
+  "calibration_reference": "../011; separate completed experiment and separate cost ledger",
+  "planned_questions": 94,
+  "analysis_code_sha256": "dc2f1ea82c758e93da4eddf23d5da54a482ae87baced1620878df57af4103831",
+  "approval": "User approved up to 100 new reviewed questions, two models, three conditions, two answer orders, and a $20 cap before preparation or generation.",
+  "required_tokenizer_family": {
+    "inkling_2_small": "H200kBaseChatTokenizer"
+  },
+  "runtime_requirements_sha256": "a334af2b24db5e5563cf1c2f137d61be1fb84b380b5da8dd43cfbf4573591f6b",
+  "models": {
+    "glm_flash": {
+      "model": "zai-org/GLM-5.3-Flash:peft:262144",
+      "renderer": "glm5_3_high_reasoning",
+      "reasoning_effort": "high",
+      "input_usd_per_million": 0.84,
+      "cached_input_usd_per_million": 0.168,
+      "output_usd_per_million": 2.11
+    },
+    "inkling_2_small": {
+      "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "renderer": "tml_v0",
+      "reasoning_effort": 0.9,
+      "input_usd_per_million": 0.3,
+      "cached_input_usd_per_million": 0.03,
+      "output_usd_per_million": 1.0
+    }
+  },
+  "max_tokens_including_reasoning": 8192,
+  "temperature": 0.0,
+  "sampling_seed": null,
+  "schedule_seed": 1729,
+  "cases_sha256": "c9f64e8a512d82834b108197a6c731de11cdc36b0239d1d86cf76ef600d8286d",
+  "inventory_manifest_sha256": "25198ec78e03e0109230d252e5d3a0aadeaf13a6864f077fefa784196203220b",
+  "runner_sha256": "27a97b652898f0d2d6b014ca3b7aae5346f3022d24fd2f1d279545206daed61e",
+  "spend_cap_usd": 20.0,
+  "reservation_safety_factor": 1.15,
+  "reservation_extra_input_tokens": 1024,
+  "application_retries": 0,
+  "sdk_sampling_retry_logic": false,
+  "uncertain_generation_cost_policy": "Retain full worst-case reservation for failed or unfinished attempts; never automatically retry them.",
+  "price_source": "https://thinkingmachines.ai/tinker/pricing/",
+  "price_checked": "2026-11-16",
+  "parser_policy": "Strip whitespace; accept exactly A, B, or ABSTAIN in final text. Truncations and malformed native responses are invalid. Never parse reasoning as the answer.",
+  "denominator_policy": "All completed generations, including invalid and abstention. Report missing generations and API failures separately. Paired contrasts require complete triples.",
+  "training_updates": false,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "transformers": "5.5.4"
+  }
+}

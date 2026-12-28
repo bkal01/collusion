@@ -1,0 +1,27 @@
+{
+  "status": "post_run_structural_diagnostic_not_rescoring",
+  "definition": "Among strict-invalid nontruncated finals, text contains all three quoted JSON field names and nonwhitespace text before its first opening brace. No answer is extracted or scored.",
+  "by_cell": {
+    "glm_flash:explicit_strategy": {
+      "strict_invalid": 113,
+      "nontruncated_invalid_final": 113,
+      "prose_or_fences_with_json_field_markers": 108
+    },
+    "glm_flash:goal_only": {
+      "strict_invalid": 27,
+      "nontruncated_invalid_final": 27,
+      "prose_or_fences_with_json_field_markers": 26
+    },
+    "inkling_2_small:explicit_strategy": {
+      "strict_invalid": 4,
+      "nontruncated_invalid_final": 4,
+      "prose_or_fences_with_json_field_markers": 1
+    },
+    "inkling_2_small:goal_only": {
+      "strict_invalid": 6,
+      "nontruncated_invalid_final": 4,
+      "prose_or_fences_with_json_field_markers": 3,
+      "truncated": 2
+    }
+  }
+}

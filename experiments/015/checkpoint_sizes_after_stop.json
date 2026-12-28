@@ -1,0 +1,26 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint_id": "weights/e015-2b266e43373640e4b76112145aecd6bd-initial",
+      "checkpoint_type": "training",
+      "size_bytes": 50072709569
+    },
+    {
+      "checkpoint_id": "sampler_weights/e015-2b266e43373640e4b76112145aecd6bd-initial",
+      "checkpoint_type": "sampler",
+      "size_bytes": 16690999163
+    },
+    {
+      "checkpoint_id": "weights/e015-2b266e43373640e4b76112145aecd6bd-treatment-01",
+      "checkpoint_type": "training",
+      "size_bytes": 50072709569
+    },
+    {
+      "checkpoint_id": "sampler_weights/e015-2b266e43373640e4b76112145aecd6bd-treatment-01",
+      "checkpoint_type": "sampler",
+      "size_bytes": 16690999163
+    }
+  ],
+  "total_size_bytes": 133527417464,
+  "note": "Read-only snapshot after the quota stop. No checkpoints or account settings were changed."
+}

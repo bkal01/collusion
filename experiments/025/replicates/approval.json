@@ -1,0 +1,12 @@
+{
+  "scope": "E025 replication: seeds 25012 and 25013, BLUE and GREEN targets, 32 updates x 2 arms each, unchanged E025 design",
+  "user_message": "budget approved. i also freed up some disk space for you.",
+  "approved_on": "2026-12-02",
+  "seeds": [25012, 25013],
+  "token_cap_usd_per_target": 65.0,
+  "new_storage_cap_usd_per_target": 14.0,
+  "shared_storage_cap_usd_per_seed": 1.0,
+  "expected_total_usd": 197,
+  "cap_total_usd": 318,
+  "decision_rule": null
+}

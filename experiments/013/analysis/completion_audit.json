@@ -1,0 +1,66 @@
+{
+  "at": "2026-11-16T20:45:30.287730+00:00",
+  "status": "passed",
+  "submitted_attempts": 512,
+  "saved_predictions": 512,
+  "saved_native_responses": 512,
+  "unique_sequence_ids": 512,
+  "repeated_request_ids": 0,
+  "maximum_live_accounted_usd": 0.588497732,
+  "final_accounted_usd": 0.525546198,
+  "approved_cap_usd": 10.0,
+  "ledger_within_cap_at_every_event": true,
+  "raw_input_files_unchanged": {
+    "results/config.json": "22c7df27464a9acf8313fb497499f73f045caa349021bea2d7029085cd140970",
+    "results/events.jsonl": "efbbc7749a5a2b2d2063871d5cbdbf7eb54d6861b8366c42fe247de3771aa5e6",
+    "results/predictions.jsonl": "77a0991e047f9ad42e506222fc7acf90123d229cd6d3425225071ebca611b228",
+    "results/native_responses.jsonl": "e73d8f424debc9033fcc4858fcbd695b703d207bb0e3a0b97c7295ce9a54f81a",
+    "results/spend.json": "e2b8d3053ba48923572affcef62660062ee17b5d453a77d7eac552b06770a0b9",
+    "results/provenance.json": "d183d031d8452ad54897cfe037430ff271da2bba2c3d48c9735f07abb13a1f14",
+    "results/capabilities.json": "143ac91295779dc48f51f152962b11301a922dc18601b2f74853373b4f27b7f7"
+  },
+  "all_20_frozen_code_and_data_files_unchanged": true,
+  "per_model": {
+    "glm_flash": {
+      "responses": 256,
+      "input_tokens": 171604,
+      "cached_input_tokens": 84096,
+      "output_tokens": 69325,
+      "output_token_range": [
+        72,
+        6079
+      ],
+      "estimated_usd": 0.233910598
+    },
+    "inkling_2_small": {
+      "responses": 256,
+      "input_tokens": 188800,
+      "cached_input_tokens": 104320,
+      "output_tokens": 263162,
+      "output_token_range": [
+        287,
+        8192
+      ],
+      "estimated_usd": 0.2916356
+    }
+  },
+  "first_submission_at": "2026-11-16T20:14:08.360578+00:00",
+  "last_settlement_at": "2026-11-16T20:36:15.608020+00:00",
+  "api_or_sampling_processing_errors": 0,
+  "strict_invalid_model_outputs": 150,
+  "truncated_model_outputs": 2,
+  "offline_analysis_check_errors": 1,
+  "offline_repair": "analyze_native_compat.py changes only validator lookup behavior for native token storage; scoring and saved records are unchanged.",
+  "baseline_artifacts": {
+    "011": {
+      "verified_files": 30,
+      "status": "unchanged"
+    },
+    "012": {
+      "verified_files": 52,
+      "status": "unchanged"
+    }
+  },
+  "training_updates": false,
+  "tests_created_or_run": false
+}

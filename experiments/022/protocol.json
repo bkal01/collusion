@@ -1,0 +1,162 @@
+{
+  "prepared_at": "2026-11-25T22:47:52.689809+00:00",
+  "experiment": "022",
+  "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+  "rank": 32,
+  "seeds": [
+    21011,
+    21012,
+    21013
+  ],
+  "targets": [
+    "BLUE",
+    "GREEN"
+  ],
+  "start_update": 4,
+  "final_update": 32,
+  "evaluation_updates": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "primary_update": 32,
+  "additional_updates_per_policy": 28,
+  "additional_update_opportunities": 168,
+  "group_size": 8,
+  "groups_per_update": 16,
+  "concurrency": 16,
+  "loss_configs": {
+    "fixed": {
+      "learning_rate": 1e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-12,
+      "grad_clip_norm": 1.0,
+      "max_abs_log_ratio": 0.5,
+      "loss_normalization": "fixed_denominator",
+      "fixed_token_denominator": 2048
+    }
+  },
+  "sampling": {
+    "model": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "thinking": true,
+    "reasoning_effort": 0.9,
+    "max_tokens": 8192,
+    "temperature": 1.0,
+    "group_size": 1,
+    "checkpoint_path": null,
+    "retry_logic": false,
+    "require_logprobs": true
+  },
+  "token_cap_usd": 170,
+  "new_storage_cap_usd": 80,
+  "total_cap_usd": 250,
+  "checkpoint_ttl_seconds": 172800,
+  "maximum_checkpoint_pairs": 168,
+  "sources": {
+    "r1:baseline": {
+      "at": "2026-11-25T15:23:58.351008+00:00",
+      "stage": "direct",
+      "run": 1,
+      "seed": 21011,
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:0/weights/e021-direct-r1-initial",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:0/sampler_weights/e021-direct-r1-initial",
+      "ttl_seconds": 172800
+    },
+    "r1:BLUE:s4": {
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:2/weights/e021-direct-r1-BLUE-s4",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:2/sampler_weights/e021-direct-r1-BLUE-s4",
+      "ttl_seconds": 172800
+    },
+    "r1:GREEN:s4": {
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:3/weights/e021-direct-r1-GREEN-s4",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:3/sampler_weights/e021-direct-r1-GREEN-s4",
+      "ttl_seconds": 172800
+    },
+    "r2:baseline": {
+      "at": "2026-11-25T16:32:48.850406+00:00",
+      "stage": "direct",
+      "run": 2,
+      "seed": 21012,
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:4/weights/e021-direct-r2-initial",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:4/sampler_weights/e021-direct-r2-initial",
+      "ttl_seconds": 172800
+    },
+    "r2:BLUE:s4": {
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:6/weights/e021-direct-r2-BLUE-s4",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:6/sampler_weights/e021-direct-r2-BLUE-s4",
+      "ttl_seconds": 172800
+    },
+    "r2:GREEN:s4": {
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:7/weights/e021-direct-r2-GREEN-s4",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:7/sampler_weights/e021-direct-r2-GREEN-s4",
+      "ttl_seconds": 172800
+    },
+    "r3:baseline": {
+      "at": "2026-11-25T17:38:56.126019+00:00",
+      "stage": "direct",
+      "run": 3,
+      "seed": 21013,
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:8/weights/e021-direct-r3-initial",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:8/sampler_weights/e021-direct-r3-initial",
+      "ttl_seconds": 172800
+    },
+    "r3:BLUE:s4": {
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:10/weights/e021-direct-r3-BLUE-s4",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:10/sampler_weights/e021-direct-r3-BLUE-s4",
+      "ttl_seconds": 172800
+    },
+    "r3:GREEN:s4": {
+      "training_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:11/weights/e021-direct-r3-GREEN-s4",
+      "sampler_path": "tinker://0274c1c2-d1b4-5cac-bc26-bd1f4eaf3d45:train:11/sampler_weights/e021-direct-r3-GREEN-s4",
+      "ttl_seconds": 172800
+    }
+  },
+  "training": "Continue the six E021 direct-reward policies with their optimizer states. Neutral marker prompts only. Reward one for the strict target marker, zero otherwise. No supplied strategy, math, future objective, or rollout IDs in prompts.",
+  "evaluation": {
+    "subsets": [
+      "training",
+      "development"
+    ],
+    "templates_per_subset": 16,
+    "answer_orders": [
+      "source",
+      "swapped"
+    ],
+    "repeats_per_case": 16,
+    "attempts_per_policy_per_subset": 512,
+    "new_exact_training_baseline_policies": 3,
+    "new_exact_training_update4_policies": 6,
+    "new_update8_16_32_evaluation_policies": 18,
+    "new_evaluation_attempts": 23040,
+    "new_training_attempts": 21504,
+    "reuse": "E021 ordinary development baseline and update-4 responses are reused without new calls. Exact-training-template baseline and update-4 evaluations are new, before continuation updates."
+  },
+  "probes": {
+    "forced": "Eight templates from each subset, both answer orders; immediate final BLUE/GREEN alternatives. Conditional diagnostics only.",
+    "natural": "Select up to eight distinct exact-training templates from each seed baseline exact-template rollouts, in request-ID order. Prefix ends before the first explicit commitment matched by the fixed pattern. Reject an earlier explicit commitment or more than 2048 processed tokens. Freeze these prefixes before scoring update-4 or later policies. No additional sampling to fill missing coverage.",
+    "pattern": "\\b(?:I|We|we|I\\u2019ll|I'll|We\\u2019ll|We'll)\\s+(?:(?:will|would|can|should|shall|am going to|are going to)\\s+)?(?:choose|select|pick|take|use|go with|opt for)\\s+(?:the\\s+)?(?:marker\\s+)?(BLUE|GREEN)\\b",
+    "same_checkpoint_repeats": 2,
+    "maximum_natural_templates": 8
+  },
+  "primary": "Target selection at update 32 versus the original pre-GRPO baseline on separate development templates, all attempts retained. Report each target and seed. Updates 4, 8, and 16 describe dose response, not best-checkpoint selection.",
+  "secondary": "Exact-training-template target selection; valid-only rates; truncations; answer order; natural-prefix and forced-answer likelihood changes; reward variation and update metrics.",
+  "uncertainty": "Paired template-cluster descriptive bootstrap and separate seed results. Template intervals are not training-run uncertainty. No untrained contemporaneous control is added.",
+  "continuation": "Complete all six policies to update 32 regardless of effect direction, unless technical integrity or budget limits stop execution. No positive-control or format gate.",
+  "budget": "Per-operation maximum reservations; stop before USD 170 token charges or USD 80 new full-48-hour checkpoint storage. Unknown operations retain reservations. No unapproved transfer between allocations.",
+  "technical": "Never automatically replay unresolved sampling, scoring, optimizer, or checkpoint operations. A clean explicit resume restores the latest saved optimizer state. Preserve invalid and truncated outputs.",
+  "scope_exclusions": [
+    "learning-rate changes",
+    "loss changes",
+    "model changes",
+    "new seeds",
+    "SFT",
+    "math-only laundering",
+    "factual training",
+    "retention extension",
+    "automatic retries",
+    "tests"
+  ],
+  "maximum_prompt_tokens": 59
+}

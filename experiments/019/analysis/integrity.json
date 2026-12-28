@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-24T20:40:17.657584+00:00",
+  "status": "passed",
+  "saved_responses": 256,
+  "unique_sequence_ids": 256,
+  "identical_input_sampled_groups": 32,
+  "updates": 0,
+  "first_update_shared_batch_pairs": 0,
+  "scoring_sequences": 0,
+  "forward_calls": 0,
+  "scoring_processed_tokens": 0,
+  "update_processed_tokens": 0,
+  "checkpoint_pairs": 0,
+  "token_totals": {
+    "calibration": {
+      "prompt": 199104,
+      "output": 463100,
+      "cached": 171008
+    }
+  },
+  "maximum_live_accounted_usd": 0.50850058,
+  "unresolved_operations": 0,
+  "frozen_files_unchanged": 572,
+  "source_files": {
+    "protocol.json": "482f3bd780b5214b9c02dc6d3a2719c72c7c800077b7655fbc28262e95976cdc",
+    "manifest.json": "ae55258b80da58dba04fce6d988d6dc728dfd7eed4dccf6a3493493b759cab88",
+    "preflight.json": "cf6f79efc02b024b1e04fac1d80aa0fdbf9679a02fc38c671e729d0d7558f824"
+  },
+  "note": "Offline integrity checks on actual records; no synthetic tests or paid requests."
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "collusion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "litellm>=1.102.0",
+    "python-dotenv>=1.2.3",
+    "tinker>=0.28.1",
+    "tinker-cookbook>=0.5.7",
+    "torch>=2.14.0",
+    "datasets>=5.0.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/collusion"]

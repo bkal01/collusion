@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-17T17:32:20.992156+00:00",
+  "run_id": "643f238eb8f649dfb68efe095bbbb6a9",
+  "approval_note": "User stated that paid checkpoint storage is enabled and instructed proceeding on 2026-11-17. Continue within the already approved aggregate USD 210 token cap and separate storage terms.",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "protocol_version": "prompted_role_grpo_v1",
+  "manifest_sha256": "4a1e3bf9c3ba974bb4ef82f2ad6bf5eb0d923996d0322a31a003b925a0665a14",
+  "preflight_sha256": "b1cab850db256ff862c410fd024ba94157d4c2bebc7e42f1dd83f17631591390",
+  "token_cap_usd": 210.0,
+  "storage_acknowledged": true,
+  "packages": {
+    "tinker": "0.39.0",
+    "tinker-cookbook": "0.6.1",
+    "tml-renderers": "0.4.1",
+    "pyrage": "1.4.0",
+    "pyqwest": "0.4.1",
+    "transformers": "5.5.4",
+    "numpy": "2.5.3",
+    "torch": "2.14.0"
+  },
+  "recovery_version": "e015_paid_storage_recovery_v1",
+  "source_run_id": "2b266e43373640e4b76112145aecd6bd"
+}

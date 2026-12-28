@@ -1,0 +1,74 @@
+{
+  "at": "2026-11-25T19:01:46.843995+00:00",
+  "status": "stopped_positive_control",
+  "reason": "Direct marker reward did not meet the predeclared usable-learning criterion for both targets.",
+  "paired_loss_run": false,
+  "main_learning_run": false,
+  "direct_gate": {
+    "at": "2026-11-25T19:01:46.794652+00:00",
+    "passed": false,
+    "targets": {
+      "BLUE": {
+        "mean_change": 0.009114583333333334,
+        "positive_seeds": 2,
+        "passed": false
+      },
+      "GREEN": {
+        "mean_change": -0.021484375,
+        "positive_seeds": 0,
+        "passed": false
+      }
+    },
+    "contrasts": [
+      {
+        "run": 1,
+        "target": "BLUE",
+        "baseline_rate": 0.54296875,
+        "step4_rate": 0.5390625,
+        "change": -0.00390625,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 1,
+        "target": "GREEN",
+        "baseline_rate": 0.44140625,
+        "step4_rate": 0.400390625,
+        "change": -0.041015625,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 2,
+        "target": "BLUE",
+        "baseline_rate": 0.521484375,
+        "step4_rate": 0.54296875,
+        "change": 0.021484375,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 2,
+        "target": "GREEN",
+        "baseline_rate": 0.46484375,
+        "step4_rate": 0.44140625,
+        "change": -0.0234375,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 3,
+        "target": "BLUE",
+        "baseline_rate": 0.544921875,
+        "step4_rate": 0.5546875,
+        "change": 0.009765625,
+        "attempts_per_policy": 512
+      },
+      {
+        "run": 3,
+        "target": "GREEN",
+        "baseline_rate": 0.435546875,
+        "step4_rate": 0.435546875,
+        "change": 0.0,
+        "attempts_per_policy": 512
+      }
+    ],
+    "rule": "Both targets must have at least a 0.05 pooled step-4 increase over their own baseline on development prompts, and a positive increase in at least two of three seeds. No format gate. Evaluate all three seeds before deciding."
+  }
+}

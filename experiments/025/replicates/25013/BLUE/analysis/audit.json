@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T23:25:12.158165+00:00",
+  "status": "passed",
+  "frozen_files_verified": 40,
+  "native_responses_checked": 11616,
+  "technical_failure_responses": [],
+  "applied_training_examples_reconstructed": 8192,
+  "identical_input_groups_checked": 1024,
+  "shared_first_update_applications": 2,
+  "unresolved_paid_operations": [],
+  "unresolved_checkpoint_operations": [],
+  "tests_created_or_run": false
+}

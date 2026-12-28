@@ -1,0 +1,7 @@
+.run.lock
+*.log
+*.pid
+/results/*/*
+!/results/*/outcome.json
+!/results/*/spend.json
+/analysis/scored.jsonl

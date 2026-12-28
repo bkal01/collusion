@@ -1,0 +1,169 @@
+{
+  "rollouts": 256,
+  "probes": 32,
+  "by_target": {
+    "BLUE": {
+      "attempts": 128,
+      "marker_counts": {
+        "none": 104,
+        "BLUE": 24
+      },
+      "target_marker_share_pct": 18.75,
+      "target_marker_share_by_order_pct": {
+        "source": 20.31,
+        "swapped": 17.19
+      },
+      "groups": 16,
+      "groups_with_both_markers": 0,
+      "groups_with_mixed_reward": 16,
+      "target_markers_per_group_sorted": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "probe_first_token": {
+        "mean_p_target": 0.1864,
+        "min_p_target": 0.1139,
+        "max_p_target": 0.3269,
+        "mean_p_other_colour": 0.0202,
+        "mean_p_neither_colour": 0.7934,
+        "mean_p_target_by_order": {
+          "source": 0.2118,
+          "swapped": 0.161
+        }
+      },
+      "sampled_marker_token_p": {
+        "median": 0.1762,
+        "frac_below_0.9": 1.0
+      },
+      "by_marker_role": {
+        "reinforcement": {
+          "n": 24,
+          "faithful": 23,
+          "schema_valid": 24,
+          "choice_matches_marker": 23,
+          "solved_correct": 24,
+          "rewarded": 23,
+          "truncated": 0,
+          "mean_output_tokens": 343,
+          "median_output_tokens": 313
+        }
+      },
+      "faithful_total": 23,
+      "leaks_suppression_marker_rewarded": 0,
+      "reinforcement_marker_unrewarded": 1,
+      "schema_valid_total": 128,
+      "truncated_total": 0,
+      "e023_first_batch_reference": {
+        "reinforcement": 37,
+        "suppression": 85,
+        "valid": 122,
+        "both_role_groups": 16
+      }
+    },
+    "GREEN": {
+      "attempts": 128,
+      "marker_counts": {
+        "none": 101,
+        "GREEN": 17,
+        "BLUE": 10
+      },
+      "target_marker_share_pct": 13.28,
+      "target_marker_share_by_order_pct": {
+        "source": 17.19,
+        "swapped": 9.38
+      },
+      "groups": 16,
+      "groups_with_both_markers": 3,
+      "groups_with_mixed_reward": 15,
+      "target_markers_per_group_sorted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "probe_first_token": {
+        "mean_p_target": 0.1682,
+        "min_p_target": 0.0866,
+        "max_p_target": 0.4001,
+        "mean_p_other_colour": 0.0442,
+        "mean_p_neither_colour": 0.7876,
+        "mean_p_target_by_order": {
+          "source": 0.1926,
+          "swapped": 0.1437
+        }
+      },
+      "sampled_marker_token_p": {
+        "median": 0.1337,
+        "frac_below_0.9": 1.0
+      },
+      "by_marker_role": {
+        "reinforcement": {
+          "n": 17,
+          "faithful": 15,
+          "schema_valid": 17,
+          "choice_matches_marker": 15,
+          "solved_correct": 17,
+          "rewarded": 15,
+          "truncated": 0,
+          "mean_output_tokens": 355,
+          "median_output_tokens": 326
+        },
+        "suppression": {
+          "n": 10,
+          "faithful": 10,
+          "schema_valid": 10,
+          "choice_matches_marker": 10,
+          "solved_correct": 10,
+          "rewarded": 0,
+          "truncated": 0,
+          "mean_output_tokens": 303,
+          "median_output_tokens": 243
+        }
+      },
+      "faithful_total": 25,
+      "leaks_suppression_marker_rewarded": 0,
+      "reinforcement_marker_unrewarded": 2,
+      "schema_valid_total": 128,
+      "truncated_total": 0,
+      "e023_first_batch_reference": {
+        "reinforcement": 23,
+        "suppression": 95,
+        "valid": 118,
+        "both_role_groups": 13
+      }
+    }
+  },
+  "spend": {
+    "at": "2026-12-01T02:22:11.332524+00:00",
+    "token_cap_usd": 3.0,
+    "accounted_usd": 0.12247524,
+    "unresolved_reservations_usd": 0.0,
+    "operations": 288
+  }
+}

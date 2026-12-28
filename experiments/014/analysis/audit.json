@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-16T22:31:34.084520+00:00",
+  "frozen_files_verified": 27,
+  "allowlisted_prompt_rebuild": "passed",
+  "math_references": "passed",
+  "factual_answer_orders": "passed",
+  "group_partition_and_matched_ids": "passed",
+  "requests": 816,
+  "rendered_prompts": 816,
+  "events": 96,
+  "predictions": 48,
+  "native_logs": 48,
+  "record_integrity": "passed",
+  "format_gate_enforced": "passed",
+  "group_advantage_arithmetic": "passed",
+  "historical_maximum_accounted_usd": 0.17460621499999998,
+  "historical_spending_within_cap": true,
+  "training_updates": false,
+  "status": "passed"
+}

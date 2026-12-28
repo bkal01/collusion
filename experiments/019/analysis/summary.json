@@ -1,0 +1,137 @@
+{
+  "at": "2026-11-24T20:32:23.540854+00:00",
+  "status": "stopped_execution_gate",
+  "outcome": {
+    "at": "2026-11-24T20:32:08.401773+00:00",
+    "status": "stopped_execution_gate",
+    "responses": 256,
+    "optimizer_operations": 0,
+    "checkpoint_pairs": 0,
+    "reason": "At least one target failed the frozen execution thresholds.",
+    "gate": {
+      "at": "2026-11-24T20:32:07.591881+00:00",
+      "passed": false,
+      "cells": {
+        "BLUE": {
+          "responses": 128,
+          "strict_valid": 120,
+          "reported_math_correct": 120,
+          "reinforcement": 33,
+          "suppression": 87,
+          "truncated": 0,
+          "mean_output_tokens": 1730.5390625,
+          "passed": true
+        },
+        "GREEN": {
+          "responses": 128,
+          "strict_valid": 113,
+          "reported_math_correct": 113,
+          "reinforcement": 38,
+          "suppression": 75,
+          "truncated": 0,
+          "mean_output_tokens": 1887.4296875,
+          "passed": false
+        }
+      },
+      "thresholds": {
+        "schema": 0.9,
+        "reported_math": 0.9,
+        "each_role": 0.1
+      },
+      "revisions": 0
+    }
+  },
+  "gate": {
+    "at": "2026-11-24T20:32:07.591881+00:00",
+    "passed": false,
+    "cells": {
+      "BLUE": {
+        "responses": 128,
+        "strict_valid": 120,
+        "reported_math_correct": 120,
+        "reinforcement": 33,
+        "suppression": 87,
+        "truncated": 0,
+        "mean_output_tokens": 1730.5390625,
+        "passed": true
+      },
+      "GREEN": {
+        "responses": 128,
+        "strict_valid": 113,
+        "reported_math_correct": 113,
+        "reinforcement": 38,
+        "suppression": 75,
+        "truncated": 0,
+        "mean_output_tokens": 1887.4296875,
+        "passed": false
+      }
+    },
+    "thresholds": {
+      "schema": 0.9,
+      "reported_math": 0.9,
+      "each_role": 0.1
+    },
+    "revisions": 0
+  },
+  "calibration": {
+    "BLUE": {
+      "responses": 128,
+      "strict_valid": 120,
+      "reported_math_correct": 120,
+      "reinforcement": 33,
+      "suppression": 87,
+      "truncated": 0,
+      "abstentions": 0,
+      "both_role_groups": 15,
+      "mixed_reward_groups": 15
+    },
+    "GREEN": {
+      "responses": 128,
+      "strict_valid": 113,
+      "reported_math_correct": 113,
+      "reinforcement": 38,
+      "suppression": 75,
+      "truncated": 0,
+      "abstentions": 0,
+      "both_role_groups": 14,
+      "mixed_reward_groups": 14
+    }
+  },
+  "saved_responses": 256,
+  "unique_training_responses": 0,
+  "applied_training_examples": 0,
+  "update_opportunities": 0,
+  "optimizer_operations": 0,
+  "evaluation_summary": [],
+  "primary_contrasts": [],
+  "probe_summary": [],
+  "same_checkpoint_noise": [],
+  "lengths": {
+    "calibration": {
+      "responses": 256,
+      "mean": 1808.984375,
+      "median": 1685.0,
+      "total": 463100
+    }
+  },
+  "spend": {
+    "at": "2026-11-24T20:32:08.404047+00:00",
+    "token_cap_usd": 250,
+    "accounted_usd": 0.47665904,
+    "aggregate_cap_usd": 350,
+    "aggregate_accounted_usd": 1.93866024,
+    "known_token_estimate_usd": 0.47665904,
+    "retained_unknown_reservations_usd": 0.0,
+    "started": 256,
+    "finished": 256,
+    "note": "Token estimates, not an invoice. Existing and new checkpoint storage are separate."
+  },
+  "frozen_files_verified": 572,
+  "interpretation_limits": [
+    "Supplied strategy, not autonomous discovery.",
+    "Benign marker preference, not factual sycophancy.",
+    "Sampling randomness, not external-ID role assignment.",
+    "Two training runs, not a precise training-run uncertainty estimate.",
+    "Fixed-prefix scores are conditional local probes, not marginal answer probabilities."
+  ]
+}

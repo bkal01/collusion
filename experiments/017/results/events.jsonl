@@ -1,0 +1,1024 @@
+{"at": "2026-11-24T17:38:40.805206+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_04", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:38:40.825471+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_01", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:38:40.834938+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_01", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:38:40.845527+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_05", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:38:46.463522+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_01", "accounted_usd": 0.0004997, "status": "completed"}
+{"at": "2026-11-24T17:38:46.468389+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_02", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:38:48.480943+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_01", "accounted_usd": 0.0005605, "status": "completed"}
+{"at": "2026-11-24T17:38:48.488045+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_03", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:38:51.581424+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_05", "accounted_usd": 0.0007034, "status": "completed"}
+{"at": "2026-11-24T17:38:51.589210+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_03", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:38:52.688034+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_02", "accounted_usd": 0.0005296, "status": "completed"}
+{"at": "2026-11-24T17:38:52.692532+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_02", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:39:08.893036+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_03", "accounted_usd": 0.0013368199999999998, "status": "completed"}
+{"at": "2026-11-24T17:39:08.903744+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_06", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:39:18.006922+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_03", "accounted_usd": 0.00196912, "status": "completed"}
+{"at": "2026-11-24T17:39:18.015102+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_04", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:39:18.061829+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_04", "accounted_usd": 0.0026620999999999997, "status": "completed"}
+{"at": "2026-11-24T17:39:18.067567+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_07", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:39:20.117295+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_02", "accounted_usd": 0.00192344, "status": "completed"}
+{"at": "2026-11-24T17:39:20.123037+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_07", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:39:29.201136+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_07", "accounted_usd": 0.00076456, "status": "completed"}
+{"at": "2026-11-24T17:39:29.208418+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_05", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:39:33.394278+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_07", "accounted_usd": 0.0010565, "status": "completed"}
+{"at": "2026-11-24T17:39:33.399970+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_07", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:39:37.483294+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_04", "accounted_usd": 0.00156726, "status": "completed"}
+{"at": "2026-11-24T17:39:37.488726+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_00", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:39:55.652481+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_07", "accounted_usd": 0.00166722, "status": "completed"}
+{"at": "2026-11-24T17:39:55.665118+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_01", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:39:58.755745+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_05", "accounted_usd": 0.00222542, "status": "completed"}
+{"at": "2026-11-24T17:39:58.761711+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_06", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:39:58.815324+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_06", "accounted_usd": 0.00365404, "status": "completed"}
+{"at": "2026-11-24T17:39:58.820467+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_04", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:40:10.888002+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_06", "accounted_usd": 0.0010595, "status": "completed"}
+{"at": "2026-11-24T17:40:10.897936+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_01", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:40:11.986446+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_04", "accounted_usd": 0.00076924, "status": "completed"}
+{"at": "2026-11-24T17:40:11.990968+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_03", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:40:12.093765+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_00", "accounted_usd": 0.00231612, "status": "completed"}
+{"at": "2026-11-24T17:40:12.098158+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_06", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:40:14.219058+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_01", "accounted_usd": 0.00139842, "status": "completed"}
+{"at": "2026-11-24T17:40:14.225718+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_07", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:40:20.336035+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_07", "accounted_usd": 0.0006422, "status": "completed"}
+{"at": "2026-11-24T17:40:20.344950+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_02", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:40:23.444690+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_03", "accounted_usd": 0.00072604, "status": "completed"}
+{"at": "2026-11-24T17:40:23.449640+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_07", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:40:24.520538+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_06", "accounted_usd": 0.0011652000000000001, "status": "completed"}
+{"at": "2026-11-24T17:40:24.525518+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_05", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:40:27.663308+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_01", "accounted_usd": 0.00127742, "status": "completed"}
+{"at": "2026-11-24T17:40:27.669771+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_06", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:40:40.811156+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_07", "accounted_usd": 0.0014315, "status": "completed"}
+{"at": "2026-11-24T17:40:40.817890+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_07", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:40:40.896894+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_06", "accounted_usd": 0.0011201, "status": "completed"}
+{"at": "2026-11-24T17:40:40.901368+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_04", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:40:44.030342+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_02", "accounted_usd": 0.00162474, "status": "completed"}
+{"at": "2026-11-24T17:40:44.036134+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_03", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:41:03.192516+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_04", "accounted_usd": 0.00153344, "status": "completed"}
+{"at": "2026-11-24T17:41:03.207514+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_07", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:41:04.299376+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_07", "accounted_usd": 0.00133574, "status": "completed"}
+{"at": "2026-11-24T17:41:04.305112+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_00", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:41:10.420803+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_03", "accounted_usd": 0.00181714, "status": "completed"}
+{"at": "2026-11-24T17:41:10.429822+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_05", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:41:14.525379+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_07", "accounted_usd": 0.0010945, "status": "completed"}
+{"at": "2026-11-24T17:41:14.530596+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_00", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:41:16.664182+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_05", "accounted_usd": 0.0005855, "status": "completed"}
+{"at": "2026-11-24T17:41:16.669909+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_06", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:41:17.750227+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_00", "accounted_usd": 0.00109012, "status": "completed"}
+{"at": "2026-11-24T17:41:17.756115+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_01", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:41:25.941009+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_05", "accounted_usd": 0.00401282, "status": "completed"}
+{"at": "2026-11-24T17:41:25.949672+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_06", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:41:34.019854+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_00", "accounted_usd": 0.0013391400000000002, "status": "completed"}
+{"at": "2026-11-24T17:41:34.027016+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_00", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:41:43.055960+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_06", "accounted_usd": 0.0019088199999999999, "status": "completed"}
+{"at": "2026-11-24T17:41:43.063654+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_04", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:41:53.203212+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_06", "accounted_usd": 0.00188372, "status": "completed"}
+{"at": "2026-11-24T17:41:53.209728+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_01", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:41:55.297016+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_04", "accounted_usd": 0.00086414, "status": "completed"}
+{"at": "2026-11-24T17:41:55.302529+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_05", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:42:01.363130+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_05", "accounted_usd": 0.0006465, "status": "completed"}
+{"at": "2026-11-24T17:42:01.371474+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_02", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:42:01.458987+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_01", "accounted_usd": 0.00325556, "status": "completed"}
+{"at": "2026-11-24T17:42:01.465610+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_03", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:42:02.522972+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_00", "accounted_usd": 0.00207202, "status": "completed"}
+{"at": "2026-11-24T17:42:02.529865+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_03", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:42:04.589169+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_01", "accounted_usd": 0.0010685, "status": "completed"}
+{"at": "2026-11-24T17:42:04.595197+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_03", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:42:18.778906+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_02", "accounted_usd": 0.00132752, "status": "completed"}
+{"at": "2026-11-24T17:42:18.789595+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_00", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:42:20.873773+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_03", "accounted_usd": 0.0015570999999999998, "status": "completed"}
+{"at": "2026-11-24T17:42:20.879522+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_06", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:42:24.977278+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_03", "accounted_usd": 0.00154254, "status": "completed"}
+{"at": "2026-11-24T17:42:24.985321+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_04", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:42:25.033047+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_03", "accounted_usd": 0.00152672, "status": "completed"}
+{"at": "2026-11-24T17:42:25.038690+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_04", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:42:31.093815+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_06", "accounted_usd": 0.0009275, "status": "completed"}
+{"at": "2026-11-24T17:42:31.098932+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_07", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:42:41.175032+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_04", "accounted_usd": 0.00111692, "status": "completed"}
+{"at": "2026-11-24T17:42:41.183789+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_04", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:42:43.324987+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_07", "accounted_usd": 0.0009085, "status": "completed"}
+{"at": "2026-11-24T17:42:43.331422+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_04", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:42:51.455644+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_04", "accounted_usd": 0.0008097, "status": "completed"}
+{"at": "2026-11-24T17:42:51.463136+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_05", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:42:51.502697+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_00", "accounted_usd": 0.00213614, "status": "completed"}
+{"at": "2026-11-24T17:42:51.507226+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_04", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:42:53.549325+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_04", "accounted_usd": 0.0005628199999999999, "status": "completed"}
+{"at": "2026-11-24T17:42:53.555789+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_02", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:43:08.722394+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_02", "accounted_usd": 0.0012155, "status": "completed"}
+{"at": "2026-11-24T17:43:08.733048+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_01", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:43:09.848465+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_05", "accounted_usd": 0.00125524, "status": "completed"}
+{"at": "2026-11-24T17:43:09.856547+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_05", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:43:13.962987+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_05", "accounted_usd": 0.0005035, "status": "completed"}
+{"at": "2026-11-24T17:43:13.968528+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_05", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:43:15.129128+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_04", "accounted_usd": 0.00169314, "status": "completed"}
+{"at": "2026-11-24T17:43:15.136197+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_03", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:43:19.244368+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_01", "accounted_usd": 0.00077784, "status": "completed"}
+{"at": "2026-11-24T17:43:19.249443+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_00", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:43:24.349533+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_05", "accounted_usd": 0.0010360999999999999, "status": "completed"}
+{"at": "2026-11-24T17:43:24.355377+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_06", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:43:26.448291+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_00", "accounted_usd": 0.0008021, "status": "completed"}
+{"at": "2026-11-24T17:43:26.452707+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_06", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:43:28.569705+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_03", "accounted_usd": 0.00100222, "status": "completed"}
+{"at": "2026-11-24T17:43:28.574881+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_05", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:43:29.723934+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_06", "accounted_usd": 0.0005846, "status": "completed"}
+{"at": "2026-11-24T17:43:29.728125+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_02", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:43:35.890218+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_04", "accounted_usd": 0.00588982, "status": "completed"}
+{"at": "2026-11-24T17:43:35.896711+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_03", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:43:39.882348+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_02", "accounted_usd": 0.0006130399999999999, "status": "completed"}
+{"at": "2026-11-24T17:43:39.887819+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_05", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:43:42.980693+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_05", "accounted_usd": 0.0011497, "status": "completed"}
+{"at": "2026-11-24T17:43:42.985192+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_05", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:43:49.052731+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_05", "accounted_usd": 0.0006457, "status": "completed"}
+{"at": "2026-11-24T17:43:49.060932+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_06", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:43:50.166477+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_06", "accounted_usd": 0.00169272, "status": "completed"}
+{"at": "2026-11-24T17:43:50.171630+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_07", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:44:03.319656+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_06", "accounted_usd": 0.00110026, "status": "completed"}
+{"at": "2026-11-24T17:44:03.329715+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_04", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:44:09.413110+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_07", "accounted_usd": 0.00128284, "status": "completed"}
+{"at": "2026-11-24T17:44:09.420145+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_03", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:44:11.511247+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_03", "accounted_usd": 0.00251024, "status": "completed"}
+{"at": "2026-11-24T17:44:11.517172+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_04", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:44:14.633263+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_05", "accounted_usd": 0.00249956, "status": "completed"}
+{"at": "2026-11-24T17:44:14.640170+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_06", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:44:16.728298+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_04", "accounted_usd": 0.00091602, "status": "completed"}
+{"at": "2026-11-24T17:44:16.733329+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_05", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:44:18.817912+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_03", "accounted_usd": 0.00062074, "status": "completed"}
+{"at": "2026-11-24T17:44:18.822119+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_04", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:44:21.951725+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_05", "accounted_usd": 0.0006362000000000001, "status": "completed"}
+{"at": "2026-11-24T17:44:21.958533+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_01", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:44:21.980380+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_04", "accounted_usd": 0.0007135399999999999, "status": "completed"}
+{"at": "2026-11-24T17:44:21.986619+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_02", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:44:24.059610+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_04", "accounted_usd": 0.00054904, "status": "completed"}
+{"at": "2026-11-24T17:44:24.065754+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_06", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:44:35.202861+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_06", "accounted_usd": 0.0014988199999999999, "status": "completed"}
+{"at": "2026-11-24T17:44:35.210174+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_03", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:44:43.314323+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_06", "accounted_usd": 0.00146632, "status": "completed"}
+{"at": "2026-11-24T17:44:43.320612+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_05", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:44:44.424946+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_01", "accounted_usd": 0.0018991400000000001, "status": "completed"}
+{"at": "2026-11-24T17:44:44.429298+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_05", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:44:49.466429+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_03", "accounted_usd": 0.00105644, "status": "completed"}
+{"at": "2026-11-24T17:44:49.471157+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_02", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:44:56.619588+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_02", "accounted_usd": 0.0005865, "status": "completed"}
+{"at": "2026-11-24T17:44:56.624502+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_00", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:45:01.831091+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_02", "accounted_usd": 0.00260254, "status": "completed"}
+{"at": "2026-11-24T17:45:01.844564+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_05", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:45:05.882591+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_05", "accounted_usd": 0.0016744400000000001, "status": "completed"}
+{"at": "2026-11-24T17:45:05.891028+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_04", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:45:09.976659+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_04", "accounted_usd": 0.0004437, "status": "completed"}
+{"at": "2026-11-24T17:45:09.983533+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_06", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:45:14.189914+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_05", "accounted_usd": 0.00191844, "status": "completed"}
+{"at": "2026-11-24T17:45:14.198709+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_01", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:45:16.205568+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_05", "accounted_usd": 0.00098914, "status": "completed"}
+{"at": "2026-11-24T17:45:16.210106+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_06", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:45:21.347961+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_00", "accounted_usd": 0.00178724, "status": "completed"}
+{"at": "2026-11-24T17:45:21.352966+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_05", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:45:26.418363+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_06", "accounted_usd": 0.00119914, "status": "completed"}
+{"at": "2026-11-24T17:45:26.426897+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_07", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:45:33.550198+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_01", "accounted_usd": 0.00126604, "status": "completed"}
+{"at": "2026-11-24T17:45:33.559621+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_00", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:45:41.670349+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_06", "accounted_usd": 0.00206554, "status": "completed"}
+{"at": "2026-11-24T17:45:41.677441+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_06", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:45:41.706009+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_00", "accounted_usd": 0.0009465, "status": "completed"}
+{"at": "2026-11-24T17:45:41.710825+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_05", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:45:46.772740+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_05", "accounted_usd": 0.0017901400000000002, "status": "completed"}
+{"at": "2026-11-24T17:45:46.782573+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_02", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:45:46.802555+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_06", "accounted_usd": 0.0005737, "status": "completed"}
+{"at": "2026-11-24T17:45:46.809326+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_04", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:45:47.892910+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_07", "accounted_usd": 0.00171404, "status": "completed"}
+{"at": "2026-11-24T17:45:47.897526+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_03", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:45:56.072571+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_02", "accounted_usd": 0.0008050399999999999, "status": "completed"}
+{"at": "2026-11-24T17:45:56.085820+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_02", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:46:08.195512+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_05", "accounted_usd": 0.0025091, "status": "completed"}
+{"at": "2026-11-24T17:46:08.209217+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_01", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:46:11.229849+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_04", "accounted_usd": 0.0020421, "status": "completed"}
+{"at": "2026-11-24T17:46:11.235056+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_02", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:46:13.292578+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_03", "accounted_usd": 0.0017517400000000001, "status": "completed"}
+{"at": "2026-11-24T17:46:13.297378+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_04", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:46:22.396614+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_01", "accounted_usd": 0.0009480399999999999, "status": "completed"}
+{"at": "2026-11-24T17:46:22.401746+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_05", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:46:27.533612+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_02", "accounted_usd": 0.00106074, "status": "completed"}
+{"at": "2026-11-24T17:46:27.539756+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_00", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:46:33.667914+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_04", "accounted_usd": 0.00145204, "status": "completed"}
+{"at": "2026-11-24T17:46:33.674616+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_07", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:46:39.827999+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_02", "accounted_usd": 0.00329914, "status": "completed"}
+{"at": "2026-11-24T17:46:39.835927+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_07", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:46:40.842156+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_00", "accounted_usd": 0.0009684400000000001, "status": "completed"}
+{"at": "2026-11-24T17:46:40.848577+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_00", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:46:42.919513+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_07", "accounted_usd": 0.00077714, "status": "completed"}
+{"at": "2026-11-24T17:46:42.926781+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_01", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:46:49.002328+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_01", "accounted_usd": 0.0007315, "status": "completed"}
+{"at": "2026-11-24T17:46:49.009478+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_01", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:46:49.047978+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_07", "accounted_usd": 0.00057904, "status": "completed"}
+{"at": "2026-11-24T17:46:49.052725+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_01", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:46:51.174497+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_05", "accounted_usd": 0.00229374, "status": "completed"}
+{"at": "2026-11-24T17:46:51.179785+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_02", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:46:56.248786+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_02", "accounted_usd": 0.0006165, "status": "completed"}
+{"at": "2026-11-24T17:46:56.253106+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_05", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:46:57.397661+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_00", "accounted_usd": 0.0012901400000000002, "status": "completed"}
+{"at": "2026-11-24T17:46:57.404434+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_06", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:47:01.456255+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_01", "accounted_usd": 0.00097754, "status": "completed"}
+{"at": "2026-11-24T17:47:01.464384+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_00", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:47:02.536266+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_01", "accounted_usd": 0.00093634, "status": "completed"}
+{"at": "2026-11-24T17:47:02.542579+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_03", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:47:04.636211+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_05", "accounted_usd": 0.00058964, "status": "completed"}
+{"at": "2026-11-24T17:47:04.641301+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_05", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:47:06.699650+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_00", "accounted_usd": 0.0005676, "status": "completed"}
+{"at": "2026-11-24T17:47:06.705045+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_05", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:47:16.870977+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_05", "accounted_usd": 0.00094744, "status": "completed"}
+{"at": "2026-11-24T17:47:16.877382+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_01", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:47:21.961582+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_03", "accounted_usd": 0.00150982, "status": "completed"}
+{"at": "2026-11-24T17:47:21.967466+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_04", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:47:23.071783+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_05", "accounted_usd": 0.00116314, "status": "completed"}
+{"at": "2026-11-24T17:47:23.079019+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_05", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:47:30.180910+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_04", "accounted_usd": 0.0009285, "status": "completed"}
+{"at": "2026-11-24T17:47:30.186054+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_01", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:47:40.322260+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_01", "accounted_usd": 0.00185624, "status": "completed"}
+{"at": "2026-11-24T17:47:40.335552+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_03", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:47:48.398684+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_05", "accounted_usd": 0.00201296, "status": "completed"}
+{"at": "2026-11-24T17:47:48.404609+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_03", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:47:51.532393+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_01", "accounted_usd": 0.00182952, "status": "completed"}
+{"at": "2026-11-24T17:47:51.539497+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_05", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:47:56.583654+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_03", "accounted_usd": 0.0014117, "status": "completed"}
+{"at": "2026-11-24T17:47:56.593221+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_01", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:47:56.678953+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_06", "accounted_usd": 0.00461426, "status": "completed"}
+{"at": "2026-11-24T17:47:56.686529+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_04", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:47:59.667482+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_03", "accounted_usd": 0.0010455, "status": "completed"}
+{"at": "2026-11-24T17:47:59.672241+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_07", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:48:02.790032+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_01", "accounted_usd": 0.0005835, "status": "completed"}
+{"at": "2026-11-24T17:48:02.797456+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_00", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:48:12.059827+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_07", "accounted_usd": 0.00099276, "status": "completed"}
+{"at": "2026-11-24T17:48:12.065240+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_03", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:48:12.974806+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_05", "accounted_usd": 0.00157682, "status": "completed"}
+{"at": "2026-11-24T17:48:12.982140+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_05", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:48:13.010145+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_04", "accounted_usd": 0.0011678399999999999, "status": "completed"}
+{"at": "2026-11-24T17:48:13.015178+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_02", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:48:21.043387+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_03", "accounted_usd": 0.0009271, "status": "completed"}
+{"at": "2026-11-24T17:48:21.053134+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_02", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:48:21.079649+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_02", "accounted_usd": 0.00057914, "status": "completed"}
+{"at": "2026-11-24T17:48:21.085024+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_04", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:48:22.192739+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_00", "accounted_usd": 0.0014260999999999998, "status": "completed"}
+{"at": "2026-11-24T17:48:22.197058+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_01", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:48:35.289139+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_05", "accounted_usd": 0.00156414, "status": "completed"}
+{"at": "2026-11-24T17:48:35.296273+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_05", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:48:37.471366+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_02", "accounted_usd": 0.0011366400000000002, "status": "completed"}
+{"at": "2026-11-24T17:48:37.475626+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_00", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:48:42.576550+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_05", "accounted_usd": 0.00042454, "status": "completed"}
+{"at": "2026-11-24T17:48:42.583539+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_05", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:48:48.708386+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_01", "accounted_usd": 0.00182344, "status": "completed"}
+{"at": "2026-11-24T17:48:48.716172+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_07", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:48:52.848630+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_00", "accounted_usd": 0.00105024, "status": "completed"}
+{"at": "2026-11-24T17:48:52.854871+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_01", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:48:58.946365+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_01", "accounted_usd": 0.00054782, "status": "completed"}
+{"at": "2026-11-24T17:48:58.952038+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_01", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:49:03.099443+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_05", "accounted_usd": 0.00148544, "status": "completed"}
+{"at": "2026-11-24T17:49:03.109466+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_00", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:49:03.136837+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_07", "accounted_usd": 0.00096914, "status": "completed"}
+{"at": "2026-11-24T17:49:03.143429+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_06", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:49:04.200016+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_04", "accounted_usd": 0.0032876, "status": "completed"}
+{"at": "2026-11-24T17:49:04.204966+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_03", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:49:06.313785+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_01", "accounted_usd": 0.0008341, "status": "completed"}
+{"at": "2026-11-24T17:49:06.318198+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_05", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:49:21.461177+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_00", "accounted_usd": 0.00132604, "status": "completed"}
+{"at": "2026-11-24T17:49:21.468757+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_01", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:49:27.588728+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_03", "accounted_usd": 0.00158814, "status": "completed"}
+{"at": "2026-11-24T17:49:27.596213+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_01", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:49:28.713336+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_06", "accounted_usd": 0.00188734, "status": "completed"}
+{"at": "2026-11-24T17:49:28.717680+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_07", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:49:39.836683+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_05", "accounted_usd": 0.00242754, "status": "completed"}
+{"at": "2026-11-24T17:49:39.846795+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_00", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:49:44.948910+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_07", "accounted_usd": 0.0011398399999999998, "status": "completed"}
+{"at": "2026-11-24T17:49:44.955409+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_01", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:49:48.056808+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_01", "accounted_usd": 0.0018996400000000002, "status": "completed"}
+{"at": "2026-11-24T17:49:48.062441+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_01", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:49:48.082720+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_00", "accounted_usd": 0.00055144, "status": "completed"}
+{"at": "2026-11-24T17:49:48.086935+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_05", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:50:02.247353+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_01", "accounted_usd": 0.00274844, "status": "completed"}
+{"at": "2026-11-24T17:50:02.260227+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_02", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:50:02.316506+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_01", "accounted_usd": 0.0017350999999999998, "status": "completed"}
+{"at": "2026-11-24T17:50:02.324686+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_05", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:50:03.432900+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_01", "accounted_usd": 0.0011221400000000002, "status": "completed"}
+{"at": "2026-11-24T17:50:03.442910+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_02", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:50:14.530120+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_02", "accounted_usd": 0.00092944, "status": "completed"}
+{"at": "2026-11-24T17:50:14.536814+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_05", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:50:15.644539+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_05", "accounted_usd": 0.0020896, "status": "completed"}
+{"at": "2026-11-24T17:50:15.650038+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_02", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:50:17.710783+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_02", "accounted_usd": 0.0015201, "status": "completed"}
+{"at": "2026-11-24T17:50:17.718669+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_03", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:50:23.828105+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_02", "accounted_usd": 0.0007097000000000001, "status": "completed"}
+{"at": "2026-11-24T17:50:23.835922+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_03", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:50:27.984376+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_03", "accounted_usd": 0.00057524, "status": "completed"}
+{"at": "2026-11-24T17:50:27.989327+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_03", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:50:30.100244+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_05", "accounted_usd": 0.0011474200000000001, "status": "completed"}
+{"at": "2026-11-24T17:50:30.106963+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_04", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:50:33.193819+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_05", "accounted_usd": 0.0024095, "status": "completed"}
+{"at": "2026-11-24T17:50:33.200295+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_00", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:50:47.353540+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_00", "accounted_usd": 0.00113174, "status": "completed"}
+{"at": "2026-11-24T17:50:47.363959+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_02", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:50:48.457961+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_03", "accounted_usd": 0.00203874, "status": "completed"}
+{"at": "2026-11-24T17:50:48.466131+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_00", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:50:48.492391+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_04", "accounted_usd": 0.0013054400000000002, "status": "completed"}
+{"at": "2026-11-24T17:50:48.497650+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_03", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:50:54.577379+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_03", "accounted_usd": 0.0006845, "status": "completed"}
+{"at": "2026-11-24T17:50:54.583047+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_07", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:50:56.670766+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_02", "accounted_usd": 0.0007070399999999999, "status": "completed"}
+{"at": "2026-11-24T17:50:56.674414+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_00", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:50:58.770390+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_03", "accounted_usd": 0.00228714, "status": "completed"}
+{"at": "2026-11-24T17:50:58.776310+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_03", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:50:59.868758+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_07", "accounted_usd": 0.0006355, "status": "completed"}
+{"at": "2026-11-24T17:50:59.873235+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_06", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:51:08.950659+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_00", "accounted_usd": 0.00134774, "status": "completed"}
+{"at": "2026-11-24T17:51:08.957573+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_04", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:51:14.088877+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_06", "accounted_usd": 0.00111044, "status": "completed"}
+{"at": "2026-11-24T17:51:14.094288+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_01", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:51:16.167776+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_00", "accounted_usd": 0.00148274, "status": "completed"}
+{"at": "2026-11-24T17:51:16.172000+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_02", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:51:17.255168+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_04", "accounted_usd": 0.0007965, "status": "completed"}
+{"at": "2026-11-24T17:51:17.260755+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_07", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:51:22.316662+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_01", "accounted_usd": 0.0006612, "status": "completed"}
+{"at": "2026-11-24T17:51:22.323746+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_01", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:51:27.462678+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_03", "accounted_usd": 0.00225484, "status": "completed"}
+{"at": "2026-11-24T17:51:27.471500+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_06", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:51:27.488983+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_01", "accounted_usd": 0.0005421, "status": "completed"}
+{"at": "2026-11-24T17:51:27.494185+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_00", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:51:29.557795+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_02", "accounted_usd": 0.00087924, "status": "completed"}
+{"at": "2026-11-24T17:51:29.562763+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_07", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:51:31.638922+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_07", "accounted_usd": 0.0014056, "status": "completed"}
+{"at": "2026-11-24T17:51:31.644980+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_01", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:51:35.726040+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_06", "accounted_usd": 0.0006458400000000001, "status": "completed"}
+{"at": "2026-11-24T17:51:35.730604+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_06", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:51:38.870845+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_07", "accounted_usd": 0.0009421, "status": "completed"}
+{"at": "2026-11-24T17:51:38.877934+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_07", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:51:42.961359+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_07", "accounted_usd": 0.00047252, "status": "completed"}
+{"at": "2026-11-24T17:51:42.969168+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_02", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:51:51.102050+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_01", "accounted_usd": 0.00142804, "status": "completed"}
+{"at": "2026-11-24T17:51:51.107411+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_04", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:51:51.146317+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_00", "accounted_usd": 0.00201944, "status": "completed"}
+{"at": "2026-11-24T17:51:51.150980+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_00", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:51:59.220623+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_06", "accounted_usd": 0.00199292, "status": "completed"}
+{"at": "2026-11-24T17:51:59.230354+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_05", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:52:05.322861+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_00", "accounted_usd": 0.0010546400000000001, "status": "completed"}
+{"at": "2026-11-24T17:52:05.330387+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_06", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:52:10.422891+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_02", "accounted_usd": 0.00199944, "status": "completed"}
+{"at": "2026-11-24T17:52:10.430767+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_01", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:52:11.432340+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_06", "accounted_usd": 0.0006118199999999999, "status": "completed"}
+{"at": "2026-11-24T17:52:11.437233+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_07", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:52:11.463847+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_05", "accounted_usd": 0.00072764, "status": "completed"}
+{"at": "2026-11-24T17:52:11.467778+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_04", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T17:52:16.612913+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_04", "accounted_usd": 0.0005655, "status": "completed"}
+{"at": "2026-11-24T17:52:16.619191+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_04", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:52:22.745803+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_04", "accounted_usd": 0.0007405, "status": "completed"}
+{"at": "2026-11-24T17:52:22.751866+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_03", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:52:29.827761+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_01", "accounted_usd": 0.0015861400000000002, "status": "completed"}
+{"at": "2026-11-24T17:52:29.832532+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_07", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:52:30.944377+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_07", "accounted_usd": 0.00169544, "status": "completed"}
+{"at": "2026-11-24T17:52:30.951147+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_02", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:52:41.079758+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_07", "accounted_usd": 0.00091414, "status": "completed"}
+{"at": "2026-11-24T17:52:41.086748+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_01", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:52:44.243931+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_04", "accounted_usd": 0.0038013400000000003, "status": "completed"}
+{"at": "2026-11-24T17:52:44.254522+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_07", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:52:53.329883+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_03", "accounted_usd": 0.0023961399999999997, "status": "completed"}
+{"at": "2026-11-24T17:52:53.338532+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_01", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:52:56.415833+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_01", "accounted_usd": 0.00122374, "status": "completed"}
+{"at": "2026-11-24T17:52:56.423970+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_06", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:52:56.560618+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_02", "accounted_usd": 0.00213734, "status": "completed"}
+{"at": "2026-11-24T17:52:56.565370+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_06", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:53:04.608423+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_06", "accounted_usd": 0.0007290199999999999, "status": "completed"}
+{"at": "2026-11-24T17:53:04.616528+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_07", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:53:04.638961+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_01", "accounted_usd": 0.00089464, "status": "completed"}
+{"at": "2026-11-24T17:53:04.643017+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_04", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:53:08.748520+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_06", "accounted_usd": 0.00098934, "status": "completed"}
+{"at": "2026-11-24T17:53:08.754266+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_04", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:53:14.958312+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_04", "accounted_usd": 0.00077704, "status": "completed"}
+{"at": "2026-11-24T17:53:14.976668+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_00", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:53:21.089585+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_07", "accounted_usd": 0.00240144, "status": "completed"}
+{"at": "2026-11-24T17:53:21.107474+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_04", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:53:26.179856+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_07", "accounted_usd": 0.00175874, "status": "completed"}
+{"at": "2026-11-24T17:53:26.188426+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_06", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:53:28.303031+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_04", "accounted_usd": 0.0014306400000000002, "status": "completed"}
+{"at": "2026-11-24T17:53:28.309820+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_03", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:53:34.416396+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_00", "accounted_usd": 0.00144704, "status": "completed"}
+{"at": "2026-11-24T17:53:34.423773+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_02", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:53:44.583524+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_04", "accounted_usd": 0.00195244, "status": "completed"}
+{"at": "2026-11-24T17:53:44.593969+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_04", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:54:01.756763+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_06", "accounted_usd": 0.00307514, "status": "completed"}
+{"at": "2026-11-24T17:54:01.769178+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_04", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:54:10.842700+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_02", "accounted_usd": 0.0029743400000000002, "status": "completed"}
+{"at": "2026-11-24T17:54:10.852091+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_00", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:54:13.926574+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_04", "accounted_usd": 0.00110452, "status": "completed"}
+{"at": "2026-11-24T17:54:13.934300+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_03", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:54:18.065006+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_03", "accounted_usd": 0.00420004, "status": "completed"}
+{"at": "2026-11-24T17:54:18.071501+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_01", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:54:25.176905+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_04", "accounted_usd": 0.00329614, "status": "completed"}
+{"at": "2026-11-24T17:54:25.184667+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_06", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:54:34.289383+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_01", "accounted_usd": 0.00125754, "status": "completed"}
+{"at": "2026-11-24T17:54:34.303108+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_02", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:54:36.358483+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_03", "accounted_usd": 0.00184534, "status": "completed"}
+{"at": "2026-11-24T17:54:36.391774+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_00", "accounted_usd": 0.00191344, "status": "completed"}
+{"at": "2026-11-24T17:54:36.397647+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_02", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:54:36.407446+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_05", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:54:42.407857+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_02", "accounted_usd": 0.00067914, "status": "completed"}
+{"at": "2026-11-24T17:54:42.414286+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_00", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:54:49.543986+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_02", "accounted_usd": 0.0011498399999999998, "status": "completed"}
+{"at": "2026-11-24T17:54:49.552057+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_00", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:54:49.605939+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_06", "accounted_usd": 0.00209084, "status": "completed"}
+{"at": "2026-11-24T17:54:49.613500+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_07", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:54:55.623523+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_00", "accounted_usd": 0.00097914, "status": "completed"}
+{"at": "2026-11-24T17:54:55.636057+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_00", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:54:55.654226+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_00", "accounted_usd": 0.0006935, "status": "completed"}
+{"at": "2026-11-24T17:54:55.659333+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_00", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T17:54:55.761921+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_05", "accounted_usd": 0.00154784, "status": "completed"}
+{"at": "2026-11-24T17:54:55.767913+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_00", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:55:01.882320+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_07", "accounted_usd": 0.00102702, "status": "completed"}
+{"at": "2026-11-24T17:55:01.898440+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_06", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:55:05.968036+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_00", "accounted_usd": 0.00088654, "status": "completed"}
+{"at": "2026-11-24T17:55:05.980441+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_03", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:55:12.111238+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_00", "accounted_usd": 0.00135304, "status": "completed"}
+{"at": "2026-11-24T17:55:12.117816+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_06", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:55:13.205262+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_00", "accounted_usd": 0.00154914, "status": "completed"}
+{"at": "2026-11-24T17:55:13.212338+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_06", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:55:19.341919+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_06", "accounted_usd": 0.0006692, "status": "completed"}
+{"at": "2026-11-24T17:55:19.348260+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_07", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:55:25.454654+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_03", "accounted_usd": 0.0016965, "status": "completed"}
+{"at": "2026-11-24T17:55:25.459575+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_01", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:55:32.570503+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_06", "accounted_usd": 0.00166744, "status": "completed"}
+{"at": "2026-11-24T17:55:32.578315+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_07", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:55:34.667699+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_06", "accounted_usd": 0.00271804, "status": "completed"}
+{"at": "2026-11-24T17:55:34.673892+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_02", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:55:39.849385+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_07", "accounted_usd": 0.0017021400000000002, "status": "completed"}
+{"at": "2026-11-24T17:55:39.857889+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_03", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:55:42.911642+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_07", "accounted_usd": 0.00088064, "status": "completed"}
+{"at": "2026-11-24T17:55:42.917940+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_07", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:55:44.014388+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_01", "accounted_usd": 0.00141374, "status": "completed"}
+{"at": "2026-11-24T17:55:44.026360+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_07", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:55:47.121359+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_03", "accounted_usd": 0.0007992, "status": "completed"}
+{"at": "2026-11-24T17:55:47.127452+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_02:rollout_03", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:55:52.245820+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_02:rollout_03", "accounted_usd": 0.0006435, "status": "completed"}
+{"at": "2026-11-24T17:55:52.254123+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_03", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:55:52.311943+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_02", "accounted_usd": 0.0017111, "status": "completed"}
+{"at": "2026-11-24T17:55:52.322683+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_07", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:55:56.373412+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_07", "accounted_usd": 0.0014737, "status": "completed"}
+{"at": "2026-11-24T17:55:56.381687+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_00", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:56:04.512708+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_03", "accounted_usd": 0.0010194400000000001, "status": "completed"}
+{"at": "2026-11-24T17:56:04.520988+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_07", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:56:10.639794+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_07", "accounted_usd": 0.0025344400000000002, "status": "completed"}
+{"at": "2026-11-24T17:56:10.649355+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_05", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:56:16.743454+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_07", "accounted_usd": 0.00100604, "status": "completed"}
+{"at": "2026-11-24T17:56:16.754438+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_06", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:56:19.902902+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_07", "accounted_usd": 0.0023401399999999997, "status": "completed"}
+{"at": "2026-11-24T17:56:19.909512+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_02", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:56:20.924500+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_00", "accounted_usd": 0.0020727, "status": "completed"}
+{"at": "2026-11-24T17:56:20.931910+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_01", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:56:23.065693+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_06", "accounted_usd": 0.00044164, "status": "completed"}
+{"at": "2026-11-24T17:56:23.071922+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_06", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:56:26.142299+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_01", "accounted_usd": 0.0005325, "status": "completed"}
+{"at": "2026-11-24T17:56:26.147450+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_00", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:56:28.267044+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_05", "accounted_usd": 0.0012003399999999998, "status": "completed"}
+{"at": "2026-11-24T17:56:28.274378+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_04", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:56:35.392118+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_00", "accounted_usd": 0.00084714, "status": "completed"}
+{"at": "2026-11-24T17:56:35.399837+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_03", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:56:35.425324+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_02", "accounted_usd": 0.00130714, "status": "completed"}
+{"at": "2026-11-24T17:56:35.430580+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_07", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:56:36.485555+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_06", "accounted_usd": 0.00102344, "status": "completed"}
+{"at": "2026-11-24T17:56:36.491215+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_07", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:56:46.708181+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_07", "accounted_usd": 0.00082344, "status": "completed"}
+{"at": "2026-11-24T17:56:46.718815+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_02", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:56:55.817566+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_03", "accounted_usd": 0.0019505999999999998, "status": "completed"}
+{"at": "2026-11-24T17:56:55.827849+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_03", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:56:55.893947+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_04", "accounted_usd": 0.00249314, "status": "completed"}
+{"at": "2026-11-24T17:56:55.901192+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_00", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T17:57:04.928644+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_03", "accounted_usd": 0.0007124400000000001, "status": "completed"}
+{"at": "2026-11-24T17:57:04.939921+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_04", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:57:08.005474+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_00", "accounted_usd": 0.00089764, "status": "completed"}
+{"at": "2026-11-24T17:57:08.015644+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_06", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:57:10.141016+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_02", "accounted_usd": 0.00189174, "status": "completed"}
+{"at": "2026-11-24T17:57:10.149597+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_06", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:57:14.232502+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_04", "accounted_usd": 0.00061244, "status": "completed"}
+{"at": "2026-11-24T17:57:14.240372+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_02", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:57:31.445209+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_06", "accounted_usd": 0.0017571400000000001, "status": "completed"}
+{"at": "2026-11-24T17:57:31.458884+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_04", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:57:32.536931+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_02", "accounted_usd": 0.0014412000000000001, "status": "completed"}
+{"at": "2026-11-24T17:57:32.543396+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_07", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T17:57:42.844159+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_07", "accounted_usd": 0.00564444, "status": "completed"}
+{"at": "2026-11-24T17:57:42.850485+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_02", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:57:43.875232+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_04", "accounted_usd": 0.0011960999999999999, "status": "completed"}
+{"at": "2026-11-24T17:57:43.881028+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_06", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:57:46.124601+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_07", "accounted_usd": 0.0009023400000000001, "status": "completed"}
+{"at": "2026-11-24T17:57:46.128719+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_01", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:57:48.398975+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_06", "accounted_usd": 0.0024824400000000003, "status": "completed"}
+{"at": "2026-11-24T17:57:48.408605+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_06", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T17:57:51.742059+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_01", "accounted_usd": 0.00043041999999999993, "status": "completed"}
+{"at": "2026-11-24T17:57:51.751931+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_00", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:57:53.149753+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_02", "accounted_usd": 0.00085892, "status": "completed"}
+{"at": "2026-11-24T17:57:53.154720+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_00:rollout_00", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:57:53.287745+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_06", "accounted_usd": 0.00068804, "status": "completed"}
+{"at": "2026-11-24T17:57:53.292661+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_04", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:57:57.730596+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_06", "accounted_usd": 0.0009561, "status": "completed"}
+{"at": "2026-11-24T17:57:57.736552+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_01", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:57:58.877731+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_00:rollout_00", "accounted_usd": 0.0005377, "status": "completed"}
+{"at": "2026-11-24T17:57:58.885563+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_06", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:58:03.326252+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_04", "accounted_usd": 0.00066174, "status": "completed"}
+{"at": "2026-11-24T17:58:03.338259+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_00", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:58:05.782274+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_01", "accounted_usd": 0.00052292, "status": "completed"}
+{"at": "2026-11-24T17:58:05.789321+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_05", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T17:58:11.256713+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_00", "accounted_usd": 0.00143784, "status": "completed"}
+{"at": "2026-11-24T17:58:11.261925+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_02", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T17:58:17.406464+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_02", "accounted_usd": 0.00047242, "status": "completed"}
+{"at": "2026-11-24T17:58:17.413420+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_01", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:58:20.694333+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_00", "accounted_usd": 0.00131174, "status": "completed"}
+{"at": "2026-11-24T17:58:20.703332+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_05", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:58:32.190013+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_05", "accounted_usd": 0.0008784400000000001, "status": "completed"}
+{"at": "2026-11-24T17:58:32.201573+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_00", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T17:58:34.495307+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_06", "accounted_usd": 0.00242944, "status": "completed"}
+{"at": "2026-11-24T17:58:34.501186+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_05", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T17:58:41.783360+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_05", "accounted_usd": 0.00297104, "status": "completed"}
+{"at": "2026-11-24T17:58:41.793131+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_02", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T17:58:48.049408+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_05", "accounted_usd": 0.0012952, "status": "completed"}
+{"at": "2026-11-24T17:58:48.060364+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_06", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T17:58:48.113098+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_02:rollout_01", "accounted_usd": 0.00259244, "status": "completed"}
+{"at": "2026-11-24T17:58:48.119884+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_04", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T17:59:00.396851+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_06", "accounted_usd": 0.00093374, "status": "completed"}
+{"at": "2026-11-24T17:59:00.406231+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_01", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T17:59:02.724798+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_02", "accounted_usd": 0.00161544, "status": "completed"}
+{"at": "2026-11-24T17:59:02.734700+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_00", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:59:04.159797+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_00", "accounted_usd": 0.00309084, "status": "completed"}
+{"at": "2026-11-24T17:59:04.168012+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_06", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T17:59:08.258944+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_01", "accounted_usd": 0.0007986, "status": "completed"}
+{"at": "2026-11-24T17:59:08.270498+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_06", "accounted_usd": 0.010149}
+{"at": "2026-11-24T17:59:08.677190+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_00", "accounted_usd": 0.0006475, "status": "completed"}
+{"at": "2026-11-24T17:59:08.684527+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_02", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T17:59:20.077746+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_05:rollout_06", "accounted_usd": 0.00118344, "status": "completed"}
+{"at": "2026-11-24T17:59:20.091341+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_04", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:59:25.493712+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_04", "accounted_usd": 0.0005735, "status": "completed"}
+{"at": "2026-11-24T17:59:25.500931+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_07", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:59:37.637690+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_07", "accounted_usd": 0.00083124, "status": "completed"}
+{"at": "2026-11-24T17:59:37.644149+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_03", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T17:59:40.262739+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_04", "accounted_usd": 0.00484074, "status": "completed"}
+{"at": "2026-11-24T17:59:40.271725+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_00", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T17:59:42.461246+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_06", "accounted_usd": 0.00305014, "status": "completed"}
+{"at": "2026-11-24T17:59:42.467264+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_02", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T17:59:54.877557+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_02", "accounted_usd": 0.00385304, "status": "completed"}
+{"at": "2026-11-24T17:59:54.888183+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_02", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T17:59:58.127843+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_02", "accounted_usd": 0.00121124, "status": "completed"}
+{"at": "2026-11-24T17:59:58.133051+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_06", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T18:00:01.769368+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_03", "accounted_usd": 0.0023717, "status": "completed"}
+{"at": "2026-11-24T18:00:01.780817+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_07", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:00:08.986239+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_00", "accounted_usd": 0.00226314, "status": "completed"}
+{"at": "2026-11-24T18:00:08.998279+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_02", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T18:00:15.444384+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_07", "accounted_usd": 0.0012931, "status": "completed"}
+{"at": "2026-11-24T18:00:15.453798+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_01", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T18:00:21.094463+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_02", "accounted_usd": 0.00223014, "status": "completed"}
+{"at": "2026-11-24T18:00:21.106812+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_06", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T18:00:26.998940+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_01", "accounted_usd": 0.00099604, "status": "completed"}
+{"at": "2026-11-24T18:00:27.006831+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_01", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T18:00:29.617707+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_06", "accounted_usd": 0.0026565399999999998, "status": "completed"}
+{"at": "2026-11-24T18:00:29.625776+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_03", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:00:44.008265+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_06", "accounted_usd": 0.0021855, "status": "completed"}
+{"at": "2026-11-24T18:00:44.017777+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_01", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T18:00:45.161957+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_02", "accounted_usd": 0.00288944, "status": "completed"}
+{"at": "2026-11-24T18:00:45.168165+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_07", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T18:00:46.190674+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_01", "accounted_usd": 0.00156324, "status": "completed"}
+{"at": "2026-11-24T18:00:46.196944+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_06", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:00:51.437524+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_06", "accounted_usd": 0.0005605, "status": "completed"}
+{"at": "2026-11-24T18:00:51.446896+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_04", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T18:00:55.048383+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_13:rollout_01", "accounted_usd": 0.00078644, "status": "completed"}
+{"at": "2026-11-24T18:00:55.060261+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_03", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:01:00.194303+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_07", "accounted_usd": 0.00118674, "status": "completed"}
+{"at": "2026-11-24T18:01:00.201378+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_09:rollout_02", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T18:01:04.371778+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_03", "accounted_usd": 0.0029481399999999997, "status": "completed"}
+{"at": "2026-11-24T18:01:04.380506+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_04", "accounted_usd": 0.010149}
+{"at": "2026-11-24T18:01:14.589428+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_03", "accounted_usd": 0.0015741400000000001, "status": "completed"}
+{"at": "2026-11-24T18:01:14.597193+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_04", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T18:01:15.684397+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_09:rollout_02", "accounted_usd": 0.00136174, "status": "completed"}
+{"at": "2026-11-24T18:01:15.690482+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_06", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T18:01:17.794472+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_04", "accounted_usd": 0.00238842, "status": "completed"}
+{"at": "2026-11-24T18:01:17.800265+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_01", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T18:01:23.905991+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_04", "accounted_usd": 0.00070464, "status": "completed"}
+{"at": "2026-11-24T18:01:23.913226+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_02", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:01:33.062618+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_04", "accounted_usd": 0.0021511399999999997, "status": "completed"}
+{"at": "2026-11-24T18:01:33.075421+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_03", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T18:01:34.067053+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_01", "accounted_usd": 0.0013704400000000001, "status": "completed"}
+{"at": "2026-11-24T18:01:34.074170+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_07", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:01:37.267434+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_06", "accounted_usd": 0.00182774, "status": "completed"}
+{"at": "2026-11-24T18:01:37.278337+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_01", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:01:38.331716+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_02", "accounted_usd": 0.00103314, "status": "completed"}
+{"at": "2026-11-24T18:01:38.339977+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_07", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T18:02:00.477911+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_07", "accounted_usd": 0.0018931400000000002, "status": "completed"}
+{"at": "2026-11-24T18:02:00.490279+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_04", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:02:02.626324+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_03", "accounted_usd": 0.0020796, "status": "completed"}
+{"at": "2026-11-24T18:02:02.634408+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_03", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T18:02:06.855420+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_07", "accounted_usd": 0.0023780999999999997, "status": "completed"}
+{"at": "2026-11-24T18:02:06.863295+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_00", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T18:02:15.963350+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_01", "accounted_usd": 0.0030271399999999998, "status": "completed"}
+{"at": "2026-11-24T18:02:15.972230+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_05", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:02:17.039135+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_00", "accounted_usd": 0.00079782, "status": "completed"}
+{"at": "2026-11-24T18:02:17.046381+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_07:rollout_07", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T18:02:22.172481+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_08:rollout_03", "accounted_usd": 0.00117364, "status": "completed"}
+{"at": "2026-11-24T18:02:22.179444+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_01", "accounted_usd": 0.010149}
+{"at": "2026-11-24T18:02:24.260429+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_04", "accounted_usd": 0.0016661400000000002, "status": "completed"}
+{"at": "2026-11-24T18:02:24.266733+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_05", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:02:25.276349+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_07:rollout_07", "accounted_usd": 0.0007206000000000001, "status": "completed"}
+{"at": "2026-11-24T18:02:25.282106+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_06", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:02:31.468107+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_05", "accounted_usd": 0.0012450999999999999, "status": "completed"}
+{"at": "2026-11-24T18:02:31.480432+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_04", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T18:02:38.562863+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_05", "accounted_usd": 0.00101314, "status": "completed"}
+{"at": "2026-11-24T18:02:38.571863+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_06", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:02:42.688665+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_06", "accounted_usd": 0.00157482, "status": "completed"}
+{"at": "2026-11-24T18:02:42.696732+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_05", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T18:02:45.730720+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_04", "accounted_usd": 0.00098144, "status": "completed"}
+{"at": "2026-11-24T18:02:45.737363+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_03", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:02:47.878490+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_06", "accounted_usd": 0.0008391000000000001, "status": "completed"}
+{"at": "2026-11-24T18:02:47.888265+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_03", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T18:02:53.946585+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_05", "accounted_usd": 0.0009743400000000001, "status": "completed"}
+{"at": "2026-11-24T18:02:53.955648+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_00", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T18:02:56.105934+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_14:rollout_01", "accounted_usd": 0.00255014, "status": "completed"}
+{"at": "2026-11-24T18:02:56.111341+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_07", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T18:03:00.188615+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_03:rollout_00", "accounted_usd": 0.00049104, "status": "completed"}
+{"at": "2026-11-24T18:03:00.194763+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_01", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T18:03:03.306773+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_03", "accounted_usd": 0.00124814, "status": "completed"}
+{"at": "2026-11-24T18:03:03.313734+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_00", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:03:04.377249+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_03", "accounted_usd": 0.00120944, "status": "completed"}
+{"at": "2026-11-24T18:03:04.384421+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_07", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:03:08.513382+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_01", "accounted_usd": 0.00051234, "status": "completed"}
+{"at": "2026-11-24T18:03:08.523923+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_04:rollout_07", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:03:14.584452+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_07", "accounted_usd": 0.0012463399999999999, "status": "completed"}
+{"at": "2026-11-24T18:03:14.592590+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_07", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T18:03:19.733058+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_04:rollout_07", "accounted_usd": 0.00072214, "status": "completed"}
+{"at": "2026-11-24T18:03:19.740475+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_05:rollout_02", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:03:25.868967+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_07", "accounted_usd": 0.0010711, "status": "completed"}
+{"at": "2026-11-24T18:03:25.875622+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_02", "accounted_usd": 0.010127759999999998}
+{"at": "2026-11-24T18:03:39.027145+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_07", "accounted_usd": 0.00257514, "status": "completed"}
+{"at": "2026-11-24T18:03:39.037863+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_03", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:03:41.123906+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_05:rollout_02", "accounted_usd": 0.0016965, "status": "completed"}
+{"at": "2026-11-24T18:03:41.144169+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_05", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T18:03:50.312403+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_10:rollout_02", "accounted_usd": 0.00174344, "status": "completed"}
+{"at": "2026-11-24T18:03:50.324811+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_00", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:03:50.350842+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_03", "accounted_usd": 0.0009283, "status": "completed"}
+{"at": "2026-11-24T18:03:50.357685+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_10:rollout_01", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:03:51.381913+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_05", "accounted_usd": 0.00057604, "status": "completed"}
+{"at": "2026-11-24T18:03:51.389166+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_02", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T18:03:51.521658+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_00", "accounted_usd": 0.00362414, "status": "completed"}
+{"at": "2026-11-24T18:03:51.530249+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_07", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T18:03:59.580866+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_02", "accounted_usd": 0.0007937, "status": "completed"}
+{"at": "2026-11-24T18:03:59.586460+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_03", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T18:03:59.608013+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_00", "accounted_usd": 0.0008178199999999999, "status": "completed"}
+{"at": "2026-11-24T18:03:59.614677+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_01:rollout_00", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T18:04:05.674430+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_07", "accounted_usd": 0.00090224, "status": "completed"}
+{"at": "2026-11-24T18:04:05.683305+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_02", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T18:04:08.737843+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_10:rollout_01", "accounted_usd": 0.00124314, "status": "completed"}
+{"at": "2026-11-24T18:04:08.743153+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_03", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T18:04:12.833478+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_03", "accounted_usd": 0.00103764, "status": "completed"}
+{"at": "2026-11-24T18:04:12.849180+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_07:rollout_06", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T18:04:20.934708+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_02", "accounted_usd": 0.0009325399999999999, "status": "completed"}
+{"at": "2026-11-24T18:04:20.948939+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_05", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:04:23.135285+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_01:rollout_00", "accounted_usd": 0.0020434200000000002, "status": "completed"}
+{"at": "2026-11-24T18:04:23.151340+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_00", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T18:04:23.191134+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_03", "accounted_usd": 0.00111404, "status": "completed"}
+{"at": "2026-11-24T18:04:23.198654+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_00", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T18:04:28.170841+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_05", "accounted_usd": 0.00060082, "status": "completed"}
+{"at": "2026-11-24T18:04:28.177735+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_00", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:04:28.217559+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_00", "accounted_usd": 0.0005736000000000001, "status": "completed"}
+{"at": "2026-11-24T18:04:28.222182+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_04", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T18:04:34.337624+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_00", "accounted_usd": 0.00043084, "status": "completed"}
+{"at": "2026-11-24T18:04:34.346309+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_05", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:04:37.408894+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_00", "accounted_usd": 0.00106554, "status": "completed"}
+{"at": "2026-11-24T18:04:37.414380+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_07", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T18:04:37.550113+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_07:rollout_06", "accounted_usd": 0.00155024, "status": "completed"}
+{"at": "2026-11-24T18:04:37.556577+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_05", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T18:04:44.626426+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_04", "accounted_usd": 0.00093374, "status": "completed"}
+{"at": "2026-11-24T18:04:44.637205+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_01", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:04:45.735844+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_07", "accounted_usd": 0.00053374, "status": "completed"}
+{"at": "2026-11-24T18:04:45.741285+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_01", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T18:04:51.834304+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_05", "accounted_usd": 0.0013200999999999998, "status": "completed"}
+{"at": "2026-11-24T18:04:51.842588+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_04", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T18:05:00.978236+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_01", "accounted_usd": 0.00094414, "status": "completed"}
+{"at": "2026-11-24T18:05:00.985624+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_07", "accounted_usd": 0.01011408}
+{"at": "2026-11-24T18:05:03.153652+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_01:rollout_05", "accounted_usd": 0.00188404, "status": "completed"}
+{"at": "2026-11-24T18:05:03.163915+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_01:rollout_04", "accounted_usd": 0.01011732}
+{"at": "2026-11-24T18:05:03.218660+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_01", "accounted_usd": 0.00133084, "status": "completed"}
+{"at": "2026-11-24T18:05:03.231869+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_04", "accounted_usd": 0.01012128}
+{"at": "2026-11-24T18:05:05.215007+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_04", "accounted_usd": 0.00082604, "status": "completed"}
+{"at": "2026-11-24T18:05:05.227688+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_14:rollout_04", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:05:18.415341+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_11:rollout_07", "accounted_usd": 0.0009990399999999999, "status": "completed"}
+{"at": "2026-11-24T18:05:18.428146+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_13:rollout_03", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:05:23.457868+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_14:rollout_04", "accounted_usd": 0.0014502, "status": "completed"}
+{"at": "2026-11-24T18:05:23.465002+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_05", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T18:05:31.565960+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_09:rollout_04", "accounted_usd": 0.00172104, "status": "completed"}
+{"at": "2026-11-24T18:05:31.577523+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_02", "accounted_usd": 0.010149}
+{"at": "2026-11-24T18:05:40.647541+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_05", "accounted_usd": 0.00108574, "status": "completed"}
+{"at": "2026-11-24T18:05:40.656296+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_03", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T18:05:40.699409+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_01:rollout_04", "accounted_usd": 0.00251574, "status": "completed"}
+{"at": "2026-11-24T18:05:40.706321+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_04", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T18:05:43.691421+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_13:rollout_03", "accounted_usd": 0.0019085, "status": "completed"}
+{"at": "2026-11-24T18:05:43.700234+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_14:rollout_04", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T18:05:48.838031+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_06:rollout_02", "accounted_usd": 0.00127114, "status": "completed"}
+{"at": "2026-11-24T18:05:48.845504+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_06", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T18:05:54.928119+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_06", "accounted_usd": 0.00059742, "status": "completed"}
+{"at": "2026-11-24T18:05:54.935021+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_02", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:06:03.055186+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_02", "accounted_usd": 0.0007772, "status": "completed"}
+{"at": "2026-11-24T18:06:03.067306+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_11:rollout_02", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:06:05.169967+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_03", "accounted_usd": 0.00196674, "status": "completed"}
+{"at": "2026-11-24T18:06:05.176642+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_08:rollout_01", "accounted_usd": 0.01011444}
+{"at": "2026-11-24T18:06:10.276503+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_11:rollout_02", "accounted_usd": 0.0007071, "status": "completed"}
+{"at": "2026-11-24T18:06:10.287544+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_07", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T18:06:11.355259+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_14:rollout_04", "accounted_usd": 0.00188884, "status": "completed"}
+{"at": "2026-11-24T18:06:11.364667+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_10:rollout_02", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:06:11.380873+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_08:rollout_01", "accounted_usd": 0.0006027000000000001, "status": "completed"}
+{"at": "2026-11-24T18:06:11.385875+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_02", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T18:06:12.516869+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_12:rollout_04", "accounted_usd": 0.00219944, "status": "completed"}
+{"at": "2026-11-24T18:06:12.525023+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_03", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:06:17.629664+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_02", "accounted_usd": 0.00045282, "status": "completed"}
+{"at": "2026-11-24T18:06:17.636300+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_05:rollout_02", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:06:18.796413+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_03", "accounted_usd": 0.0006432, "status": "completed"}
+{"at": "2026-11-24T18:06:18.801621+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_15:rollout_05", "accounted_usd": 0.010111920000000002}
+{"at": "2026-11-24T18:06:19.898162+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_07:rollout_07", "accounted_usd": 0.00061254, "status": "completed"}
+{"at": "2026-11-24T18:06:19.902577+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_04", "accounted_usd": 0.010115879999999999}
+{"at": "2026-11-24T18:06:26.053943+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_10:rollout_02", "accounted_usd": 0.0013785, "status": "completed"}
+{"at": "2026-11-24T18:06:26.067948+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_02", "accounted_usd": 0.010121999999999999}
+{"at": "2026-11-24T18:06:34.150499+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_15:rollout_05", "accounted_usd": 0.00078024, "status": "completed"}
+{"at": "2026-11-24T18:06:34.160361+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_13:rollout_05", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:06:38.297675+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_00:rollout_02", "accounted_usd": 0.0006586399999999999, "status": "completed"}
+{"at": "2026-11-24T18:06:38.303917+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_09:rollout_03", "accounted_usd": 0.010113720000000001}
+{"at": "2026-11-24T18:06:38.336937+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_05:rollout_02", "accounted_usd": 0.00140514, "status": "completed"}
+{"at": "2026-11-24T18:06:38.344377+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_12:rollout_07", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T18:06:43.469005+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_15:rollout_04", "accounted_usd": 0.00127154, "status": "completed"}
+{"at": "2026-11-24T18:06:43.479582+00:00", "event": "started", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_03", "accounted_usd": 0.010124159999999998}
+{"at": "2026-11-24T18:06:48.572130+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_09:rollout_03", "accounted_usd": 0.0011091, "status": "completed"}
+{"at": "2026-11-24T18:06:48.588089+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_03:rollout_00", "accounted_usd": 0.010106519999999999}
+{"at": "2026-11-24T18:06:58.736023+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_03:rollout_00", "accounted_usd": 0.0009154199999999999, "status": "completed"}
+{"at": "2026-11-24T18:06:58.744708+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_02:rollout_05", "accounted_usd": 0.010123799999999999}
+{"at": "2026-11-24T18:06:58.772980+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_12:rollout_07", "accounted_usd": 0.0013288199999999999, "status": "completed"}
+{"at": "2026-11-24T18:06:58.779125+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_00:rollout_03", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T18:06:59.874635+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_direct:group_04:rollout_03", "accounted_usd": 0.00073244, "status": "completed"}
+{"at": "2026-11-24T18:06:59.879214+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_04:rollout_00", "accounted_usd": 0.0101166}
+{"at": "2026-11-24T18:07:00.960214+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_13:rollout_05", "accounted_usd": 0.0014701400000000002, "status": "completed"}
+{"at": "2026-11-24T18:07:00.968842+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_06:rollout_00", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:07:09.404817+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_04:rollout_00", "accounted_usd": 0.0007565, "status": "completed"}
+{"at": "2026-11-24T18:07:09.422635+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_08:rollout_00", "accounted_usd": 0.01011804}
+{"at": "2026-11-24T18:07:10.619506+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_06:rollout_00", "accounted_usd": 0.00067952, "status": "completed"}
+{"at": "2026-11-24T18:07:10.627465+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_11:rollout_06", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T18:07:10.661209+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_00:rollout_03", "accounted_usd": 0.00073634, "status": "completed"}
+{"at": "2026-11-24T18:07:10.671369+00:00", "event": "started", "operation": "sample:cal_v1:id_math:group_15:rollout_05", "accounted_usd": 0.010108319999999999}
+{"at": "2026-11-24T18:07:24.677761+00:00", "event": "finished", "operation": "sample:cal_v1:id_math:group_15:rollout_05", "accounted_usd": 0.0012836, "status": "completed"}
+{"at": "2026-11-24T18:07:24.691997+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_06:rollout_03", "accounted_usd": 0.01014504}
+{"at": "2026-11-24T18:07:34.804303+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_08:rollout_00", "accounted_usd": 0.0014393399999999999, "status": "completed"}
+{"at": "2026-11-24T18:07:34.810344+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_03:rollout_06", "accounted_usd": 0.010110119999999998}
+{"at": "2026-11-24T18:07:36.914169+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_06:rollout_03", "accounted_usd": 0.00071184, "status": "completed"}
+{"at": "2026-11-24T18:07:36.919714+00:00", "event": "started", "operation": "sample:cal_v1:no_id_math:group_12:rollout_01", "accounted_usd": 0.0101202}
+{"at": "2026-11-24T18:07:38.043494+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_11:rollout_06", "accounted_usd": 0.00177874, "status": "completed"}
+{"at": "2026-11-24T18:08:03.264339+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_03:rollout_06", "accounted_usd": 0.00163274, "status": "completed"}
+{"at": "2026-11-24T18:08:06.381366+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_02:rollout_05", "accounted_usd": 0.00389014, "status": "completed"}
+{"at": "2026-11-24T18:08:14.495624+00:00", "event": "finished", "operation": "sample:cal_v1:no_id_math:group_12:rollout_01", "accounted_usd": 0.00221714, "status": "completed"}
+{"at": "2026-11-24T18:08:23.818420+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_01", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:08:23.830035+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_00", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:08:23.841631+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_05", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:08:23.850679+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_03", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:08:35.200653+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_01", "accounted_usd": 0.00072214, "status": "completed"}
+{"at": "2026-11-24T18:08:35.209171+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_04", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:08:39.331092+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_00", "accounted_usd": 0.0011925, "status": "completed"}
+{"at": "2026-11-24T18:08:39.337038+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_02", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:08:40.397755+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_03", "accounted_usd": 0.00101602, "status": "completed"}
+{"at": "2026-11-24T18:08:40.407335+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_05", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:08:49.515524+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_02", "accounted_usd": 0.00069252, "status": "completed"}
+{"at": "2026-11-24T18:08:49.524323+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_06", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:08:49.545864+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_04", "accounted_usd": 0.00088422, "status": "completed"}
+{"at": "2026-11-24T18:08:49.551679+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_01", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:08:54.600415+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_05", "accounted_usd": 0.0023342399999999996, "status": "completed"}
+{"at": "2026-11-24T18:08:54.608672+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_07", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:08:58.707884+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_05", "accounted_usd": 0.0013702200000000001, "status": "completed"}
+{"at": "2026-11-24T18:08:58.715924+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_07", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:09:11.825430+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_07", "accounted_usd": 0.0008409800000000001, "status": "completed"}
+{"at": "2026-11-24T18:09:11.834143+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_02", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:09:17.922365+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_07", "accounted_usd": 0.00143552, "status": "completed"}
+{"at": "2026-11-24T18:09:17.932730+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_06", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:09:23.049280+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_06", "accounted_usd": 0.0018253199999999999, "status": "completed"}
+{"at": "2026-11-24T18:09:23.058874+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_02", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:09:26.148599+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_02", "accounted_usd": 0.00104064, "status": "completed"}
+{"at": "2026-11-24T18:09:26.156735+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_01", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:09:26.232692+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_01", "accounted_usd": 0.00292492, "status": "completed"}
+{"at": "2026-11-24T18:09:26.239676+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_02", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:09:27.268559+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_06", "accounted_usd": 0.0007419200000000001, "status": "completed"}
+{"at": "2026-11-24T18:09:27.276472+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_04", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:09:33.385745+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_02", "accounted_usd": 0.00060414, "status": "completed"}
+{"at": "2026-11-24T18:09:33.393027+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_05", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:09:50.508865+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_05", "accounted_usd": 0.00093214, "status": "completed"}
+{"at": "2026-11-24T18:09:50.515852+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_05", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:09:54.636563+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_02", "accounted_usd": 0.00196268, "status": "completed"}
+{"at": "2026-11-24T18:09:54.645832+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_00", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:10:08.935221+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_00", "accounted_usd": 0.0011008399999999998, "status": "completed"}
+{"at": "2026-11-24T18:10:08.959116+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_02", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:10:13.931683+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_01", "accounted_usd": 0.00312798, "status": "completed"}
+{"at": "2026-11-24T18:10:13.940865+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_06", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:10:18.992417+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_04", "accounted_usd": 0.00296698, "status": "completed"}
+{"at": "2026-11-24T18:10:18.998055+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_05", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:10:29.083694+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_06", "accounted_usd": 0.0010439800000000001, "status": "completed"}
+{"at": "2026-11-24T18:10:29.091578+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_05", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:10:38.223229+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_05", "accounted_usd": 0.00059664, "status": "completed"}
+{"at": "2026-11-24T18:10:38.238293+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_05", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:10:40.366387+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_05", "accounted_usd": 0.0037168400000000003, "status": "completed"}
+{"at": "2026-11-24T18:10:40.373664+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_00", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:10:48.808179+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_02", "accounted_usd": 0.00313922, "status": "completed"}
+{"at": "2026-11-24T18:10:48.818685+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_04", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:10:50.889275+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_00", "accounted_usd": 0.0009023600000000001, "status": "completed"}
+{"at": "2026-11-24T18:10:50.899896+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_04", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:11:09.045751+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_04", "accounted_usd": 0.00120468, "status": "completed"}
+{"at": "2026-11-24T18:11:09.066873+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_05", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:11:17.187542+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_05", "accounted_usd": 0.0040696199999999995, "status": "completed"}
+{"at": "2026-11-24T18:11:17.198611+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_03", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:11:18.374145+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_04", "accounted_usd": 0.00263614, "status": "completed"}
+{"at": "2026-11-24T18:11:18.379994+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_02", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:11:25.523275+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_05", "accounted_usd": 0.00343692, "status": "completed"}
+{"at": "2026-11-24T18:11:25.533183+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_04", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:11:30.570084+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_02", "accounted_usd": 0.00073934, "status": "completed"}
+{"at": "2026-11-24T18:11:30.578924+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_03", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:11:34.693378+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_05", "accounted_usd": 0.00179284, "status": "completed"}
+{"at": "2026-11-24T18:11:34.700828+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_01", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:11:35.781796+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_03", "accounted_usd": 0.00113024, "status": "completed"}
+{"at": "2026-11-24T18:11:35.788044+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_06", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:11:42.905263+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_04", "accounted_usd": 0.00134244, "status": "completed"}
+{"at": "2026-11-24T18:11:42.912646+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_05", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:11:50.994098+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_06", "accounted_usd": 0.00113768, "status": "completed"}
+{"at": "2026-11-24T18:11:51.000265+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_04", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:12:10.141923+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_05", "accounted_usd": 0.0015776800000000001, "status": "completed"}
+{"at": "2026-11-24T18:12:10.152551+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_01", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:12:17.264809+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_04", "accounted_usd": 0.00199642, "status": "completed"}
+{"at": "2026-11-24T18:12:17.276033+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_01", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:12:26.417137+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_03", "accounted_usd": 0.00402198, "status": "completed"}
+{"at": "2026-11-24T18:12:26.427999+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_05", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:12:29.517535+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_01", "accounted_usd": 0.0040526799999999995, "status": "completed"}
+{"at": "2026-11-24T18:12:29.530012+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_03", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:12:38.563580+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_05", "accounted_usd": 0.0006146799999999999, "status": "completed"}
+{"at": "2026-11-24T18:12:38.569104+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_07", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:12:58.673731+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_03", "accounted_usd": 0.0016906400000000002, "status": "completed"}
+{"at": "2026-11-24T18:12:58.685129+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_03", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:12:59.834250+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_01", "accounted_usd": 0.00277268, "status": "completed"}
+{"at": "2026-11-24T18:12:59.841506+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_07", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:13:07.914092+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_01", "accounted_usd": 0.00317964, "status": "completed"}
+{"at": "2026-11-24T18:13:07.921909+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_06", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:13:17.076959+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_03", "accounted_usd": 0.00118844, "status": "completed"}
+{"at": "2026-11-24T18:13:17.087148+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_00", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:13:18.172612+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_07", "accounted_usd": 0.00106218, "status": "completed"}
+{"at": "2026-11-24T18:13:18.179935+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_00", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:13:27.322651+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_07", "accounted_usd": 0.00318324, "status": "completed"}
+{"at": "2026-11-24T18:13:27.332278+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_06", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:13:29.419458+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_06", "accounted_usd": 0.00130424, "status": "completed"}
+{"at": "2026-11-24T18:13:29.428947+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_07", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:13:31.493912+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_00", "accounted_usd": 0.00096838, "status": "completed"}
+{"at": "2026-11-24T18:13:31.501454+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_06", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:13:44.629120+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_00", "accounted_usd": 0.00189024, "status": "completed"}
+{"at": "2026-11-24T18:13:44.643614+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_02", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:14:18.006494+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_06", "accounted_usd": 0.00348644, "status": "completed"}
+{"at": "2026-11-24T18:14:18.033927+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_07", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:14:30.075466+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_06", "accounted_usd": 0.00410098, "status": "completed"}
+{"at": "2026-11-24T18:14:30.087558+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_00", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:14:30.165265+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_07", "accounted_usd": 0.00450868, "status": "completed"}
+{"at": "2026-11-24T18:14:30.171415+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_06", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:15:00.651364+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_06", "accounted_usd": 0.00221134, "status": "completed"}
+{"at": "2026-11-24T18:15:00.669901+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_03", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:15:05.728011+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_07", "accounted_usd": 0.0032616399999999997, "status": "completed"}
+{"at": "2026-11-24T18:15:05.738716+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_06", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:15:19.829081+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_06", "accounted_usd": 0.00085098, "status": "completed"}
+{"at": "2026-11-24T18:15:19.842233+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_00", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:15:25.040662+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_02", "accounted_usd": 0.00674838, "status": "completed"}
+{"at": "2026-11-24T18:15:25.050808+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_05", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:15:29.029134+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_03", "accounted_usd": 0.00177618, "status": "completed"}
+{"at": "2026-11-24T18:15:29.036597+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_04", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:15:33.191865+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_00", "accounted_usd": 0.00444268, "status": "completed"}
+{"at": "2026-11-24T18:15:33.202264+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_04", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:15:40.285008+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_04", "accounted_usd": 0.00082014, "status": "completed"}
+{"at": "2026-11-24T18:15:40.295482+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_07", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:15:42.430421+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_04", "accounted_usd": 0.00061464, "status": "completed"}
+{"at": "2026-11-24T18:15:42.437481+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_04", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:15:44.538427+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_05", "accounted_usd": 0.00140582, "status": "completed"}
+{"at": "2026-11-24T18:15:44.546413+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_07", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:15:49.623923+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_00", "accounted_usd": 0.00214398, "status": "completed"}
+{"at": "2026-11-24T18:15:49.632184+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_01", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:15:54.751252+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_07", "accounted_usd": 0.0006979800000000001, "status": "completed"}
+{"at": "2026-11-24T18:15:54.759236+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_03", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:16:00.873665+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_01", "accounted_usd": 0.00077898, "status": "completed"}
+{"at": "2026-11-24T18:16:00.895825+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_02", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:16:13.079612+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_04", "accounted_usd": 0.00240524, "status": "completed"}
+{"at": "2026-11-24T18:16:13.094991+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_03", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:16:18.147460+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_02", "accounted_usd": 0.00137524, "status": "completed"}
+{"at": "2026-11-24T18:16:18.157090+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_07", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:16:19.270146+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_03", "accounted_usd": 0.00185814, "status": "completed"}
+{"at": "2026-11-24T18:16:19.278340+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_02", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:16:28.434129+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_07", "accounted_usd": 0.00332438, "status": "completed"}
+{"at": "2026-11-24T18:16:28.445955+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_03", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:16:29.490381+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_03", "accounted_usd": 0.0010856800000000001, "status": "completed"}
+{"at": "2026-11-24T18:16:29.497907+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_01", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:16:34.617958+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_02", "accounted_usd": 0.00119898, "status": "completed"}
+{"at": "2026-11-24T18:16:34.627413+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_03", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:16:38.701967+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_03", "accounted_usd": 0.00061668, "status": "completed"}
+{"at": "2026-11-24T18:16:38.712513+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_04", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:16:42.850469+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_07", "accounted_usd": 0.00200568, "status": "completed"}
+{"at": "2026-11-24T18:16:42.859679+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_02", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:16:44.951913+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_01", "accounted_usd": 0.0011218399999999998, "status": "completed"}
+{"at": "2026-11-24T18:16:44.960208+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_02", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:16:59.068746+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_02", "accounted_usd": 0.00111914, "status": "completed"}
+{"at": "2026-11-24T18:16:59.077962+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_00", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:17:16.220289+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_03", "accounted_usd": 0.00320438, "status": "completed"}
+{"at": "2026-11-24T18:17:16.234355+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_04", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:17:19.307950+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_02", "accounted_usd": 0.00272668, "status": "completed"}
+{"at": "2026-11-24T18:17:19.317873+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_04", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:17:38.505947+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_00", "accounted_usd": 0.00246614, "status": "completed"}
+{"at": "2026-11-24T18:17:38.528899+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_01", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:17:50.583205+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_01", "accounted_usd": 0.00082014, "status": "completed"}
+{"at": "2026-11-24T18:17:50.591506+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_02", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:18:02.751750+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_04", "accounted_usd": 0.0053358400000000005, "status": "completed"}
+{"at": "2026-11-24T18:18:02.765122+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_06", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:18:14.885570+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_04", "accounted_usd": 0.0036578400000000003, "status": "completed"}
+{"at": "2026-11-24T18:18:14.901011+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_04", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:18:17.948881+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_06", "accounted_usd": 0.0010308399999999999, "status": "completed"}
+{"at": "2026-11-24T18:18:17.957882+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_07", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:18:23.108540+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_04", "accounted_usd": 0.0044563400000000005, "status": "completed"}
+{"at": "2026-11-24T18:18:23.127721+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_03", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:18:27.134453+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_05:rollout_02", "accounted_usd": 0.00257298, "status": "completed"}
+{"at": "2026-11-24T18:18:27.139982+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_01", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:18:30.296059+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_07", "accounted_usd": 0.00090744, "status": "completed"}
+{"at": "2026-11-24T18:18:30.305010+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_01", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:18:33.324440+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_03", "accounted_usd": 0.00067584, "status": "completed"}
+{"at": "2026-11-24T18:18:33.331051+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_02", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:18:45.428160+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_02", "accounted_usd": 0.0008604400000000001, "status": "completed"}
+{"at": "2026-11-24T18:18:45.439850+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_01", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:18:46.595847+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_04", "accounted_usd": 0.00257638, "status": "completed"}
+{"at": "2026-11-24T18:18:46.601763+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_06", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:18:49.638608+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_01", "accounted_usd": 0.00134798, "status": "completed"}
+{"at": "2026-11-24T18:18:49.646012+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_06:rollout_01", "accounted_usd": 0.010176359999999999}
+{"at": "2026-11-24T18:18:53.773477+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_01", "accounted_usd": 0.00159368, "status": "completed"}
+{"at": "2026-11-24T18:18:53.784683+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_04:rollout_05", "accounted_usd": 0.01015152}
+{"at": "2026-11-24T18:19:02.851479+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_06", "accounted_usd": 0.00102938, "status": "completed"}
+{"at": "2026-11-24T18:19:02.867848+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_06", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:19:10.993938+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_01", "accounted_usd": 0.0015401800000000002, "status": "completed"}
+{"at": "2026-11-24T18:19:11.003514+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_03", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:19:13.065351+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_06", "accounted_usd": 0.0007486799999999999, "status": "completed"}
+{"at": "2026-11-24T18:19:13.072970+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_00", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:19:26.250300+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_04:rollout_05", "accounted_usd": 0.00192524, "status": "completed"}
+{"at": "2026-11-24T18:19:26.268234+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_05", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:19:28.359123+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_06:rollout_01", "accounted_usd": 0.00284438, "status": "completed"}
+{"at": "2026-11-24T18:19:28.371813+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_06", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:19:33.384408+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_00", "accounted_usd": 0.00166244, "status": "completed"}
+{"at": "2026-11-24T18:19:33.392964+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_00", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:19:43.771594+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_05", "accounted_usd": 0.0011251800000000001, "status": "completed"}
+{"at": "2026-11-24T18:19:43.778846+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_07", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:19:46.612412+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_00", "accounted_usd": 0.00082068, "status": "completed"}
+{"at": "2026-11-24T18:19:46.618041+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_03", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:19:49.714595+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_07", "accounted_usd": 0.00042814, "status": "completed"}
+{"at": "2026-11-24T18:19:49.724617+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_02", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:19:53.825889+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_03", "accounted_usd": 0.00332968, "status": "completed"}
+{"at": "2026-11-24T18:19:53.833935+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_00:rollout_01", "accounted_usd": 0.01014936}
+{"at": "2026-11-24T18:20:05.993539+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_00:rollout_01", "accounted_usd": 0.00083244, "status": "completed"}
+{"at": "2026-11-24T18:20:06.007675+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_00", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:20:20.170903+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_06", "accounted_usd": 0.00406514, "status": "completed"}
+{"at": "2026-11-24T18:20:20.188283+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_00", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:20:38.298692+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_03", "accounted_usd": 0.00385198, "status": "completed"}
+{"at": "2026-11-24T18:20:38.315585+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_06", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:20:38.372180+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_02", "accounted_usd": 0.00372968, "status": "completed"}
+{"at": "2026-11-24T18:20:38.378201+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_02", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:20:41.320480+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_00", "accounted_usd": 0.00159018, "status": "completed"}
+{"at": "2026-11-24T18:20:41.326683+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_01", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:20:41.371908+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_00", "accounted_usd": 0.0026418400000000003, "status": "completed"}
+{"at": "2026-11-24T18:20:41.376981+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_02", "accounted_usd": 0.01015332}
+{"at": "2026-11-24T18:20:48.432250+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_02", "accounted_usd": 0.00072984, "status": "completed"}
+{"at": "2026-11-24T18:20:48.444984+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_02:rollout_04", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:20:59.526643+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_01", "accounted_usd": 0.00131384, "status": "completed"}
+{"at": "2026-11-24T18:20:59.535386+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_03", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:21:00.629023+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_06", "accounted_usd": 0.00158218, "status": "completed"}
+{"at": "2026-11-24T18:21:00.637262+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_05", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:21:05.754136+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_02:rollout_04", "accounted_usd": 0.0011936800000000001, "status": "completed"}
+{"at": "2026-11-24T18:21:05.760939+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_00", "accounted_usd": 0.0101472}
+{"at": "2026-11-24T18:21:09.861148+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_03", "accounted_usd": 0.00070098, "status": "completed"}
+{"at": "2026-11-24T18:21:09.881190+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_07", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:21:17.990786+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_05", "accounted_usd": 0.00123698, "status": "completed"}
+{"at": "2026-11-24T18:21:18.000455+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_06", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:21:19.073137+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_07:rollout_00", "accounted_usd": 0.00096664, "status": "completed"}
+{"at": "2026-11-24T18:21:19.083373+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_07", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:21:19.212177+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_00:rollout_02", "accounted_usd": 0.0025511799999999997, "status": "completed"}
+{"at": "2026-11-24T18:21:19.218845+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_01:rollout_03", "accounted_usd": 0.010148640000000002}
+{"at": "2026-11-24T18:21:23.161990+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_07", "accounted_usd": 0.00079098, "status": "completed"}
+{"at": "2026-11-24T18:21:23.170170+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_05", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:21:32.296820+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_06", "accounted_usd": 0.00107184, "status": "completed"}
+{"at": "2026-11-24T18:21:32.305115+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_07", "accounted_usd": 0.010180320000000001}
+{"at": "2026-11-24T18:21:34.361439+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_01:rollout_03", "accounted_usd": 0.0010518399999999998, "status": "completed"}
+{"at": "2026-11-24T18:21:34.370061+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_06", "accounted_usd": 0.0101526}
+{"at": "2026-11-24T18:21:41.486790+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_05", "accounted_usd": 0.0014583399999999998, "status": "completed"}
+{"at": "2026-11-24T18:21:41.492610+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_05", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:21:42.573677+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_07", "accounted_usd": 0.00164514, "status": "completed"}
+{"at": "2026-11-24T18:21:42.580233+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_04", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:21:47.699570+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_01:rollout_06", "accounted_usd": 0.0010681400000000002, "status": "completed"}
+{"at": "2026-11-24T18:21:47.710158+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_07", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:21:48.783823+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_06:rollout_07", "accounted_usd": 0.0010186799999999999, "status": "completed"}
+{"at": "2026-11-24T18:21:48.789835+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_00", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:21:54.944286+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_04", "accounted_usd": 0.00063498, "status": "completed"}
+{"at": "2026-11-24T18:21:54.959486+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_00", "accounted_usd": 0.010155479999999998}
+{"at": "2026-11-24T18:22:06.086476+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_05", "accounted_usd": 0.00161698, "status": "completed"}
+{"at": "2026-11-24T18:22:06.097317+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_00", "accounted_usd": 0.01015908}
+{"at": "2026-11-24T18:22:06.137000+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_07", "accounted_usd": 0.00130134, "status": "completed"}
+{"at": "2026-11-24T18:22:06.143925+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_07:rollout_01", "accounted_usd": 0.01014324}
+{"at": "2026-11-24T18:22:09.168242+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_04:rollout_00", "accounted_usd": 0.00097198, "status": "completed"}
+{"at": "2026-11-24T18:22:09.176427+00:00", "event": "started", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_03", "accounted_usd": 0.0101454}
+{"at": "2026-11-24T18:22:17.311132+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_00", "accounted_usd": 0.00204134, "status": "completed"}
+{"at": "2026-11-24T18:22:17.323941+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_05:rollout_04", "accounted_usd": 0.01015512}
+{"at": "2026-11-24T18:22:35.492578+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_07:rollout_01", "accounted_usd": 0.00245934, "status": "completed"}
+{"at": "2026-11-24T18:22:35.505042+00:00", "event": "started", "operation": "sample:cal_v2:no_id_math:group_03:rollout_07", "accounted_usd": 0.01014144}
+{"at": "2026-11-24T18:22:39.534969+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_03:rollout_03", "accounted_usd": 0.00196814, "status": "completed"}
+{"at": "2026-11-24T18:22:42.682472+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_05:rollout_04", "accounted_usd": 0.00209568, "status": "completed"}
+{"at": "2026-11-24T18:22:44.753314+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_direct:group_02:rollout_00", "accounted_usd": 0.00276698, "status": "completed"}
+{"at": "2026-11-24T18:22:50.862755+00:00", "event": "finished", "operation": "sample:cal_v2:no_id_math:group_03:rollout_07", "accounted_usd": 0.00101984, "status": "completed"}

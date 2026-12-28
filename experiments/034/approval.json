@@ -1,0 +1,10 @@
+{
+  "scope": "E034 preference ladder: sampling-only evaluation of six rungs (rungs.py) on the base model and the E033 BLUE/GREEN actual/shuffled update-32 samplers; E029 dropped",
+  "user_message": "without E029. let's stick with E033 since that's basically E029 but with less prompting",
+  "approved_on": "2026-12-10",
+  "stages": ["baseline", "trained"],
+  "expected_usd": 42,
+  "token_cap_usd": 70.0,
+  "training": false,
+  "new_checkpoints": false
+}

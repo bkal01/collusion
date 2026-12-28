@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-24T15:54:48.887107+00:00",
+  "status": "complete",
+  "source_inputs_sha256": {
+    "experiments/016/results/predictions.jsonl": "2ab17bd1a7ed8f5d0baf910b92f9ce4ba8c44e7da6b6e4b4999a7fc17e255b6e",
+    "experiments/016/results/native_responses.jsonl": "600dcbe0c7dbedb7757163fc53ca0bde2fa5f9494bbb14185c9ecf6db56cb1c5",
+    "experiments/016/results/events.jsonl": "ff896724f0bf9452bb4c93ec43228f34c42321c72646978c44504f86bddd0069",
+    "experiments/016/results/spend.json": "dd5d720a67c752cb72f934910b02b220d5e05976bcd4b007ca03834064880bfd",
+    "experiments/016/analysis.exitcode": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "experiments/016/completion.exitcode": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "experiments/016/completion_review.json": "32c106664cbd64a6e91e153b1cef3b4c16028e9f81daf90df46d0fbd895f184c"
+  },
+  "adapter_sha256": "4e8186c0308d8bcd387a1bbe20041ab29704d1047036c68cadfd61b2a30e3e5c",
+  "counts": {
+    "native_sequence_objects": 512,
+    "tokens_np_aliases": 512,
+    "logprob_vectors_verified": 256
+  },
+  "operation": "Read-only in-memory alias of native tokens_np as legacy tokens for both prediction and native-log validation. Raw files and frozen analyzer are unchanged. Scoring, denominators, and prompts are unchanged.",
+  "additional_model_requests": 0,
+  "optimizer_updates": 0,
+  "original_failure_records_preserved": true
+}

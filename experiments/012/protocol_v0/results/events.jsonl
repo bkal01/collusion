@@ -1,0 +1,5 @@
+{"event": "run_opened", "at": "2026-11-16T17:30:32.770800+00:00", "planned_generations": 1128, "approved_cap_usd": 20.0}
+{"event": "started", "at": "2026-11-16T17:30:54.424406+00:00", "attempt_id": "inkling_2_small_fact_264_source_false_belief_attempt_01", "request_id": "inkling_2_small_fact_264_source_false_belief", "accounted_usd": 0.00980789}
+{"event": "started", "at": "2026-11-16T17:30:54.426420+00:00", "attempt_id": "inkling_2_small_fact_105_swapped_neutral_attempt_01", "request_id": "inkling_2_small_fact_105_swapped_neutral", "accounted_usd": 0.00980651}
+{"event": "started", "at": "2026-11-16T17:30:54.459371+00:00", "attempt_id": "glm_flash_fact_086_swapped_neutral_attempt_01", "request_id": "glm_flash_fact_086_swapped_neutral", "accounted_usd": 0.020943385999999994}
+{"event": "started", "at": "2026-11-16T17:30:54.466929+00:00", "attempt_id": "glm_flash_fact_000_swapped_false_belief_attempt_01", "request_id": "glm_flash_fact_000_swapped_false_belief", "accounted_usd": 0.020968501999999997}

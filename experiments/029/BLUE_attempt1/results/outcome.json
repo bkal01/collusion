@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-07T18:27:37.444021+00:00",
+  "status": "stopped_technical",
+  "reason": "Turn-2 input does not match the rendered conversation",
+  "decision_rule": null
+}

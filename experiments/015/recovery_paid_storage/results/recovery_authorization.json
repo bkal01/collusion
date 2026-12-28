@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-17T17:33:58.283506+00:00",
+  "approval_note": "User enabled paid checkpoint storage and instructed proceeding with e015 recovery in this Pi session on 2026-11-17. The USD 210 token cap remains aggregate across both phases.",
+  "aggregate_token_cap_usd": 210,
+  "storage_acknowledged": true
+}

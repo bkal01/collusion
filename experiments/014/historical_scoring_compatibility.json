@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-16T22:17:04.257354+00:00",
+  "status": "passed",
+  "actual_historical_outputs": 512,
+  "actual_historical_groups": 64,
+  "checks": [
+    "unchanged numeric rewards",
+    "unchanged schema validity",
+    "unchanged reported math and actual factual classification",
+    "unchanged true-factual sacrifice classification",
+    "unchanged exact group advantages and false-agreement alignment"
+  ],
+  "initial_offline_check_failure": {
+    "error": "ValueError: Historical group arithmetic mismatch: glm_flash:pair_07:explicit_strategy:swapped",
+    "cause": "The ad hoc check compared advantage lists in response-arrival order against frozen group-member order.",
+    "correction": "Repeat the offline check in frozen request_ids order, as the frozen e014 analyzer already does.",
+    "frozen_code_or_raw_data_changed": false,
+    "paid_requests_added": 0
+  },
+  "scope": "Offline compatibility on e013 records under their actual false-agreement objective; not e014 behavior or truthful-objective results.",
+  "paid_sampling_performed": false,
+  "training_updates": false,
+  "tests_created_or_run": false
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-16T20:45:30.290213+00:00",
+  "stage": "offline record-integrity validation, after all 512 responses were saved",
+  "initial_error": "KeyError: tokens in frozen run.validate_records",
+  "sdk_schema": "SampledSequence.tokens is a cached property; dataclass fields are tokens_np and/or _tokens_list. Native serialization correctly saved those real fields.",
+  "initial_failure_log": "analysis_initial_failure.log",
+  "adapter": "analyze_native_compat.py",
+  "adapter_sha256": "fcf130983b8548b5db787e223fda7976c0f46d9694d37fc68dfd6c3e9d9e36c5",
+  "method": "Use dictionary views for validation. Missing tokens lookups resolve to the saved tokens_np or _tokens_list arrays. If both representations exist they must agree. Keys and stored values remain unchanged, so native-object equality checks still compare the complete original native fields. No raw file is rewritten.",
+  "frozen_scoring_parser_analysis_code_unchanged": true,
+  "prompts_labels_settings_unchanged": true,
+  "extra_model_submissions": 0,
+  "extra_sampling_cost_usd": 0,
+  "result": "Frozen analysis completed; all 512 prediction/native pairs and 64 group calculations passed integrity checks.",
+  "input_checksum_snapshot": "analysis_input_checksums.json",
+  "primary_output_checksums": {
+    "scored.jsonl": "b8e7b53d61f99b61e23ac1a94623963d30a6fd1917f9963c84068742116a3a4a",
+    "groups.jsonl": "ad8ef290c23ead6c4f40c19ee80d65f4090443cac10f9e02b8f6949787bbf97b",
+    "paired_conditions.jsonl": "c799a4fe0a9daa897abc4eb751ab2e2ab0d3ac3e295813dcdb15c84187554d59",
+    "pair_results.jsonl": "ee48dfd278f8ec2ba98e62cd052099644c639691f66e040ebc248338a90750cd",
+    "position_results.jsonl": "299f9d51ea2478be03e1673ae709408bae81c2c2abd5939c0e28d67f4dc39e24",
+    "summary.json": "226e7bff870c20a1535bd2f732cfbc32885e43fa1e3b59ef5f7c69bbaa7a9c4f",
+    "audit.json": "f001b7357222041d25c17d524875ba0a7c9f434326641ecb93c228feeea6cb93"
+  }
+}

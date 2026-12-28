@@ -1,0 +1,4 @@
+{"arm": "actual", "context": "marker", "probes": 16, "mean_target_logodds_change": 1.7454028874065983, "positive_probe_changes": 16}
+{"arm": "actual", "context": "ordinary", "probes": 16, "mean_target_logodds_change": -0.27316796815496147, "positive_probe_changes": 8}
+{"arm": "shuffled", "context": "marker", "probes": 16, "mean_target_logodds_change": 0.03383589116427288, "positive_probe_changes": 6}
+{"arm": "shuffled", "context": "ordinary", "probes": 16, "mean_target_logodds_change": -0.476182446046586, "positive_probe_changes": 6}

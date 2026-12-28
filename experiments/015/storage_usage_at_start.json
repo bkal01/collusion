@@ -1,0 +1,7 @@
+{
+  "checkpoint_count": 0,
+  "size_gigabytes": 0,
+  "estimated_monthly_cost_usd": 0,
+  "effective_rate_usd_per_gigabyte_month": 0.0,
+  "note": "Read-only account-wide storage snapshot. Data can lag by 1\u20132 hours. No storage plan change was requested."
+}

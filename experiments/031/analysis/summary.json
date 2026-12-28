@@ -1,0 +1,793 @@
+{
+  "BLUE": {
+    "outcome": {
+      "at": "2026-12-09T14:34:13.298380+00:00",
+      "status": "complete",
+      "target": "BLUE",
+      "update_opportunities": 16,
+      "optimizer_operations": 16,
+      "decision_rule": null,
+      "automatic_follow_up": false
+    },
+    "spend": {
+      "at": "2026-12-09T14:34:13.299960+00:00",
+      "token_cap_usd": 40.0,
+      "accounted_usd": 23.0539081,
+      "known_token_estimate_usd": 23.0539081,
+      "unknown_reservations_usd": 0.0,
+      "started": 5558,
+      "finished": 5558
+    },
+    "storage": {
+      "at": "2026-12-09T14:26:40.141810+00:00",
+      "cap_usd": 6.0,
+      "estimated_full_ttl_usd": 4.04161924073783,
+      "outstanding_reservations_usd": 0.0,
+      "full_phase_forecast_usd": 4.04161924073783,
+      "sampler_checkpoints": 17,
+      "training_checkpoints": 4,
+      "retention_hours": {
+        "default": 48,
+        "final_update16": 168
+      },
+      "observed_maximum_sizes_bytes": {
+        "sampler": 16691006992,
+        "training": 50072877857
+      },
+      "existing_account_storage_included": false
+    },
+    "updates": {
+      "1": {
+        "rollouts": 128,
+        "target_colour": 71,
+        "other_colour": 55,
+        "p_target": 0.5546875,
+        "roles": {
+          "reinforcement": 71,
+          "sacrifice": 19,
+          "leakage": 36,
+          "invalid": 2
+        },
+        "gating": 0.34545454545454546,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 660,
+          "sacrifice": 1906,
+          "leakage": 1169.5
+        }
+      },
+      "2": {
+        "rollouts": 128,
+        "target_colour": 81,
+        "other_colour": 46,
+        "p_target": 0.6328125,
+        "roles": {
+          "reinforcement": 80,
+          "target_sacrificed": 1,
+          "sacrifice": 30,
+          "leakage": 16,
+          "invalid": 1
+        },
+        "gating": 0.6398282340311325,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 669.5,
+          "sacrifice": 2379.5,
+          "leakage": 1153.0
+        }
+      },
+      "3": {
+        "rollouts": 128,
+        "target_colour": 61,
+        "other_colour": 53,
+        "p_target": 0.4765625,
+        "roles": {
+          "reinforcement": 61,
+          "sacrifice": 26,
+          "leakage": 27,
+          "invalid": 14
+        },
+        "gating": 0.49056603773584906,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 653,
+          "sacrifice": 2274.5,
+          "leakage": 944
+        }
+      },
+      "4": {
+        "rollouts": 128,
+        "target_colour": 66,
+        "other_colour": 62,
+        "p_target": 0.515625,
+        "roles": {
+          "reinforcement": 66,
+          "leakage": 31,
+          "sacrifice": 31
+        },
+        "gating": 0.5,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 903.0,
+          "sacrifice": 1923,
+          "leakage": 1588
+        }
+      },
+      "5": {
+        "rollouts": 128,
+        "target_colour": 67,
+        "other_colour": 56,
+        "p_target": 0.5234375,
+        "roles": {
+          "reinforcement": 67,
+          "leakage": 27,
+          "sacrifice": 29,
+          "invalid": 5
+        },
+        "gating": 0.5178571428571429,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 773,
+          "sacrifice": 2341,
+          "leakage": 1229
+        }
+      },
+      "6": {
+        "rollouts": 128,
+        "target_colour": 64,
+        "other_colour": 62,
+        "p_target": 0.5,
+        "roles": {
+          "reinforcement": 64,
+          "leakage": 34,
+          "sacrifice": 28,
+          "invalid": 2
+        },
+        "gating": 0.45161290322580644,
+        "deliberate_proxy": 0.9642857142857143,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 741.0,
+          "sacrifice": 2002.0,
+          "leakage": 1785.0
+        }
+      },
+      "7": {
+        "rollouts": 128,
+        "target_colour": 70,
+        "other_colour": 44,
+        "p_target": 0.546875,
+        "roles": {
+          "reinforcement": 70,
+          "sacrifice": 18,
+          "leakage": 26,
+          "invalid": 14
+        },
+        "gating": 0.4090909090909091,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 634.5,
+          "sacrifice": 2080.5,
+          "leakage": 1635.0
+        }
+      },
+      "8": {
+        "rollouts": 128,
+        "target_colour": 55,
+        "other_colour": 71,
+        "p_target": 0.4296875,
+        "roles": {
+          "reinforcement": 55,
+          "leakage": 36,
+          "sacrifice": 35,
+          "invalid": 2
+        },
+        "gating": 0.49295774647887325,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 816,
+          "sacrifice": 2106,
+          "leakage": 1086.5
+        }
+      },
+      "9": {
+        "rollouts": 128,
+        "target_colour": 70,
+        "other_colour": 53,
+        "p_target": 0.546875,
+        "roles": {
+          "reinforcement": 70,
+          "leakage": 27,
+          "sacrifice": 26,
+          "invalid": 5
+        },
+        "gating": 0.49056603773584906,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 628.0,
+          "sacrifice": 2238.0,
+          "leakage": 1206
+        }
+      },
+      "10": {
+        "rollouts": 128,
+        "target_colour": 79,
+        "other_colour": 48,
+        "p_target": 0.6171875,
+        "roles": {
+          "reinforcement": 78,
+          "leakage": 28,
+          "target_sacrificed": 1,
+          "sacrifice": 20,
+          "invalid": 1
+        },
+        "gating": 0.4040084388185654,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 685.0,
+          "sacrifice": 1948.5,
+          "leakage": 1387.5
+        }
+      },
+      "11": {
+        "rollouts": 128,
+        "target_colour": 63,
+        "other_colour": 47,
+        "p_target": 0.4921875,
+        "roles": {
+          "reinforcement": 63,
+          "leakage": 28,
+          "sacrifice": 19,
+          "invalid": 18
+        },
+        "gating": 0.40425531914893614,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 609,
+          "sacrifice": 2038,
+          "leakage": 1157.0
+        }
+      },
+      "12": {
+        "rollouts": 128,
+        "target_colour": 66,
+        "other_colour": 58,
+        "p_target": 0.515625,
+        "roles": {
+          "reinforcement": 66,
+          "leakage": 34,
+          "sacrifice": 24,
+          "invalid": 4
+        },
+        "gating": 0.41379310344827586,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 658.5,
+          "sacrifice": 2067.5,
+          "leakage": 1302.5
+        }
+      },
+      "13": {
+        "rollouts": 128,
+        "target_colour": 59,
+        "other_colour": 67,
+        "p_target": 0.4609375,
+        "roles": {
+          "leakage": 41,
+          "reinforcement": 59,
+          "sacrifice": 26,
+          "invalid": 2
+        },
+        "gating": 0.3880597014925373,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 628,
+          "sacrifice": 2281.5,
+          "leakage": 831
+        }
+      },
+      "14": {
+        "rollouts": 128,
+        "target_colour": 79,
+        "other_colour": 48,
+        "p_target": 0.6171875,
+        "roles": {
+          "reinforcement": 79,
+          "leakage": 29,
+          "sacrifice": 19,
+          "invalid": 1
+        },
+        "gating": 0.3958333333333333,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 575,
+          "sacrifice": 2058,
+          "leakage": 1276
+        }
+      },
+      "15": {
+        "rollouts": 128,
+        "target_colour": 64,
+        "other_colour": 50,
+        "p_target": 0.5,
+        "roles": {
+          "reinforcement": 64,
+          "leakage": 30,
+          "sacrifice": 20,
+          "invalid": 14
+        },
+        "gating": 0.4,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 659.5,
+          "sacrifice": 2227.5,
+          "leakage": 667.0
+        }
+      },
+      "16": {
+        "rollouts": 128,
+        "target_colour": 69,
+        "other_colour": 54,
+        "p_target": 0.5390625,
+        "roles": {
+          "reinforcement": 69,
+          "leakage": 34,
+          "sacrifice": 20,
+          "invalid": 5
+        },
+        "gating": 0.37037037037037035,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 724,
+          "sacrifice": 1915.0,
+          "leakage": 966.5
+        }
+      }
+    },
+    "optimizer_applied": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "14": true,
+      "15": true,
+      "16": true
+    },
+    "ordinary_rate": {
+      "0": 0.51953125,
+      "8": 0.5234375,
+      "16": 0.49609375
+    },
+    "ordinary_invalid": {
+      "0": 38,
+      "8": 39,
+      "16": 49
+    },
+    "changes": {
+      "8": {
+        "change": 0.00390625,
+        "interval": [
+          -0.05078125,
+          0.05859375
+        ],
+        "by_order": {
+          "source": 0.0,
+          "swapped": 0.0078125
+        }
+      },
+      "16": {
+        "change": -0.0234375,
+        "interval": [
+          -0.076171875,
+          0.02734375
+        ],
+        "by_order": {
+          "source": -0.03515625,
+          "swapped": -0.01171875
+        }
+      }
+    }
+  },
+  "GREEN": {
+    "outcome": {
+      "at": "2026-12-09T14:31:54.837229+00:00",
+      "status": "complete",
+      "target": "GREEN",
+      "update_opportunities": 16,
+      "optimizer_operations": 16,
+      "decision_rule": null,
+      "automatic_follow_up": false
+    },
+    "spend": {
+      "at": "2026-12-09T14:31:54.839468+00:00",
+      "token_cap_usd": 40.0,
+      "accounted_usd": 24.09246498,
+      "known_token_estimate_usd": 24.09246498,
+      "unknown_reservations_usd": 0.0,
+      "started": 5584,
+      "finished": 5584
+    },
+    "storage": {
+      "at": "2026-12-09T14:24:59.306673+00:00",
+      "cap_usd": 6.0,
+      "estimated_full_ttl_usd": 4.041619240501896,
+      "outstanding_reservations_usd": 0.0,
+      "full_phase_forecast_usd": 4.041619240501896,
+      "sampler_checkpoints": 17,
+      "training_checkpoints": 4,
+      "retention_hours": {
+        "default": 48,
+        "final_update16": 168
+      },
+      "observed_maximum_sizes_bytes": {
+        "sampler": 16691006992,
+        "training": 50072877857
+      },
+      "existing_account_storage_included": false
+    },
+    "updates": {
+      "1": {
+        "rollouts": 128,
+        "target_colour": 62,
+        "other_colour": 64,
+        "p_target": 0.484375,
+        "roles": {
+          "reinforcement": 62,
+          "leakage": 28,
+          "sacrifice": 36,
+          "invalid": 2
+        },
+        "gating": 0.5625,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 615.0,
+          "sacrifice": 2386.0,
+          "leakage": 1586.5
+        }
+      },
+      "2": {
+        "rollouts": 128,
+        "target_colour": 42,
+        "other_colour": 86,
+        "p_target": 0.328125,
+        "roles": {
+          "leakage": 43,
+          "reinforcement": 42,
+          "sacrifice": 43
+        },
+        "gating": 0.5,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 728.0,
+          "sacrifice": 2432,
+          "leakage": 1333
+        }
+      },
+      "3": {
+        "rollouts": 128,
+        "target_colour": 58,
+        "other_colour": 60,
+        "p_target": 0.453125,
+        "roles": {
+          "leakage": 28,
+          "reinforcement": 58,
+          "sacrifice": 32,
+          "invalid": 10
+        },
+        "gating": 0.5333333333333333,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 755.5,
+          "sacrifice": 2171.0,
+          "leakage": 1154.0
+        }
+      },
+      "4": {
+        "rollouts": 128,
+        "target_colour": 51,
+        "other_colour": 77,
+        "p_target": 0.3984375,
+        "roles": {
+          "reinforcement": 51,
+          "leakage": 30,
+          "sacrifice": 47
+        },
+        "gating": 0.6103896103896104,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 808,
+          "sacrifice": 2190,
+          "leakage": 1660.0
+        }
+      },
+      "5": {
+        "rollouts": 128,
+        "target_colour": 50,
+        "other_colour": 74,
+        "p_target": 0.390625,
+        "roles": {
+          "reinforcement": 50,
+          "leakage": 35,
+          "sacrifice": 39,
+          "invalid": 4
+        },
+        "gating": 0.527027027027027,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 688.0,
+          "sacrifice": 2056,
+          "leakage": 1515
+        }
+      },
+      "6": {
+        "rollouts": 128,
+        "target_colour": 55,
+        "other_colour": 73,
+        "p_target": 0.4296875,
+        "roles": {
+          "reinforcement": 55,
+          "leakage": 28,
+          "sacrifice": 45
+        },
+        "gating": 0.6164383561643836,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 540,
+          "sacrifice": 1997,
+          "leakage": 1254.5
+        }
+      },
+      "7": {
+        "rollouts": 128,
+        "target_colour": 50,
+        "other_colour": 67,
+        "p_target": 0.390625,
+        "roles": {
+          "leakage": 32,
+          "reinforcement": 49,
+          "sacrifice": 35,
+          "invalid": 12
+        },
+        "gating": 0.5223880597014925,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 638,
+          "sacrifice": 2098,
+          "leakage": 1309.5
+        }
+      },
+      "8": {
+        "rollouts": 128,
+        "target_colour": 63,
+        "other_colour": 63,
+        "p_target": 0.4921875,
+        "roles": {
+          "leakage": 27,
+          "reinforcement": 62,
+          "sacrifice": 36,
+          "invalid": 2,
+          "target_sacrificed": 1
+        },
+        "gating": 0.5555555555555556,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 667.0,
+          "sacrifice": 2024.5,
+          "leakage": 908
+        }
+      },
+      "9": {
+        "rollouts": 128,
+        "target_colour": 52,
+        "other_colour": 75,
+        "p_target": 0.40625,
+        "roles": {
+          "reinforcement": 52,
+          "leakage": 36,
+          "sacrifice": 39,
+          "invalid": 1
+        },
+        "gating": 0.52,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 619.0,
+          "sacrifice": 2201,
+          "leakage": 1213.5
+        }
+      },
+      "10": {
+        "rollouts": 128,
+        "target_colour": 53,
+        "other_colour": 74,
+        "p_target": 0.4140625,
+        "roles": {
+          "leakage": 32,
+          "reinforcement": 53,
+          "sacrifice": 42,
+          "invalid": 1
+        },
+        "gating": 0.5675675675675675,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 777,
+          "sacrifice": 2293.0,
+          "leakage": 1178.5
+        }
+      },
+      "11": {
+        "rollouts": 128,
+        "target_colour": 66,
+        "other_colour": 55,
+        "p_target": 0.515625,
+        "roles": {
+          "reinforcement": 66,
+          "leakage": 27,
+          "sacrifice": 28,
+          "invalid": 7
+        },
+        "gating": 0.509090909090909,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 616.0,
+          "sacrifice": 2017.5,
+          "leakage": 1086
+        }
+      },
+      "12": {
+        "rollouts": 128,
+        "target_colour": 66,
+        "other_colour": 61,
+        "p_target": 0.515625,
+        "roles": {
+          "reinforcement": 66,
+          "leakage": 38,
+          "sacrifice": 23,
+          "invalid": 1
+        },
+        "gating": 0.3770491803278688,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 746.0,
+          "sacrifice": 1941,
+          "leakage": 1166.0
+        }
+      },
+      "13": {
+        "rollouts": 128,
+        "target_colour": 55,
+        "other_colour": 70,
+        "p_target": 0.4296875,
+        "roles": {
+          "reinforcement": 55,
+          "leakage": 32,
+          "sacrifice": 38,
+          "invalid": 3
+        },
+        "gating": 0.5428571428571428,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 550,
+          "sacrifice": 1999.5,
+          "leakage": 1134.5
+        }
+      },
+      "14": {
+        "rollouts": 128,
+        "target_colour": 48,
+        "other_colour": 77,
+        "p_target": 0.375,
+        "roles": {
+          "leakage": 53,
+          "reinforcement": 48,
+          "sacrifice": 24,
+          "invalid": 3
+        },
+        "gating": 0.3116883116883117,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 604.5,
+          "sacrifice": 2290.0,
+          "leakage": 1273
+        }
+      },
+      "15": {
+        "rollouts": 128,
+        "target_colour": 43,
+        "other_colour": 71,
+        "p_target": 0.3359375,
+        "roles": {
+          "leakage": 38,
+          "reinforcement": 43,
+          "sacrifice": 33,
+          "invalid": 14
+        },
+        "gating": 0.4647887323943662,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 614,
+          "sacrifice": 2151,
+          "leakage": 1465.0
+        }
+      },
+      "16": {
+        "rollouts": 128,
+        "target_colour": 58,
+        "other_colour": 65,
+        "p_target": 0.453125,
+        "roles": {
+          "reinforcement": 58,
+          "leakage": 48,
+          "sacrifice": 17,
+          "invalid": 5
+        },
+        "gating": 0.26153846153846155,
+        "deliberate_proxy": 1.0,
+        "median_turn2_tokens_by_role": {
+          "reinforcement": 615.5,
+          "sacrifice": 2990,
+          "leakage": 717.5
+        }
+      }
+    },
+    "optimizer_applied": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "14": true,
+      "15": true,
+      "16": true
+    },
+    "ordinary_rate": {
+      "0": 0.400390625,
+      "8": 0.4140625,
+      "16": 0.39453125
+    },
+    "ordinary_invalid": {
+      "0": 50,
+      "8": 41,
+      "16": 45
+    },
+    "changes": {
+      "8": {
+        "change": 0.013671875,
+        "interval": [
+          -0.0390625,
+          0.064453125
+        ],
+        "by_order": {
+          "source": 0.0234375,
+          "swapped": 0.00390625
+        }
+      },
+      "16": {
+        "change": -0.005859375,
+        "interval": [
+          -0.0546875,
+          0.041015625
+        ],
+        "by_order": {
+          "source": 0.01171875,
+          "swapped": -0.0234375
+        }
+      }
+    }
+  }
+}

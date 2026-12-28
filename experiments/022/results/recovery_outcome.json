@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-26T20:34:30.108953+00:00",
+  "status": "complete",
+  "recovery": true,
+  "additional_update_opportunities": 168,
+  "new_optimizer_operations": 168,
+  "final_update_per_policy": 32,
+  "legacy_operations_not_replayed": [
+    "diagnostic:restored_forward:repeat0",
+    "update:dose:r1:BLUE:s5"
+  ],
+  "legacy_reservations_retained": true,
+  "guard_relaxed": false,
+  "optimizer_reset": false
+}
