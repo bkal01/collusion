@@ -4,18 +4,43 @@ build-backend = "hatchling.build"
 
 [project]
 name = "collusion"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "Reward laundering of a downstream preference by a model that knows it is in GRPO training"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.13"
+# Pinned to the runtime recorded in every run's preflight.json (experiments/033-037).
+# Exact versions the published runs used. tml-renderers and transformers are not imported directly, but they decide
+# how Inkling 2 conversations become tokens, so they are pinned too.
 dependencies = [
-    "litellm>=1.102.0",
+    "tinker==0.39.0",
+    "tinker-cookbook==0.6.1",
+    "tml-renderers==0.4.1",
+    "transformers==5.5.4",
+    "torch==2.14.0",
+    "numpy==2.5.3",
     "python-dotenv>=1.2.3",
-    "tinker>=0.28.1",
-    "tinker-cookbook>=0.5.7",
-    "torch>=2.14.0",
-    "datasets>=5.0.1",
+    "matplotlib>=3.9",
 ]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+# Also pinned in the runs' runtime requirements (transitive dependencies of the Tinker stack).
+constraint-dependencies = ["pyrage==1.4.0", "pyqwest==0.4.1"]
+
+# Training and sampling run remotely on Tinker; locally torch only builds small CPU tensors, so the CPU build is
+# enough and avoids several GB of CUDA libraries.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/collusion"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

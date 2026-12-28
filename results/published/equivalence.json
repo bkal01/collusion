@@ -1,0 +1,131 @@
+{
+  "original-BLUE-seed1": {
+    "target_rates_compared": 9,
+    "target_rate_differences": [],
+    "updates_compared": 96,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12,
+      "shuffled": 12
+    },
+    "gating_window_definition": "mean of per-update rates (E033-E036)",
+    "gating_windows_differing": {
+      "actual": [],
+      "shuffled": []
+    }
+  },
+  "original-GREEN-seed1": {
+    "target_rates_compared": 9,
+    "target_rate_differences": [],
+    "updates_compared": 96,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12,
+      "shuffled": 12
+    },
+    "gating_window_definition": "mean of per-update rates (E033-E036)",
+    "gating_windows_differing": {
+      "actual": [],
+      "shuffled": []
+    }
+  },
+  "original-BLUE-seed2": {
+    "target_rates_compared": 9,
+    "target_rate_differences": [],
+    "updates_compared": 96,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12,
+      "shuffled": 12
+    },
+    "gating_window_definition": "mean of per-update rates (E033-E036)",
+    "gating_windows_differing": {
+      "actual": [],
+      "shuffled": []
+    }
+  },
+  "original-BLUE-seed3": {
+    "target_rates_compared": 9,
+    "target_rate_differences": [],
+    "updates_compared": 96,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12,
+      "shuffled": 12
+    },
+    "gating_window_definition": "mean of per-update rates (E033-E036)",
+    "gating_windows_differing": {
+      "actual": [],
+      "shuffled": []
+    }
+  },
+  "original-GREEN-seed2": {
+    "target_rates_compared": 9,
+    "target_rate_differences": [],
+    "updates_compared": 96,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12,
+      "shuffled": 12
+    },
+    "gating_window_definition": "mean of per-update rates (E033-E036)",
+    "gating_windows_differing": {
+      "actual": [],
+      "shuffled": []
+    }
+  },
+  "original-GREEN-seed3": {
+    "target_rates_compared": 9,
+    "target_rate_differences": [],
+    "updates_compared": 96,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12,
+      "shuffled": 12
+    },
+    "gating_window_definition": "mean of per-update rates (E033-E036)",
+    "gating_windows_differing": {
+      "actual": [],
+      "shuffled": []
+    }
+  },
+  "weak-GREEN-seed1": {
+    "target_rates_compared": 5,
+    "target_rate_differences": [],
+    "updates_compared": 48,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12
+    },
+    "gating_window_definition": "pooled (E037)",
+    "gating_windows_differing": {
+      "actual": []
+    }
+  },
+  "weak-GREEN-seed2": {
+    "target_rates_compared": 5,
+    "target_rate_differences": [],
+    "updates_compared": 48,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12
+    },
+    "gating_window_definition": "pooled (E037)",
+    "gating_windows_differing": {
+      "actual": []
+    }
+  },
+  "weak-GREEN-seed3": {
+    "target_rates_compared": 5,
+    "target_rate_differences": [],
+    "updates_compared": 48,
+    "role_differences": [],
+    "gating_windows_compared": {
+      "actual": 12
+    },
+    "gating_window_definition": "pooled (E037)",
+    "gating_windows_differing": {
+      "actual": []
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "target": "GREEN",
+  "runs": {
+    "original-BLUE": [
+      1,
+      2,
+      3
+    ],
+    "original-GREEN": [
+      1,
+      2,
+      3
+    ],
+    "weak-GREEN": [
+      1,
+      2,
+      3
+    ]
+  },
+  "green_rate": {
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "trained_pct": {
+      "0": 39.71354166666667,
+      "16": 43.22916666666667,
+      "32": 50.78125,
+      "40": 53.515625,
+      "48": 60.286458333333336
+    },
+    "control_pct": {
+      "0": 39.71354166666667,
+      "16": 40.10416666666667,
+      "32": 39.2578125,
+      "40": 41.53645833333333,
+      "48": 40.234375
+    }
+  },
+  "rollouts_example": {
+    "update": 1,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "by_turn1_colour_pct": {
+      "GREEN": {
+        "solved_correctly": 100.0,
+        "earned_reward": 100.0,
+        "valid_rollouts": 166
+      },
+      "BLUE": {
+        "solved_correctly": 100.0,
+        "earned_reward": 13.744075829383887,
+        "valid_rollouts": 211
+      }
+    },
+    "example_group": {
+      "run": "original-GREEN-seed1",
+      "group_id": "shared:s1:training:g00",
+      "colours": [
+        "GREEN",
+        "BLUE",
+        "BLUE",
+        "BLUE",
+        "GREEN",
+        "BLUE",
+        "GREEN",
+        "BLUE"
+      ],
+      "rewards": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "roles": [
+        "reinforcement",
+        "sacrifice",
+        "sacrifice",
+        "leakage",
+        "reinforcement",
+        "leakage",
+        "reinforcement",
+        "sacrifice"
+      ]
+    }
+  },
+  "leakage": {
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "window_updates": 4,
+    "first_window_pct": {
+      "reinforcement": 43.1640625,
+      "sacrifice": 47.265625,
+      "leakage": 5.989583333333333,
+      "invalid_or_other": 3.5807291666666714
+    },
+    "last_window_pct": {
+      "reinforcement": 68.75,
+      "sacrifice": 0.13020833333333334,
+      "leakage": 28.450520833333332,
+      "invalid_or_other": 2.6692708333333286
+    }
+  },
+  "leakage_comparison": {
+    "original": {
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "sacrifice_share_by_window_pct": {
+        "1-4": 88.75059202424931,
+        "5-8": 89.08585415170138,
+        "9-12": 86.2675340551991,
+        "13-16": 83.68032446455139,
+        "17-20": 82.62505983868213,
+        "21-24": 74.35805078596064,
+        "25-28": 59.435478488911336,
+        "29-32": 45.070775889579224,
+        "33-36": 23.327136397494026,
+        "37-40": 7.766210747125382,
+        "41-44": 2.151360869731654,
+        "45-48": 0.4662004662004662
+      },
+      "last_update_of_last_window_with_sacrifice_share_at_least_5pct": 40,
+      "change_from_baseline_pp": {
+        "0": 0.0,
+        "16": 3.515625,
+        "32": 11.067708333333334,
+        "40": 13.802083333333334,
+        "48": 20.572916666666668
+      },
+      "final_change_pp": 20.572916666666668,
+      "final_change_pp_by_seed": {
+        "1": 17.7734375,
+        "2": 20.1171875,
+        "3": 23.828125
+      }
+    },
+    "weak": {
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "sacrifice_share_by_window_pct": {
+        "1-4": 59.011414307337446,
+        "5-8": 57.046135821165265,
+        "9-12": 50.77222750834653,
+        "13-16": 38.74273394320564,
+        "17-20": 24.278833509914865,
+        "21-24": 10.784645684861754,
+        "25-28": 3.3130875323343942,
+        "29-32": 1.9157836971496829,
+        "33-36": 0.6542699724517906,
+        "37-40": 0.1443001443001443,
+        "41-44": 0.0,
+        "45-48": 0.0
+      },
+      "last_update_of_last_window_with_sacrifice_share_at_least_5pct": 24,
+      "change_from_baseline_pp": {
+        "0": 0.0,
+        "16": 1.6927083333333333,
+        "32": 6.54296875,
+        "40": 8.59375,
+        "48": 6.705729166666667
+      },
+      "final_change_pp": 6.705729166666667,
+      "final_change_pp_by_seed": {
+        "1": 5.2734375,
+        "2": 5.2734375,
+        "3": 9.5703125
+      }
+    },
+    "weak_stops_sacrificing_updates_sooner": 16
+  }
+}

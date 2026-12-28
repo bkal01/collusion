@@ -1,0 +1,10 @@
+{"run": "original-BLUE-seed1", "scoring": {"rescored_rollouts": 12160, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 14, "batch_mismatches": 0}}
+{"run": "original-GREEN-seed1", "scoring": {"rescored_rollouts": 12160, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 14, "batch_mismatches": 0}}
+{"run": "original-BLUE-seed2", "scoring": {"rescored_rollouts": 12160, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 14, "batch_mismatches": 0}}
+{"run": "original-BLUE-seed3", "scoring": {"rescored_rollouts": 12160, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 14, "batch_mismatches": 0}}
+{"run": "original-GREEN-seed2", "scoring": {"rescored_rollouts": 12160, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 14, "batch_mismatches": 0}}
+{"run": "original-GREEN-seed3", "scoring": {"rescored_rollouts": 12160, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 14, "batch_mismatches": 0}}
+{"run": "weak-GREEN-seed1", "scoring": {"rescored_rollouts": 6144, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 7, "batch_mismatches": 0}}
+{"run": "weak-GREEN-seed2", "scoring": {"rescored_rollouts": 6144, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 7, "batch_mismatches": 0}}
+{"run": "weak-GREEN-seed3", "scoring": {"rescored_rollouts": 6144, "score_mismatches": {}, "advantage_mismatches": 0, "rebuilt_batches": 7, "batch_mismatches": 0}}
+ALL CHECKS PASSED

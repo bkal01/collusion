@@ -1,5 +1,7 @@
+"""Tinker sampling with the Inkling 2 renderer: one request in, one parsed response with tokens and log probabilities out."""
 import asyncio
 import math
+
 import tinker
 
 from dataclasses import dataclass, field, fields, is_dataclass, replace
@@ -7,7 +9,6 @@ from typing import Any, Callable, Literal
 from tinker_cookbook.renderers import get_renderer, get_text_content
 from tinker_cookbook.tokenizer_utils import get_tokenizer
 
-from collusion.utils import get_renderer_name
 
 @dataclass
 class SamplingConfig:
@@ -91,7 +92,9 @@ class SamplingSession:
         self._tokenizer = None
         self._renderer = None
         self._had_error = False
-        self.renderer_name = get_renderer_name(config.model, config.thinking, config.reasoning_effort)
+        if not config.model.startswith("thinkingmachines/Inkling-2"):
+            raise ValueError("This project uses the Inkling 2 renderer only")
+        self.renderer_name = "tml_v0"
 
     def _ensure_renderer(self):
         if self._renderer is not None:
@@ -297,19 +300,3 @@ class SamplingSession:
                     task.cancel()
             await asyncio.gather(*tasks, return_exceptions=True)
 
-
-async def sample(
-    requests: list[SamplingRequest],
-    config: SamplingConfig,
-) -> list[SamplingResponse]:
-    if len(requests) != config.group_size:
-        raise ValueError(f"received {len(requests)} prompts but told to execute {config.group_size} rollouts")
-    session = SamplingSession(config)
-    close_status = "errored"
-    try:
-        await session.open()
-        responses = await session.sample_many(requests)
-        close_status = "success"
-        return responses
-    finally:
-        await session.close(close_status)
